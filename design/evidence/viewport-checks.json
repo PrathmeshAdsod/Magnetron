@@ -1,0 +1,152 @@
+[
+  {
+    "concept": "01",
+    "documentWidth": 305,
+    "overflow": [],
+    "scrollWidth": 305,
+    "viewport": [
+      320,
+      844
+    ]
+  },
+  {
+    "concept": "01",
+    "documentWidth": 375,
+    "overflow": [],
+    "scrollWidth": 375,
+    "viewport": [
+      390,
+      844
+    ]
+  },
+  {
+    "concept": "01",
+    "documentWidth": 753,
+    "overflow": [],
+    "scrollWidth": 753,
+    "viewport": [
+      768,
+      1000
+    ]
+  },
+  {
+    "concept": "01",
+    "documentWidth": 1425,
+    "overflow": [],
+    "scrollWidth": 1425,
+    "viewport": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "concept": "01",
+    "documentWidth": 1905,
+    "overflow": [],
+    "scrollWidth": 1905,
+    "viewport": [
+      1920,
+      1000
+    ]
+  },
+  {
+    "concept": "02",
+    "documentWidth": 305,
+    "overflow": [],
+    "scrollWidth": 305,
+    "viewport": [
+      320,
+      844
+    ]
+  },
+  {
+    "concept": "02",
+    "documentWidth": 375,
+    "overflow": [],
+    "scrollWidth": 375,
+    "viewport": [
+      390,
+      844
+    ]
+  },
+  {
+    "concept": "02",
+    "documentWidth": 753,
+    "overflow": [],
+    "scrollWidth": 753,
+    "viewport": [
+      768,
+      1000
+    ]
+  },
+  {
+    "concept": "02",
+    "documentWidth": 1425,
+    "overflow": [],
+    "scrollWidth": 1425,
+    "viewport": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "concept": "02",
+    "documentWidth": 1905,
+    "overflow": [],
+    "scrollWidth": 1905,
+    "viewport": [
+      1920,
+      1000
+    ]
+  },
+  {
+    "concept": "03",
+    "documentWidth": 305,
+    "overflow": [],
+    "scrollWidth": 305,
+    "viewport": [
+      320,
+      844
+    ]
+  },
+  {
+    "concept": "03",
+    "documentWidth": 375,
+    "overflow": [],
+    "scrollWidth": 375,
+    "viewport": [
+      390,
+      844
+    ]
+  },
+  {
+    "concept": "03",
+    "documentWidth": 753,
+    "overflow": [],
+    "scrollWidth": 753,
+    "viewport": [
+      768,
+      1000
+    ]
+  },
+  {
+    "concept": "03",
+    "documentWidth": 1425,
+    "overflow": [],
+    "scrollWidth": 1425,
+    "viewport": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "concept": "03",
+    "documentWidth": 1905,
+    "overflow": [],
+    "scrollWidth": 1905,
+    "viewport": [
+      1920,
+      1000
+    ]
+  }
+]

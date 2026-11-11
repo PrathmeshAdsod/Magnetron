@@ -1,0 +1,37 @@
+[
+  {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(33, 33, 33)",
+    "passesNormalText": true,
+    "ratio": 16.102191704447957,
+    "selector": ".context-hero h2"
+  },
+  {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(104, 104, 104)",
+    "passesNormalText": true,
+    "ratio": 5.572313328732911,
+    "selector": ".context-hero p"
+  },
+  {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(109, 109, 109)",
+    "passesNormalText": true,
+    "ratio": 5.174296115465296,
+    "selector": ".context-status .fine"
+  },
+  {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(109, 109, 109)",
+    "passesNormalText": true,
+    "ratio": 5.174296115465296,
+    "selector": ".context-flow .fine"
+  },
+  {
+    "background": "rgb(33, 33, 33)",
+    "color": "rgb(255, 255, 255)",
+    "passesNormalText": true,
+    "ratio": 16.102191704447957,
+    "selector": ".context-flow .button.primary"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "Path": "design/prototypes/01-studio.html",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/styles.css",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/interactions.js",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/studio.css",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/studio.js",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/build_prototypes.py",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/assets/GEIST-LICENSE.txt",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/assets/Geist-Variable.woff2",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/assets/GeistMono-Variable.woff2",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/assets/lenis-1.3.27.css",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/assets/lenis-1.3.27.mjs",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/assets/LENIS-LICENSE.txt",
+    "Unchanged": true
+  },
+  {
+    "Path": "design/prototypes/assets/vendor-manifest.json",
+    "Unchanged": true
+  }
+]

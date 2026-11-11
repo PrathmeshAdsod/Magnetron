@@ -1,0 +1,8 @@
+{
+  "backward": "Cancel",
+  "forward": "Close dialog",
+  "escape": {
+    "dialogs": 0,
+    "focus": "New project"
+  }
+}

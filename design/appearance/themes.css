@@ -1,0 +1,71 @@
+/* Visual proposals only. Layout, components, breakpoints and controls come from the current app. */
+html[data-switching] *, html[data-switching] *::before, html[data-switching] *::after {transition:none!important}
+:root[data-finish=graphite] {
+  --canvas:#F3F4F5;--surface:#FFFFFF;--tint:#E5E8EA;--ink:#191D21;--muted:#535C63;
+  --accent:#252D34;--focus:#465A68;--edge:#C9CED2;--rail:#22272B;--rail-text:#E8EDEF;
+  --rail-muted:#C4CBCF;--rail-active:#3D464D;--rail-sel:#FFFFFF;
+  --feature:#FFFFFF;--feature-ink:#191D21;--feature-sub:#505B62;--cta:#20252A;--cta-text:#FFFFFF;
+  --radius:5px;--speed:120ms;--depth:0 1px 2px #131B2110;
+}
+:root[data-finish=juniper] {
+  --canvas:#F4F7F3;--surface:#FFFFFF;--tint:#E3ECE3;--ink:#192C24;--muted:#50655A;
+  --accent:#225341;--focus:#326B53;--edge:#C6D4C9;--rail:#EBF1EB;--rail-text:#203E2F;
+  --rail-muted:#476152;--rail-active:#D0E3D3;--rail-sel:#143C2A;
+  --feature:#214D3C;--feature-ink:#FFFFFF;--feature-sub:#DEEEE3;--cta:#225341;--cta-text:#FFFFFF;
+  --radius:10px;--speed:170ms;--depth:0 2px 6px #1D44200B;
+}
+:root[data-finish=folio] {
+  --canvas:#F8F2E9;--surface:#FFFDF8;--tint:#EEE3D7;--ink:#332B28;--muted:#685950;
+  --accent:#70394B;--focus:#833D54;--edge:#D7CBBF;--rail:#F0E7DA;--rail-text:#443630;
+  --rail-muted:#65564C;--rail-active:#E8D7D6;--rail-sel:#5E2B3B;
+  --feature:#F5E8E6;--feature-ink:#572A38;--feature-sub:#61474B;--cta:#683348;--cta-text:#FFFFFF;
+  --radius:5px;--speed:190ms;--depth:0 1px 3px #3E241009;
+}
+:root[data-finish]:not([data-finish=original]) {
+  --line:var(--edge);--sub:var(--muted);--wash:var(--canvas);color:var(--ink);background:var(--canvas);color-scheme:light;
+  & body,& .main-wrap {background:var(--canvas);color:var(--ink)}
+  & .sidebar {background:var(--rail);color:var(--rail-text)}
+  & .sidebar :is(.nav-item,.nav-label,.count,.sidebar-bottom,.sidebar-bottom strong,.sidebar-bottom p) {color:var(--rail-muted)}
+  & .sidebar .wordmark {color:var(--rail-text)}
+  & .sidebar .nav-item.active {background:var(--rail-active);color:var(--rail-sel);box-shadow:inset 2px 0 var(--rail-sel)}
+  & .sidebar .nav-item:not(.active):hover {background:var(--rail-active);color:var(--rail-sel)}
+  & :is(.topbar,.workspace-switch,.summary-grid,.panel,.project-card,.semantic-case-grid article) {background:var(--surface);border-color:var(--edge);color:var(--ink)}
+  & .workspace-switch {color:var(--ink)}
+  & :is(.implementation-bar,.avatar,.account-avatar,.project-icon,.panel.subtle,.steps li>span,.inset-note,.notice,.tag) {background:var(--tint);border-color:var(--edge);color:var(--accent)}
+  & :is(.panel,.summary-grid,.project-card,.semantic-case-grid article) {border-radius:var(--radius);box-shadow:var(--depth)}
+  & :is(.page-heading h1,.summary strong,.primary-panel h2) {font-weight:620}
+  & .summary-grid {border-top-color:var(--accent)}
+  & :is(.summary>span,.summary small,.fine,.eyebrow,.breadcrumb strong,.breadcrumb button) {color:var(--muted)}
+  & .summary strong:not(.summary-text) {font-variant-numeric:tabular-nums}
+  & :is(.panel.primary-panel,.semantic-flow .semantic-intro,.context-flow .context-hero) {background:var(--feature);border-color:var(--edge);color:var(--feature-ink)}
+  & :is(.primary-panel,.semantic-intro,.context-hero) :is(p,.eyebrow,.fine) {color:var(--feature-sub)}
+  & :is(.semantic-record-list>button[aria-pressed=true],.context-source:focus-within) {background:var(--tint);box-shadow:inset 2px 0 var(--accent)}
+  & .button {background:var(--surface);border-color:var(--edge);color:var(--ink)}
+  & .button.primary {background:var(--cta);color:var(--cta-text);border-color:var(--cta)}
+  & :is(.button,.nav-item,.project-card,summary,.text-link) {transition:background-color var(--speed) ease,color var(--speed) ease,border-color var(--speed) ease,box-shadow var(--speed) ease}
+  & .button svg {transition:transform var(--speed) ease}
+  & :is(.button,.nav-item,a,input,select,summary,textarea,button):focus-visible {outline:2px solid var(--focus);outline-offset:3px}
+  & .sidebar :is(button,a):focus-visible {outline-color:var(--rail-text)}
+  & .text-link {text-decoration-color:var(--accent)}
+  & input[type=checkbox] {accent-color:var(--accent)}
+}
+:root[data-finish=juniper] :is(.primary-panel,.semantic-intro,.context-hero) .button.primary {background:#DAEEDC;color:#173626;border-color:#DAEEDC}
+html[data-finish=juniper] .primary-panel :focus-visible {outline-color:white}
+:root[data-finish=folio] :is(.page-heading h1,.primary-panel h2,.semantic-intro h2,.context-hero h2) {font-family:Georgia,'Times New Roman',serif;font-weight:500;letter-spacing:-.035em}
+html[data-finish=folio] .primary-panel {box-shadow:inset 0 2px var(--accent),var(--depth)}
+@media(hover:hover) {
+  :root[data-finish]:not([data-finish=original]) .button:not(:disabled):hover {background:var(--tint);border-color:var(--accent)}
+  :root[data-finish]:not([data-finish=original]) .button.primary:not(:disabled):hover {background:color-mix(in srgb,var(--cta) 85%,black);color:white}
+  html[data-finish=juniper] .primary-panel .button.primary:not(:disabled):hover {background:#C6E2C9;color:#173626}
+  :root[data-finish=juniper] .button:hover svg {transform:translateX(2px)}
+  :root[data-finish=folio] .button:not(:disabled):hover {text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  :root[data-finish]:not([data-finish=original]) .text-link:hover {text-decoration-thickness:2px}
+}
+#reading-progress {display:none;position:fixed;inset:0 0 auto;height:2px;z-index:7;transform-origin:0 0;transform:scaleX(0);background:var(--accent);pointer-events:none}
+html[data-finish]:not([data-finish=original]) #reading-progress {display:block}
+html[data-finish=graphite] #reading-progress {height:1px}
+#sample-message {position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);padding:.6rem .9rem;border-radius:6px;background:#252525;color:#fff;z-index:10;font-size:.85rem}
+@media(prefers-reduced-motion:reduce) {
+  #reading-progress {display:none!important}
+  :root[data-finish] :is(.button,.nav-item,.project-card,.button svg,summary,.text-link) {transition:none!important;transform:none!important}
+}

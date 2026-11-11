@@ -1,0 +1,65 @@
+[
+  {
+    "concept": "01",
+    "targets": [
+      {
+        "focus": "process",
+        "hash": "#process"
+      },
+      {
+        "focus": "coverage",
+        "hash": "#coverage"
+      },
+      {
+        "focus": "delivery",
+        "hash": "#delivery"
+      },
+      {
+        "focus": "questions",
+        "hash": "#questions"
+      }
+    ]
+  },
+  {
+    "concept": "02",
+    "targets": [
+      {
+        "focus": "process",
+        "hash": "#process"
+      },
+      {
+        "focus": "coverage",
+        "hash": "#coverage"
+      },
+      {
+        "focus": "delivery",
+        "hash": "#delivery"
+      },
+      {
+        "focus": "questions",
+        "hash": "#questions"
+      }
+    ]
+  },
+  {
+    "concept": "03",
+    "targets": [
+      {
+        "focus": "process",
+        "hash": "#process"
+      },
+      {
+        "focus": "coverage",
+        "hash": "#coverage"
+      },
+      {
+        "focus": "delivery",
+        "hash": "#delivery"
+      },
+      {
+        "focus": "questions",
+        "hash": "#questions"
+      }
+    ]
+  }
+]

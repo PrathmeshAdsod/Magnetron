@@ -1,0 +1,18 @@
+{
+  "snapshot": {
+    "verified": true,
+    "artifact_count": 1547,
+    "bytes": 8269678,
+    "evidence_class": "local_recovery_only",
+    "workers_activated": false
+  },
+  "restore": {
+    "verified": true,
+    "artifact_count": 1547,
+    "bytes": 8269678,
+    "evidence_class": "local_recovery_only",
+    "workers_activated": false
+  },
+  "snapshot_path": "C:\\Users\\prath\\OneDrive\\Desktop\\Magnetron\\.local\\recovery\\document-rag-final-20261108",
+  "restore_path": "C:\\Users\\prath\\OneDrive\\Desktop\\Magnetron\\.local\\recovery\\restored-document-rag-final-20261108"
+}

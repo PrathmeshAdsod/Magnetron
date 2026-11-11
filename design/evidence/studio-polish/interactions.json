@@ -1,0 +1,120 @@
+{
+  "modal": {
+    "modalBefore": {
+      "modalY": 0,
+      "pageY": 3354.39990234375
+    },
+    "modalAfter": {
+      "modalY": 8,
+      "pageY": 3354.39990234375
+    },
+    "outsideAfter": {
+      "modalY": 8,
+      "pageY": 3354.39990234375
+    },
+    "backward": {
+      "inside": true,
+      "text": "Preview request →"
+    },
+    "forward": "Close request preview",
+    "modalClosed": {
+      "focus": "Discuss a dataset ↗",
+      "open": false,
+      "stopped": false
+    }
+  },
+  "reduced": {
+    "animation": "none",
+    "buttonTransition": "0s",
+    "engine": "native",
+    "hidden": 0,
+    "motion": "reduced",
+    "pressed": "true"
+  },
+  "mobileMenu": {
+    "expanded": "false",
+    "focus": "Open navigation"
+  },
+  "mobileAnchor": {
+    "engine": "native",
+    "expanded": "false",
+    "focus": "coverage",
+    "hash": "#coverage"
+  },
+  "families": [
+    "Language & Reasoning",
+    "Agents & Computer Use",
+    "Images",
+    "Video",
+    "Audio & Speech",
+    "Tables & Time Series",
+    "Robotics & 3D"
+  ],
+  "feedbackEmpty": "Choose a review direction first.",
+  "feedbackSaved": "Changes requested; comment included. Saved in this page session only. No production authorized.",
+  "formEmpty": {
+    "emailMissing": true,
+    "fieldFont": "16px",
+    "focus": "request-email"
+  },
+  "formDraft": "Draft preview only.\n\nNothing was sent. Your example request is visible only in this page session.\n\nDataset family: Language & Reasoning. Goal: Extract invoice totals from realistic authorized inputs.\n\nEdit draft",
+  "faqOpen": "",
+  "mobileContrastFailures": [],
+  "skip": {
+    "outline": "solid",
+    "text": "Skip to content"
+  },
+  "skipTarget": "main",
+  "wheel": {
+    "before": 2011.199951171875,
+    "after": 3261.60009765625,
+    "engine": "eased",
+    "header": true,
+    "progress": "scaleX(0.878191)"
+  },
+  "familyHover": {
+    "arrowTransform": "matrix(1, 0, 0, 1, 2, -2)",
+    "heading": "Robotics & 3D",
+    "hovered": true,
+    "pressed": "true"
+  },
+  "motionRestored": {
+    "engine": "eased",
+    "motion": "full"
+  },
+  "activeNavigation": "Data families",
+  "navigationAtTop": {
+    "active": 0,
+    "scrollY": 0
+  },
+  "finalTabBackward": true,
+  "finalTabForward": "Close request preview",
+  "finalState": {
+    "engine": "eased",
+    "font": "Geist, Arial, sans-serif",
+    "labelFont": "\"Geist Mono\", Consolas, monospace",
+    "motion": "full",
+    "pending": 0
+  },
+  "desktopContrastFailures": [],
+  "navigation": [
+    {
+      "focus": "process",
+      "hash": "#process"
+    },
+    {
+      "focus": "coverage",
+      "hash": "#coverage"
+    },
+    {
+      "focus": "delivery",
+      "hash": "#delivery"
+    },
+    {
+      "focus": "questions",
+      "hash": "#questions"
+    }
+  ],
+  "console": [],
+  "captureNote": "Full-page capture timed out; final evidence uses actual viewport screenshots."
+}

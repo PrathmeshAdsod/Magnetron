@@ -1,0 +1,11 @@
+{
+  "images": {
+    "javascript": "sha256:ba849c60be29959425b8734d57b8b4b7d56f98edd9504c9af091d5281095a71e",
+    "media": "sha256:8a5422d64be875a8ef27c8dbcefb4f1775b451452e29e6374a8ac806edcaa722",
+    "python": "sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db"
+  },
+  "scope": "local-only; not a production hostile-code sandbox",
+  "parser_digest": "0d637a8b0670904f57a8a1a71ea71124d4a3c2e36b2b34af1130f82492a42c3f",
+  "built_at": "2026-11-07T17:51:29.8033866Z",
+  "policy_digest": "46ea97323e917a833dcdb6d471e7b90a0d90805525e9a1179060d21d1a0030a4"
+}

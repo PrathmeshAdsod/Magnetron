@@ -1,0 +1,36 @@
+# Live integrations, implementation gaps and approval scopes
+
+8 November 2026. No activation is requested in this local increment. Keep provider calls, private-data egress and cloud deployment off. Credentials belong in the chosen secret manager or local operator environment, never chat, source files or UI text.
+
+## What the next approval must name
+
+| Workstream | Current evidence | Remaining work before/with activation | Required scoped input or approval |
+|---|---|---|---|
+| Shared model access | Disabled twenty-model discovered candidate pool; strict native transport, money and receipt contracts tested with fixtures | Select eligible routes; implement/qualify direct and asynchronous modality endpoints where needed; execute capped failure/cost/quality comparisons | Provider/account, endpoint/model versions, approved data classes, region/retention/terms, per-call/run/daily caps, stop rules and owner |
+| OpenAI web search | Responses search adapter contract-tested; project source reviews, snapshots and separate row-gap queue | Wire authorized live search/fetch persistence and actual receipts; verify provenance/freshness/rights, query redaction and failed/partial results | OpenAI account/project, exact public query scope and domains, search cap; separate explicit approval for any private content sent externally |
+| Customer documents and RAG | Isolated native PDF/DOCX/text/Markdown/HTML/CSV/JSONL ingestion, preserved originals and section/page locators; reviewed missing-page transcripts; immutable lexical hybrid index and shared bounded packs; original/review/version/freshness checks and gaps | Automatic OCR, external semantic embeddings/reranking/entailment, complex unsupported formats, cloud retention/deletion and large-corpus qualification | Approved document classes and storage scope; specific vendor/data/retention permission for external OCR/embeddings/judges. See DOCUMENT_RAG_VERIFIER_READINESS.md; no live activation |
+| Firebase identity | Injected verifier and invitation/membership contract tests; fixture UI identity | Real onboarding/login integration, operator separation and role UX; revoked/expired-token and tenant staging tests | Exact Firebase/GCP project and authorized auth configuration; user handles account/login/OTP |
+| Neon PostgreSQL | Disposable PG18.6 restricted-role RLS, isolation/concurrency and migration tests | Confirm pooling role/context, backups, migration rollout/recovery and load; execute staging checks | Exact Neon project/database/branch, least-privilege identities, region/budget and reviewed migration scope. Production migration is a separate approval |
+| R2 and static hosting | Explicit target/conditional object SDK seams; local immutable artifacts and portable bundles | Bucket policies, encryption/retention/deletion, bounded upload/download, origin rules, export access and real object tests | Exact Cloudflare account/bucket/site/domain, access policy and cost cap. Public hosting/DNS changes require explicit approval |
+| Cloud Run/Tasks/Jobs | SDK/HTTP OIDC, dispatch and durable-ledger tests; local finite workers | Production images/IaC/composition, independently authenticated roles, capacity/backpressure, live cancellation/callback/unknown-outcome reconciliation | Exact GCP project/region/service accounts/queues, budgets and private staging scope; public deployment separate |
+| MLflow | Actual local metadata-only SDK projection, replay and outage tests | Choose private tracking/artifact target, authentication, retention and operations; verify access isolation and failure behavior | Exact private endpoint/storage, allowed metadata, credentials outside chat/code and spend cap; no private samples by default |
+| Production security and operations | Local denial tests, constrained containers, integrity, withdrawal, snapshots and inactive restore copies | Independent sandbox/security review, cloud recovery/deletion/cost/load drills, monitoring/runbooks and authentic content review | Specific staging/security scope and targets; production release remains an independent evidence-based approval |
+
+Adapters are not active services. Some rows require further implementation as well as approval; supplying keys alone does not finish them. The public production profile deliberately rejects activation. Do not weaken that guard to make a demo deploy.
+
+## Harness-specific qualification
+
+| Family | Locally exercised | Still required for commercial claims |
+|---|---|---|
+| Language/reasoning | Four typed rule/calculation/scheduling/multilingual-slot paths; source/claim and improvement mechanics | Real domain applicability, calibrated semantic/alternative-answer judgments, independent fresh expert cases and downstream utility |
+| Agents/computer use | Four state/permission/trace paths; actual narrow Python multi-file and JavaScript sandbox behavior | Arbitrary patches/private SDKs/GUI grounding, valid alternatives, adversarial sandbox assessment and distributed isolation |
+| Images | Four actual pixel/chart/edit/view contracts; licensed natural photograph inspection and region observations | Calibrated OCR/vision/editor/identity judges and fresh natural/industrial cases; direct synthesis/edit endpoint qualification |
+| Video | Four full-decoded authored temporal contracts; licensed natural clip/time-window observations | Natural events/identity, long-form temporal and AV alignment, qualified synthesis endpoints and human adjudication |
+| Audio/speech | Four signal/annotation contracts, real recorded speech decoding, WER/CER/critical anchors/speaker-time metrics | Actual acoustic/ASR/TTS/multilingual/prosody/overlap judgments, listener calibration and fresh speech cases. All-four-path creation remains held locally |
+| Tables/time series | Four relational/point-in-time/lag/declared privacy-witness paths; descriptive CDF/moments/lag/copy probes | Joint/conditional fidelity, causal and predictive utility, formal privacy accounting and empirical attack audits, fresh real distributions |
+| Robotics/3D | Four transform/action/fit/projection contracts | Authorized simulator/physical/CAD evidence, feasibility/safety/calibration and representative task qualification; simulation runtime remains deferred |
+| Bespoke/cross-harness | Reviewed versioned declarative row/dataset verifiers with authored controls and exact owner activation; pinned across creation/improvement/release; native unknowns retained | Client-specific contracts, further proprietary compiled verifiers where the DSL is insufficient, actual alignment/error-budget evaluation and fresh qualified cohorts. No arbitrary uploaded executable plugins |
+
+For every paid experiment, prepare a versioned experiment card with baseline, hard gates, fresh groups, budget reservations, error/cost/latency records and stop criteria. Research improvements need measured evidence before promotion. Natural-error calibration, semantic near-duplicate tests, distribution independence, privacy and learning gains are not established by local control success. The broader advanced casebook remains an acceptance program, not an implemented-performance claim.
+
+Training, compression, simulation execution, account-wide shared project knowledge and the online Decision API stay deferred. No local change in this pass reopens those scope/vendor decisions.

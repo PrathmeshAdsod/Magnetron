@@ -1,0 +1,9 @@
+{
+  "policy_digest": "a6733012042a20c4742d1fe640072d05933d31441cb5f84b98207f91a1b04d68",
+  "sandbox_policy_digest": "46ea97323e917a833dcdb6d471e7b90a0d90805525e9a1179060d21d1a0030a4",
+  "confinement_source_digest": "0e4ee99cf5c8d96bb3544ca627b6e24e05100e35326a5375c90d955ffde9479c",
+  "image_id": "sha256:a211380425b7e0ee7002568f0d7ffc86fe2ac5c95e4087c8dbb47d188764dda8",
+  "parser_digest": "15e2150ae27eef8374236f01c030aaddf944dc3ac9a5f361ad181038a0a3eb00",
+  "built_at": "2026-11-07T23:58:25.2539622Z",
+  "scope": "local isolated parsing; no OCR or model inference; not production hostile-parser certification"
+}

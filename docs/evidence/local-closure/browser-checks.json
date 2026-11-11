@@ -1,0 +1,230 @@
+{
+  "desktop": [
+    {
+      "family": "Agents & Computer Use",
+      "media": [],
+      "overflow": false,
+      "states": [
+        "57 / 57 tasks finished. Zero scientifically qualified records."
+      ],
+      "width": 1536
+    },
+    {
+      "family": "Images",
+      "media": [
+        {
+          "error": null,
+          "ready": false,
+          "tag": "IMG"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "IMG"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "IMG"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "IMG"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "IMG"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "IMG"
+        }
+      ],
+      "overflow": false,
+      "states": [
+        "57 / 57 tasks finished. Zero scientifically qualified records."
+      ],
+      "width": 1536
+    },
+    {
+      "family": "Video",
+      "media": [
+        {
+          "error": null,
+          "ready": false,
+          "tag": "VIDEO"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "VIDEO"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "VIDEO"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "VIDEO"
+        }
+      ],
+      "overflow": false,
+      "states": [
+        "57 / 57 tasks finished. Zero scientifically qualified records."
+      ],
+      "width": 1536
+    },
+    {
+      "family": "Audio & Speech",
+      "media": [
+        {
+          "error": null,
+          "ready": false,
+          "tag": "AUDIO"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "AUDIO"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "AUDIO"
+        },
+        {
+          "error": null,
+          "ready": false,
+          "tag": "AUDIO"
+        }
+      ],
+      "overflow": false,
+      "states": [
+        "21 / 21 tasks finished. Zero scientifically qualified records."
+      ],
+      "width": 1536
+    },
+    {
+      "family": "Tables & Time Series",
+      "media": [],
+      "overflow": false,
+      "states": [
+        "57 / 57 tasks finished. Zero scientifically qualified records."
+      ],
+      "width": 1536
+    },
+    {
+      "family": "Robotics & 3D",
+      "media": [],
+      "overflow": false,
+      "states": [
+        "57 / 57 tasks finished. Zero scientifically qualified records."
+      ],
+      "width": 1536
+    }
+  ],
+  "mobile320": [
+    {
+      "family": "Language & Reasoning",
+      "height": 740,
+      "overflow": false,
+      "project": "Local closure \u00e2\u20ac\u201d Language & Reasoning",
+      "width": 320
+    },
+    {
+      "family": "Agents & Computer Use",
+      "height": 740,
+      "overflow": false,
+      "project": "Local closure \u00e2\u20ac\u201d Agents & Computer Use",
+      "width": 320
+    },
+    {
+      "family": "Images",
+      "height": 740,
+      "overflow": false,
+      "project": "Local closure \u00e2\u20ac\u201d Images",
+      "width": 320
+    },
+    {
+      "family": "Video",
+      "height": 740,
+      "overflow": false,
+      "project": "Local closure \u00e2\u20ac\u201d Video",
+      "width": 320
+    },
+    {
+      "family": "Audio & Speech",
+      "height": 740,
+      "overflow": false,
+      "project": "Local closure \u00e2\u20ac\u201d Audio & Speech",
+      "width": 320
+    },
+    {
+      "family": "Tables & Time Series",
+      "height": 740,
+      "overflow": false,
+      "project": "Local closure \u00e2\u20ac\u201d Tables & Time Series",
+      "width": 320
+    },
+    {
+      "family": "Robotics & 3D",
+      "height": 740,
+      "overflow": false,
+      "project": "Local closure \u00e2\u20ac\u201d Robotics & 3D",
+      "width": 320
+    }
+  ],
+  "language": {
+    "desktopWidth": 1536,
+    "mobileWidths": [
+      390,
+      320
+    ],
+    "delivery": "released",
+    "actualDownload": "C:/Users/prath/Downloads/magnetron-local-review.zip",
+    "improvementDiagnosis": "opened existing workbench and saved a diagnosis",
+    "pendingEvaluation": "observed awaiting evaluation between generator and evaluator",
+    "separateBuildConsent": "unchecked disabled; explicit checkbox enabled"
+  },
+  "media": {
+    "images": {
+      "decoded": 6,
+      "width": 256
+    },
+    "video": {
+      "decoded": 4,
+      "playedFirstToEnd": true,
+      "duration_seconds": 2
+    },
+    "audio": {
+      "decoded": 4,
+      "playedFirstToEnd": true,
+      "mandatoryAcousticUnknown": 3,
+      "duration_seconds": 1
+    }
+  },
+  "custom": {
+    "feedbackScope": "record",
+    "directionInvalidated": true,
+    "coldReloadPreservesBriefAndTwoRequirements": true,
+    "renewedResearch": "preview_held",
+    "bothMissingRequirements": "unknown"
+  },
+  "roles": {
+    "timelineInspected": true,
+    "visibleFocus": true,
+    "execution": "compiled logical roles, no live agents",
+    "decisionHistoryTabIndex": 0,
+    "visibleFocusOn": [
+      "Evaluator control results",
+      "Improve this checkpoint"
+    ]
+  },
+  "viewportReset": true,
+  "privateDataEgress": false
+}

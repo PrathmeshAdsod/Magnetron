@@ -1,0 +1,523 @@
+{
+  "documents": {
+    "source_ready": true,
+    "snapshot_id": "1ea44a5c308040999b6a7615792219b9",
+    "ingestion": {
+      "id": "2cc14886d32e47fea9c6b288250ddd88",
+      "revision": 3,
+      "state": "review_ready",
+      "plan_id": "7202e0d6bece43aaa9d8da37b87a1aed",
+      "filename": "harbor-policy.pdf",
+      "format": "pdf",
+      "original_digest": "fb006006681600395756e39a59674b35b8fe603edafd336e02f8378c9abd8ca2",
+      "original_bytes": 1152,
+      "source_id": "7ba8260ba369448cb97ad9b66acd1976",
+      "attempts": 1,
+      "lease_until": 0,
+      "missing_pages": [],
+      "warnings": [
+        "PDF reading order, tables and hidden OCR layers require original-source review; no OCR executed"
+      ],
+      "last_error": null,
+      "extracted_chars": 250,
+      "receipt": {
+        "image_id": "sha256:a60f54945616409e1aca66f7950727fa0d1ef6bcc8039ff23c387c88cc6bbcdf",
+        "policy_digest": "46ea97323e917a833dcdb6d471e7b90a0d90805525e9a1179060d21d1a0030a4",
+        "container_id": "f2040c987f14cd7228989cf0945bdcada223df59d7ff71afc58a9c65754a53f3",
+        "elapsed_ms": 844,
+        "exit_code": 0,
+        "reason": null,
+        "stdout_digest": "ac92212932e2334b70f54913d37ce63ab8752a43a7fc323422de96b97304d61d",
+        "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_bytes": 0,
+        "policy": {
+          "version": "local-container-v1",
+          "network": "none",
+          "user": "65534:65534",
+          "cpus": "1",
+          "memory": "384m",
+          "pids": 48,
+          "wall_seconds": 18,
+          "code_wall_seconds": 4,
+          "code_output_bytes": 65536,
+          "media_output_bytes": 4500000,
+          "max_attempts": 2,
+          "concurrency": 1,
+          "scope": "local_only_not_hostile_multitenant_qualified"
+        },
+        "confinement": {
+          "NetworkMode": "none",
+          "ReadonlyRootfs": true,
+          "Memory": 402653184,
+          "MemorySwap": 402653184,
+          "NanoCpus": 1000000000,
+          "PidsLimit": 48,
+          "CapDrop": [
+            "ALL"
+          ],
+          "SecurityOpt": [
+            "no-new-privileges:true"
+          ]
+        }
+      },
+      "parser_ready": true,
+      "live_calls": false,
+      "scope": "local extraction; original and source eligibility require owner review"
+    }
+  },
+  "transcript": {
+    "source_ready": true,
+    "snapshot_id": "e2b4404627c04ef1af4a8ead9eda0420",
+    "ingestion": {
+      "id": "4793abf27f474f54a9651be42f838f91",
+      "revision": 4,
+      "state": "review_ready",
+      "plan_id": "c74fd48e8f4741cdb960ec91c8714844",
+      "filename": "harbor-scanned.pdf",
+      "format": "pdf",
+      "original_digest": "e5fd45013d1ecda1dc7551ca2848e01801f2b2c5aed54fdd661077c6fc8152f9",
+      "original_bytes": 16923,
+      "source_id": "84c7ca795e214f59bb0362e0de78887a",
+      "attempts": 1,
+      "lease_until": 0,
+      "missing_pages": [],
+      "warnings": [
+        "PDF reading order, tables and hidden OCR layers require original-source review; no OCR executed"
+      ],
+      "last_error": null,
+      "extracted_chars": 112,
+      "receipt": {
+        "image_id": "sha256:a60f54945616409e1aca66f7950727fa0d1ef6bcc8039ff23c387c88cc6bbcdf",
+        "policy_digest": "46ea97323e917a833dcdb6d471e7b90a0d90805525e9a1179060d21d1a0030a4",
+        "container_id": "d19636dda0d5d3970b3376f1514cd0207f7add7ba710d75ec18296c31d70662f",
+        "elapsed_ms": 922,
+        "exit_code": 0,
+        "reason": null,
+        "stdout_digest": "8e9c30e47eb631fb9826a0cd1ab7a8ed0b0c1afef17db01404e73ec5b80875ec",
+        "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_bytes": 0,
+        "policy": {
+          "version": "local-container-v1",
+          "network": "none",
+          "user": "65534:65534",
+          "cpus": "1",
+          "memory": "384m",
+          "pids": 48,
+          "wall_seconds": 18,
+          "code_wall_seconds": 4,
+          "code_output_bytes": 65536,
+          "media_output_bytes": 4500000,
+          "max_attempts": 2,
+          "concurrency": 1,
+          "scope": "local_only_not_hostile_multitenant_qualified"
+        },
+        "confinement": {
+          "NetworkMode": "none",
+          "ReadonlyRootfs": true,
+          "Memory": 402653184,
+          "MemorySwap": 402653184,
+          "NanoCpus": 1000000000,
+          "PidsLimit": 48,
+          "CapDrop": [
+            "ALL"
+          ],
+          "SecurityOpt": [
+            "no-new-privileges:true"
+          ]
+        }
+      },
+      "parser_ready": true,
+      "live_calls": false,
+      "scope": "local extraction; original and source eligibility require owner review"
+    }
+  },
+  "delivery": {
+    "project_id": "bbf9a335f49444d8bff87acffecd6842",
+    "campaign_id": "1c39b2ba420e40eeb63538777db9cd9b",
+    "checkpoint_id": "b4aef88bf1464e8fa138cb8ca47cdb28",
+    "verifier_id": "85962b2745ce40c0864b669271f17b6e",
+    "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+    "state": "released",
+    "visible_records": 8,
+    "portable_evaluation_traces": 8,
+    "current": true,
+    "scientific_qualification": false,
+    "url": "http://127.0.0.1:5187/?project=bbf9a335f49444d8bff87acffecd6842&view=creation",
+    "review": {
+      "eligible": 8,
+      "pass": 8,
+      "fail": 0,
+      "hold": 0,
+      "quarantined": 0,
+      "coverage_pass_counts": {
+        "L1": 2,
+        "L2": 2,
+        "L3": 2,
+        "L4": 2
+      },
+      "input_duplicates": 0,
+      "protected_input_overlap": 0,
+      "protected_group_leakage": false,
+      "distinct_declared_groups": 8,
+      "local_pass": true,
+      "semantic_near_duplicates": "not_measured",
+      "scientifically_qualified": 0,
+      "population_defect_rate": "not_estimated",
+      "qualification": {
+        "pass": 4
+      },
+      "qualification_coverage": {
+        "L1": 1,
+        "L2": 1,
+        "L3": 1,
+        "L4": 1
+      },
+      "sealed_count": 4,
+      "sealed_evaluated": false,
+      "calibration_contract_pass": true,
+      "requested_records": 8,
+      "limit": "Fresh authored controls and exact checks only; no natural-error, domain, privacy, physical or downstream qualification"
+    },
+    "binding": null,
+    "evaluation_evidence": {
+      "binding_digest": "62d93ebca4cc4eafb04c8f070a8d7417b6c732b74eae84e672410f0eb6243e70",
+      "capability_qualified": false,
+      "context": {
+        "custom_verifiers": [
+          {
+            "artifact_digest": "0edb1686d407499614bfc656e396bcf9f01f012a86498a0f7dfcf4fc85fbe9d3",
+            "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+            "engine": "46a18e72b3b8c518b6248268fdbf7e88a6c60a5623c3995af5d893dbedd5ab2c",
+            "id": "85962b2745ce40c0864b669271f17b6e",
+            "key": "structured_target",
+            "review_digest": "1e8dff6b1e5f3686380c28ab8bc4688ca31e1466c5f6aa84ac7e655b2ebc354b",
+            "version": 1
+          }
+        ],
+        "snapshot_digest": "91a023a94bf7e92da1327ae5f6cf4a2387dc83c3264a5a02e3cfc26685c73287",
+        "snapshot_id": "6c2d2db499f84ad5a33b751f7d916889"
+      },
+      "custom_verifier_binding": [
+        {
+          "artifact_digest": "0edb1686d407499614bfc656e396bcf9f01f012a86498a0f7dfcf4fc85fbe9d3",
+          "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+          "engine": "46a18e72b3b8c518b6248268fdbf7e88a6c60a5623c3995af5d893dbedd5ab2c",
+          "id": "85962b2745ce40c0864b669271f17b6e",
+          "key": "structured_target",
+          "review_digest": "1e8dff6b1e5f3686380c28ab8bc4688ca31e1466c5f6aa84ac7e655b2ebc354b",
+          "version": 1
+        }
+      ],
+      "record_evaluations": {
+        "L1-129346-development": {
+          "checks": [
+            {
+              "key": "temporal_exception_semantics",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Replay visible fictional rules by jurisdiction, availability, effective interval and exception priority"
+            },
+            {
+              "key": "custom_structured_target_target_object",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "The target must be a structured JSON object.; declared local rule only"
+            },
+            {
+              "key": "additional_client_structure",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Reviewed local declarative criteria; scientific qualification remains separate"
+            }
+          ],
+          "custom_verifiers": [
+            {
+              "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+              "gate": "pass",
+              "key": "structured_target",
+              "qualification": "local_contract_not_expert_validation",
+              "review_digest": "1e8dff6b1e5f3686380c28ab8bc4688ca31e1466c5f6aa84ac7e655b2ebc354b",
+              "verifier_engine": "3ef2a21f059cd39ab22389b727f8bdd48fa683747fe30e19bd8b5b9422b8bfa6"
+            }
+          ],
+          "gate": "pass",
+          "record_digest": "f024e30f07c04d1f65ca37695fcbfd5341e513e12aec5f8609a895f0560bedc0"
+        },
+        "L1-357388-development": {
+          "checks": [
+            {
+              "key": "temporal_exception_semantics",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Replay visible fictional rules by jurisdiction, availability, effective interval and exception priority"
+            },
+            {
+              "key": "custom_structured_target_target_object",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "The target must be a structured JSON object.; declared local rule only"
+            },
+            {
+              "key": "additional_client_structure",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Reviewed local declarative criteria; scientific qualification remains separate"
+            }
+          ],
+          "custom_verifiers": [
+            {
+              "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+              "gate": "pass",
+              "key": "structured_target",
+              "qualification": "local_contract_not_expert_validation",
+              "review_digest": "1e8dff6b1e5f3686380c28ab8bc4688ca31e1466c5f6aa84ac7e655b2ebc354b",
+              "verifier_engine": "3ef2a21f059cd39ab22389b727f8bdd48fa683747fe30e19bd8b5b9422b8bfa6"
+            }
+          ],
+          "gate": "pass",
+          "record_digest": "117d6ca5af7636ce57a158a17b0a941eab93e37d5559297bf0e0ed74688c44bf"
+        },
+        "L2-502312-development": {
+          "checks": [
+            {
+              "key": "period_unit_revision_consistency",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Select only available same-period/unit facts and independently sum cents"
+            },
+            {
+              "key": "custom_structured_target_target_object",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "The target must be a structured JSON object.; declared local rule only"
+            },
+            {
+              "key": "additional_client_structure",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Reviewed local declarative criteria; scientific qualification remains separate"
+            }
+          ],
+          "custom_verifiers": [
+            {
+              "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+              "gate": "pass",
+              "key": "structured_target",
+              "qualification": "local_contract_not_expert_validation",
+              "review_digest": "1e8dff6b1e5f3686380c28ab8bc4688ca31e1466c5f6aa84ac7e655b2ebc354b",
+              "verifier_engine": "3ef2a21f059cd39ab22389b727f8bdd48fa683747fe30e19bd8b5b9422b8bfa6"
+            }
+          ],
+          "gate": "pass",
+          "record_digest": "c199d007750f8fa75936d818bcaee1ddcff1e347d6c02ae7cb2929dbd537c425"
+        },
+        "L2-527736-development": {
+          "checks": [
+            {
+              "key": "period_unit_revision_consistency",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Select only available same-period/unit facts and independently sum cents"
+            },
+            {
+              "key": "custom_structured_target_target_object",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "The target must be a structured JSON object.; declared local rule only"
+            },
+            {
+              "key": "additional_client_structure",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Reviewed local declarative criteria; scientific qualification remains separate"
+            }
+          ],
+          "custom_verifiers": [
+            {
+              "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+              "gate": "pass",
+              "key": "structured_target",
+              "qualification": "local_contract_not_expert_validation",
+              "review_digest": "1e8dff6b1e5f3686380c28ab8bc4688ca31e1466c5f6aa84ac7e655b2ebc354b",
+              "verifier_engine": "3ef2a21f059cd39ab22389b727f8bdd48fa683747fe30e19bd8b5b9422b8bfa6"
+            }
+          ],
+          "gate": "pass",
+          "record_digest": "fd9da13fe3d9074fe0c26447049e0033b06f31bec4bcb87f2d0c6eee43feb95a"
+        },
+        "L3-227651-development": {
+          "checks": [
+            {
+              "key": "independent_constraint_witness",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Accept any valid schedule; enumerate bounded domain only to establish existence/infeasibility"
+            },
+            {
+              "key": "custom_structured_target_target_object",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "The target must be a structured JSON object.; declared local rule only"
+            },
+            {
+              "key": "additional_client_structure",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Reviewed local declarative criteria; scientific qualification remains separate"
+            }
+          ],
+          "custom_verifiers": [
+            {
+              "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+              "gate": "pass",
+              "key": "structured_target",
+              "qualification": "local_contract_not_expert_validation",
+              "review_digest": "1e8dff6b1e5f3686380c28ab8bc4688ca31e1466c5f6aa84ac7e655b2ebc354b",
+              "verifier_engine": "3ef2a21f059cd39ab22389b727f8bdd48fa683747fe30e19bd8b5b9422b8bfa6"
+            }
+          ],
+          "gate": "pass",
+          "record_digest": "0057fc308aa52fe3d316f6d5fcc57e2160047132f6fa6e8870c6418396aa99e3"
+        },
+        "L3-794795-development": {
+          "checks": [
+            {
+              "key": "independent_constraint_witness",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Accept any valid schedule; enumerate bounded domain only to establish existence/infeasibility"
+            },
+            {
+              "key": "custom_structured_target_target_object",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "The target must be a structured JSON object.; declared local rule only"
+            },
+            {
+              "key": "additional_client_structure",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Reviewed local declarative criteria; scientific qualification remains separate"
+            }
+          ],
+          "custom_verifiers": [
+            {
+              "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+              "gate": "pass",
+              "key": "structured_target",
+              "qualification": "local_contract_not_expert_validation",
+              "review_digest": "1e8dff6b1e5f3686380c28ab8bc4688ca31e1466c5f6aa84ac7e655b2ebc354b",
+              "verifier_engine": "3ef2a21f059cd39ab22389b727f8bdd48fa683747fe30e19bd8b5b9422b8bfa6"
+            }
+          ],
+          "gate": "pass",
+          "record_digest": "6473e4d29a709ef773987a6c6defaea35ab87db0f140677ee91d27afce02672c"
+        },
+        "L4-325466-development": {
+          "checks": [
+            {
+              "key": "critical_meaning_anchors",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Compare reviewed negation/action/amount/currency anchors; free prose is outside this check"
+            },
+            {
+              "key": "custom_structured_target_target_object",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "The target must be a structured JSON object.; declared local rule only"
+            },
+            {
+              "key": "additional_client_structure",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Reviewed local declarative criteria; scientific qualification remains separate"
+            }
+          ],
+          "custom_verifiers": [
+            {
+              "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+              "gate": "pass",
+              "key": "structured_target",
+              "qualification": "local_contract_not_expert_validation",
+              "review_digest": "1e8dff6b1e5f3686380c28ab8bc4688ca31e1466c5f6aa84ac7e655b2ebc354b",
+              "verifier_engine": "3ef2a21f059cd39ab22389b727f8bdd48fa683747fe30e19bd8b5b9422b8bfa6"
+            }
+          ],
+          "gate": "pass",
+          "record_digest": "2932e6f47982b881c95431e65f208646c9e8354cd034317c6b0ced1386c6de22"
+        },
+        "L4-484865-development": {
+          "checks": [
+            {
+              "key": "critical_meaning_anchors",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Compare reviewed negation/action/amount/currency anchors; free prose is outside this check"
+            },
+            {
+              "key": "custom_structured_target_target_object",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "The target must be a structured JSON object.; declared local rule only"
+            },
+            {
+              "key": "additional_client_structure",
+              "mandatory": true,
+              "outcome": "pass",
+              "reason": "Reviewed local declarative criteria; scientific qualification remains separate"
+            }
+          ],
+          "custom_verifiers": [
+            {
+              "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+              "gate": "pass",
+              "key": "structured_target",
+              "qualification": "local_contract_not_expert_validation",
+              "review_digest": "1e8dff6b1e5f3686380c28ab8bc4688ca31e1466c5f6aa84ac7e655b2ebc354b",
+              "verifier_engine": "3ef2a21f059cd39ab22389b727f8bdd48fa683747fe30e19bd8b5b9422b8bfa6"
+            }
+          ],
+          "gate": "pass",
+          "record_digest": "2ac63acb99a5090314aa9f9750b7fe9328ebe403dd65fc16dbf3093809961b34"
+        }
+      },
+      "review": {
+        "calibration_contract_pass": true,
+        "coverage_pass_counts": {
+          "L1": 2,
+          "L2": 2,
+          "L3": 2,
+          "L4": 2
+        },
+        "distinct_declared_groups": 8,
+        "eligible": 8,
+        "fail": 0,
+        "hold": 0,
+        "input_duplicates": 0,
+        "limit": "Fresh authored controls and exact checks only; no natural-error, domain, privacy, physical or downstream qualification",
+        "local_pass": true,
+        "pass": 8,
+        "population_defect_rate": "not_estimated",
+        "protected_group_leakage": false,
+        "protected_input_overlap": 0,
+        "qualification": {
+          "pass": 4
+        },
+        "qualification_coverage": {
+          "L1": 1,
+          "L2": 1,
+          "L3": 1,
+          "L4": 1
+        },
+        "quarantined": 0,
+        "requested_records": 8,
+        "scientifically_qualified": 0,
+        "sealed_count": 4,
+        "sealed_evaluated": false,
+        "semantic_near_duplicates": "not_measured"
+      },
+      "spec_digest": "92072cc5a45d753353e7291b7fdb1debcf0b08c4e613e4e7887a78bd254785b4"
+    }
+  }
+}

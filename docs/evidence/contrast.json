@@ -1,0 +1,72 @@
+[
+  {
+    "failures": [],
+    "view": "overview",
+    "width": 390
+  },
+  {
+    "failures": [],
+    "view": "brief",
+    "width": 390
+  },
+  {
+    "failures": [],
+    "view": "dataset",
+    "width": 390
+  },
+  {
+    "failures": [],
+    "view": "improve",
+    "width": 390
+  },
+  {
+    "failures": [],
+    "view": "changes",
+    "width": 390
+  },
+  {
+    "failures": [],
+    "view": "versions",
+    "width": 390
+  },
+  {
+    "failures": [],
+    "view": "evidence",
+    "width": 390
+  },
+  {
+    "failures": [],
+    "view": "overview",
+    "width": 1440
+  },
+  {
+    "failures": [],
+    "view": "brief",
+    "width": 1440
+  },
+  {
+    "failures": [],
+    "view": "dataset",
+    "width": 1440
+  },
+  {
+    "failures": [],
+    "view": "improve",
+    "width": 1440
+  },
+  {
+    "failures": [],
+    "view": "changes",
+    "width": 1440
+  },
+  {
+    "failures": [],
+    "view": "versions",
+    "width": 1440
+  },
+  {
+    "failures": [],
+    "view": "evidence",
+    "width": 1440
+  }
+]

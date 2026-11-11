@@ -1,0 +1,64 @@
+{
+  "schema_version": "runtime-skill-v1",
+  "id": "evaluation-and-feedback-calibration",
+  "version": "0.1.0",
+  "description": "Owner-authored evaluation-and-feedback-calibration planning instructions; fixture review only, scientific benefit unmeasured.",
+  "provenance": "repository_authored_seed",
+  "usage_basis": "owner_authored_internal",
+  "evidence_status": "authored_unqualified",
+  "families": [
+    "Language & Reasoning",
+    "Agents & Computer Use",
+    "Images",
+    "Video",
+    "Audio & Speech",
+    "Tables & Time Series",
+    "Robotics & 3D"
+  ],
+  "phases": [
+    "evaluation",
+    "research"
+  ],
+  "purposes": [
+    "development"
+  ],
+  "input_schema": {
+    "id": "requirement-v1",
+    "version": "1.0.0",
+    "digest": "d8b3e80e8bcae539102f1111dd0ac9b80cfd71bbff035a06fede925fdbca843f"
+  },
+  "output_schema": {
+    "id": "instruction-proposal-v1",
+    "version": "1.0.0",
+    "digest": "d0184d4ed041c73236f59bb2e930e2b4a909789453f902c6aad1eb4158bb0d5c"
+  },
+  "instructions": {
+    "path": "SKILL.md",
+    "digest": "18d47e27fc0469ee032bbd985972cc313fd8fc9816d381a62529328be34c2c53",
+    "byte_size": 1629
+  },
+  "references": [
+    {
+      "id": "worksheet",
+      "file": {
+        "path": "references/feedback-worksheet.md",
+        "digest": "321aa9421540f4d3e6131e81da1894bc121f902396cc756a7b2e349bcd6e8236",
+        "byte_size": 558
+      },
+      "start_line": 1,
+      "end_line": 2,
+      "section_digest": "1eaf5eb3e71b90d617eaf1e2b2d50cf343f50dc5fc33ff0fffc8d7b08be340ae"
+    },
+    {
+      "id": "cautions",
+      "file": {
+        "path": "references/feedback-worksheet.md",
+        "digest": "321aa9421540f4d3e6131e81da1894bc121f902396cc756a7b2e349bcd6e8236",
+        "byte_size": 558
+      },
+      "start_line": 4,
+      "end_line": 4,
+      "section_digest": "7ef821e22d13f6b53fe10c677e2a56068e6d2ee3008e20bbb314b1a8529e691f"
+    }
+  ]
+}

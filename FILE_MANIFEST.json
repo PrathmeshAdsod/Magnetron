@@ -1,0 +1,222 @@
+[
+  {
+    "path": ".agents/skills/magnetron-contract-engineering/SKILL.md",
+    "size_bytes": 1578,
+    "sha256": "4732cd281311c1a88d39e1791644a43721789f5965e41ab7fe99aceb463cd5bd"
+  },
+  {
+    "path": ".agents/skills/magnetron-contract-engineering/references/change-record.md",
+    "size_bytes": 556,
+    "sha256": "cddbc20a307e36ffe8751cda689e0e9ff3592e1114c1ede9dae66db4abbef1d5"
+  },
+  {
+    "path": ".agents/skills/magnetron-design-research/SKILL.md",
+    "size_bytes": 1897,
+    "sha256": "e8e679ac6f3f187ff4f1bea461469350abcf7810459883baa8898ce96116385b"
+  },
+  {
+    "path": ".agents/skills/magnetron-design-research/references/review-checklist.md",
+    "size_bytes": 744,
+    "sha256": "9838d7678e25d9279aeed6b0176ba1690dfd89f993a61cb7719a905175b1ccd9"
+  },
+  {
+    "path": ".agents/skills/magnetron-experiment-design/SKILL.md",
+    "size_bytes": 1761,
+    "sha256": "ac23ba14a4000a9d98105267460ba0e5bbb29e6a0000926fd1f33e7e0e38926a"
+  },
+  {
+    "path": ".agents/skills/magnetron-experiment-design/references/experiment-card.md",
+    "size_bytes": 583,
+    "sha256": "540cf3f0362f54843eb20ac2067d789162fdd42bd2e1aa39107d57693adb9229"
+  },
+  {
+    "path": ".agents/skills/magnetron-release-review/SKILL.md",
+    "size_bytes": 1634,
+    "sha256": "ac5531773f31cd1cc2ff0ecb187d28bd9d7f3cd02f88b019581b4398d790429d"
+  },
+  {
+    "path": ".agents/skills/magnetron-release-review/references/readiness-record.md",
+    "size_bytes": 401,
+    "sha256": "524068d021984ba3a70f85af6f6118f5dad63b95222cffe329ab4118e36dcab0"
+  },
+  {
+    "path": "00_START_HERE.md",
+    "size_bytes": 2756,
+    "sha256": "c33e2f7782d3aa4fa8be4fffa3c3453ebfe65910c7b30868d4ddb1f24caf9cb6"
+  },
+  {
+    "path": "01_MASTER_CODEX_PROMPT.md",
+    "size_bytes": 22975,
+    "sha256": "b00eb42a6b63ca14335d9308d434cf810e5ddca7ebe3b85983555fbb8b26a710"
+  },
+  {
+    "path": "02_CURRENT_DECISIONS.md",
+    "size_bytes": 8752,
+    "sha256": "909df36cac5534d759a4f584c348b1962c6167a97989072c3c4bd48be8447cea"
+  },
+  {
+    "path": "03_HARNESS_RESEARCH_AND_SKILLS.md",
+    "size_bytes": 8966,
+    "sha256": "b8af7eab7c873c525372845e0452ce636a43c94060259ba09d4e7d62629858b5"
+  },
+  {
+    "path": "04_ACCEPTANCE_AND_WORK_PLAN.md",
+    "size_bytes": 7710,
+    "sha256": "5dcce4799b60841fa0c2823fd9112700de98fdcb03297f73071b0a78c9edf34d"
+  },
+  {
+    "path": "AGENTS.md",
+    "size_bytes": 2681,
+    "sha256": "23b177853722c50654e61b75862c222973b4b9b303a991df02d482a7b4e6b23c"
+  },
+  {
+    "path": "PACKAGE_VALIDATION.json",
+    "size_bytes": 556,
+    "sha256": "a2426ad1b5235712eed7eb385466503376f7989d4259b1b1fee783122a7ae7e5"
+  },
+  {
+    "path": "PASTE_INTO_CODEX.txt",
+    "size_bytes": 3237,
+    "sha256": "ba9adfdfe7a828e823066ad56ead9620fdeb4bd6ff1a737d8351d654fdf7b55e"
+  },
+  {
+    "path": "REFERENCE_MANIFEST.json",
+    "size_bytes": 4403,
+    "sha256": "858385824147ad31bdf7e2c9c8481aa2042036fd17dcc8797b5467efc6d56448"
+  },
+  {
+    "path": "SOURCE_PROVENANCE.md",
+    "size_bytes": 2544,
+    "sha256": "6b7030db34ec0dc029b18e134850302cd27dd1e32232f62a1176d48818749b6b"
+  },
+  {
+    "path": "reference/Magnetron_Model_Access_ADR_v1.md",
+    "size_bytes": 23162,
+    "sha256": "1c7435c99393aa2e42648e9c71ddfe46573640e573eb5fa2f5793ee7dddd2a02"
+  },
+  {
+    "path": "reference/README.md",
+    "size_bytes": 985,
+    "sha256": "60cabddc26c096fa674d171505a6fc1d9134a13b3ff3224e878365c4edb31c1b"
+  },
+  {
+    "path": "reference/historical/ACCEPTANCE_TEST_MATRIX.md",
+    "size_bytes": 5738,
+    "sha256": "6126b5548cdc36de15c545d7f6647b2f27d32938a326e8e427abad92734f6759"
+  },
+  {
+    "path": "reference/historical/ARCHITECTURE_v3.md",
+    "size_bytes": 96022,
+    "sha256": "fa1c7ea27ea910331be4c28b8a0384bcb8a5278a983b60a1e0b96933e80eaed5"
+  },
+  {
+    "path": "reference/historical/CONTRACTS_AND_EVENTS.md",
+    "size_bytes": 11094,
+    "sha256": "ecd820f4b03d18ea057017b46e15eade27923c97d7cd9483dd0ce47d676d7932"
+  },
+  {
+    "path": "reference/historical/FUTURE_INTERFACE_CONTRACTS.md",
+    "size_bytes": 6478,
+    "sha256": "ab7f31a89a455c4fd5b16e8fd8801be06c1a6c4c7bc2f939b0aecf99e08f94ac"
+  },
+  {
+    "path": "reference/historical/Magnetron_Data_First_Architecture_v3.pdf",
+    "size_bytes": 461732,
+    "sha256": "1aa425f19c97a484de514d4f0f082be6e695cb010287e30b5841f00970869d09"
+  },
+  {
+    "path": "reference/historical/REPOSITORY_AND_OWNERSHIP.md",
+    "size_bytes": 8483,
+    "sha256": "ed97979abefecc61f5c2aba631a652064b01457061a998e626f9824c52ea1505"
+  },
+  {
+    "path": "reference/historical/VALIDATION_AND_LIMITATIONS.md",
+    "size_bytes": 1683,
+    "sha256": "5efa83bd799465454d2cd5677ab435637a0b6ae4cc99bc58e1d23719b8801f05"
+  },
+  {
+    "path": "reference/ui/Magnetron_Landing_Standalone.html",
+    "size_bytes": 45697,
+    "sha256": "4f30a3373522b31df77f6605eb2bb5f3c1e5a12d0eeeb83394bf0d83aaaf8861"
+  },
+  {
+    "path": "reference/ui/old_source/README.md",
+    "size_bytes": 1650,
+    "sha256": "2b19665ad4b1c6c89e5824e033138efe278071d5692efaf96d3a978d3a36f309"
+  },
+  {
+    "path": "reference/ui/old_source/app.js",
+    "size_bytes": 4625,
+    "sha256": "5da90344ae866d9066fdb37a6c6335c251aeaac20bc1ea1cb094368c196bcf28"
+  },
+  {
+    "path": "reference/ui/old_source/index.html",
+    "size_bytes": 19153,
+    "sha256": "e1aa2178dfb65311f9b945d4bdc89ef8b1e3230341b2a77411eda5eda96669ff"
+  },
+  {
+    "path": "reference/ui/old_source/styles.css",
+    "size_bytes": 21959,
+    "sha256": "2564e098c5cd86f5b0547e47d0ca6c4078d7667644773e2fffd66ce2b9fbf878"
+  },
+  {
+    "path": "runtime_skill_templates/evaluation-and-feedback-calibration/SKILL.md",
+    "size_bytes": 1629,
+    "sha256": "18d47e27fc0469ee032bbd985972cc313fd8fc9816d381a62529328be34c2c53"
+  },
+  {
+    "path": "runtime_skill_templates/evaluation-and-feedback-calibration/manifest.template.json",
+    "size_bytes": 400,
+    "sha256": "be1d7d909216e7543830869670d95e37ee93fed3038de19efe46afad13400415"
+  },
+  {
+    "path": "runtime_skill_templates/evaluation-and-feedback-calibration/references/feedback-worksheet.md",
+    "size_bytes": 558,
+    "sha256": "321aa9421540f4d3e6131e81da1894bc121f902396cc756a7b2e349bcd6e8236"
+  },
+  {
+    "path": "runtime_skill_templates/production-assurance/SKILL.md",
+    "size_bytes": 1751,
+    "sha256": "7cdc07b14b0116fc1106683a6c28805492240a0e378808a2056638431fddafbb"
+  },
+  {
+    "path": "runtime_skill_templates/production-assurance/manifest.template.json",
+    "size_bytes": 385,
+    "sha256": "f492f506ba0158d49cad6e5c801f5df175c15bf54a035ca1c256846d775a7b8a"
+  },
+  {
+    "path": "runtime_skill_templates/production-assurance/references/batch-review.md",
+    "size_bytes": 530,
+    "sha256": "1368c5dd8099efa5ba0ac5d2a1966dad4b110544ff102539754c3a9569dd46e6"
+  },
+  {
+    "path": "runtime_skill_templates/prompt-program-search/SKILL.md",
+    "size_bytes": 1800,
+    "sha256": "c4b9b97b51223dd60ae8e430149917d2bac20562f1ca591c31faa06023bc94ab"
+  },
+  {
+    "path": "runtime_skill_templates/prompt-program-search/manifest.template.json",
+    "size_bytes": 386,
+    "sha256": "4dc15977ce2ebb5dd1fa2587894fadc581415ab4cd9663c1e15c7b3a609d3911"
+  },
+  {
+    "path": "runtime_skill_templates/prompt-program-search/references/recipe-card.md",
+    "size_bytes": 565,
+    "sha256": "dd2f1174903cdbf3b74dbe2b7e7a612fa9773fe74a5d4a0f87bd5beb87da89c0"
+  },
+  {
+    "path": "runtime_skill_templates/requirement-to-data-contract/SKILL.md",
+    "size_bytes": 1614,
+    "sha256": "952517002ace4e559c09d795d94a12df630679e3ef1659fc0ddc8c1b7503e9ff"
+  },
+  {
+    "path": "runtime_skill_templates/requirement-to-data-contract/manifest.template.json",
+    "size_bytes": 393,
+    "sha256": "6a7441f3e1c5481b07d70ee100d62592e7d0ed4b7e8b957e7e39f06ae32b7e69"
+  },
+  {
+    "path": "runtime_skill_templates/requirement-to-data-contract/references/contract-worksheet.md",
+    "size_bytes": 610,
+    "sha256": "02f159e49b3c93ca71ea24283b2c2fc6814b216407bc2f8045040ff1f8e1dc0c"
+  }
+]

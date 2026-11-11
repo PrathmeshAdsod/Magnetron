@@ -1,0 +1,26 @@
+[
+  {
+    "file": "01-studio.html",
+    "one_h1": true,
+    "unique_ids": true,
+    "anchors_resolve": true,
+    "fields_labeled": true,
+    "external_requests_declared": false
+  },
+  {
+    "file": "02-editorial.html",
+    "one_h1": true,
+    "unique_ids": true,
+    "anchors_resolve": true,
+    "fields_labeled": true,
+    "external_requests_declared": false
+  },
+  {
+    "file": "03-evidence.html",
+    "one_h1": true,
+    "unique_ids": true,
+    "anchors_resolve": true,
+    "fields_labeled": true,
+    "external_requests_declared": false
+  }
+]

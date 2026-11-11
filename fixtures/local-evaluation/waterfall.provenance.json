@@ -1,0 +1,12 @@
+{
+  "source": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a7/V8.webm/V8.webm.240p.vp9.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:V8.webm",
+  "attribution": "BMKME, Rainbow over Murchison Falls National Park, 2024-12-23, Wiki Loves Earth 2025 Uganda",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "Commons 240p VP9 derivative; original natural scene retained, preview locally re-encoded",
+  "sha256": "2c5848b197543bce04c41eb2143fe36faaa434fcf117da59b8cc738e1f87bd8c",
+  "bytes": 210780,
+  "retrieved": "2026-11-07",
+  "usage": "Natural-scene media pipeline fixture; no qualified visual/temporal/AV labels"
+}

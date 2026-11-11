@@ -1,0 +1,29 @@
+{
+  "browser": "Authorized connected Chrome, localhost only",
+  "viewports": {
+    "desktop": [
+      1536,
+      686
+    ],
+    "mobile": [
+      320,
+      740
+    ]
+  },
+  "need_passage_filtering": true,
+  "claim_change_clears_quote_relation_and_consent": true,
+  "both_correct_owner_annotations_saved": true,
+  "all_three_local_checks": "pass",
+  "exact_json_registration": true,
+  "displayed_exact_integer_literal": "9007199254740993",
+  "one_unit_wrong_probe": "fail",
+  "correct_large_integer_probe": "pass",
+  "draft_remains_inactive": true,
+  "expanded_mobile_page_overflow": false,
+  "keyboard_focus_outline": "solid",
+  "font": "Geist, Arial, sans-serif",
+  "viewport_reset": true,
+  "unrelated_accounts_or_tabs_accessed": false,
+  "live_product_calls": false,
+  "source_assignment_controls_use": "owner assertion only; no factual/semantic qualification"
+}

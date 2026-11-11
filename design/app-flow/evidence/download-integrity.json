@@ -1,0 +1,7 @@
+{
+  "download_matches_served_fixture": true,
+  "zip_crc_passed": true,
+  "manifest_hashes_match": true,
+  "record_count": 3,
+  "evidence_class": "authored_fixture_not_qualified"
+}

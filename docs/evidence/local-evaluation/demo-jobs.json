@@ -1,0 +1,154 @@
+[
+  {
+    "family": "Agents & Computer Use",
+    "row_id": "ledger-python",
+    "job_id": "c509ef4330d7442283a42081bf3855f0",
+    "project_id": "66e24a3e4e43471ab538c95834457371",
+    "state": "completed",
+    "current": true,
+    "result_digest": "d8d21f7732a635e45dfa5ab4b3c37f98d2da926f4b761330565939c82af96b53",
+    "checks": [
+      {
+        "key": "isolated_execution",
+        "mandatory": true,
+        "outcome": "pass",
+        "reason": "Host-side behavioral oracle over bounded authored cases; no general coding qualification"
+      }
+    ],
+    "reviewer_count": null,
+    "capability_qualified": false
+  },
+  {
+    "family": "Agents & Computer Use",
+    "row_id": "cursor-python",
+    "job_id": "c81d644cca27494b9bd23e5e78db511c",
+    "project_id": "66e24a3e4e43471ab538c95834457371",
+    "state": "completed",
+    "current": true,
+    "result_digest": "db0f30a36417965690a9363d559bb5ccd4367fb83f0332458890d3605a94e356",
+    "checks": [
+      {
+        "key": "isolated_execution",
+        "mandatory": true,
+        "outcome": "pass",
+        "reason": "Host-side behavioral oracle over bounded authored cases; no general coding qualification"
+      }
+    ],
+    "reviewer_count": null,
+    "capability_qualified": false
+  },
+  {
+    "family": "Agents & Computer Use",
+    "row_id": "cursor-javascript",
+    "job_id": "e27f8904394e4bdf9bb0dace674b01ca",
+    "project_id": "66e24a3e4e43471ab538c95834457371",
+    "state": "completed",
+    "current": true,
+    "result_digest": "be81ea61f3ef84083becd9cd03218eb6a25c7a3af12d852deddf1f2a82d3983f",
+    "checks": [
+      {
+        "key": "isolated_execution",
+        "mandatory": true,
+        "outcome": "pass",
+        "reason": "Host-side behavioral oracle over bounded authored cases; no general coding qualification"
+      }
+    ],
+    "reviewer_count": null,
+    "capability_qualified": false
+  },
+  {
+    "family": "Audio & Speech",
+    "row_id": "recorded-speech-u1",
+    "job_id": "935d1839fd434620bbc3d7680e3a5a06",
+    "project_id": "d1fcbe71a9184cce928f1c86137e5df6",
+    "state": "completed",
+    "current": true,
+    "result_digest": "ff11b53e966c92015bd501f35560a18848e9e8bbfba45522385159dbcbcecaf7",
+    "checks": [
+      {
+        "key": "media_integrity",
+        "mandatory": true,
+        "outcome": "pass",
+        "reason": "Isolated bounded native decode only"
+      }
+    ],
+    "reviewer_count": 0,
+    "capability_qualified": false
+  },
+  {
+    "family": "Audio & Speech",
+    "row_id": "recorded-speech-u2",
+    "job_id": "ca20af708d774adc910a29e80704af21",
+    "project_id": "d1fcbe71a9184cce928f1c86137e5df6",
+    "state": "completed",
+    "current": true,
+    "result_digest": "3f753ce198e24aa29b909ad101f9b63da1440762eab09739001311069258c6b8",
+    "checks": [
+      {
+        "key": "media_integrity",
+        "mandatory": true,
+        "outcome": "pass",
+        "reason": "Isolated bounded native decode only"
+      }
+    ],
+    "reviewer_count": 0,
+    "capability_qualified": false
+  },
+  {
+    "family": "Audio & Speech",
+    "row_id": "recorded-speech-u4",
+    "job_id": "2848a14126bf47a288a3e7379d884b56",
+    "project_id": "d1fcbe71a9184cce928f1c86137e5df6",
+    "state": "completed",
+    "current": true,
+    "result_digest": "567b80bca41e1e887e4d1cd20b26eb9a35e715bc9b478bb7c54da9690363fc42",
+    "checks": [
+      {
+        "key": "media_integrity",
+        "mandatory": true,
+        "outcome": "pass",
+        "reason": "Isolated bounded native decode only"
+      }
+    ],
+    "reviewer_count": 0,
+    "capability_qualified": false
+  },
+  {
+    "family": "Images",
+    "row_id": "natural-photograph",
+    "job_id": "68f9fce085954750a03fcbe78fd20827",
+    "project_id": "e6e32c2749fa486f9c41b589e9b9c93c",
+    "state": "completed",
+    "current": true,
+    "result_digest": "2111d8d29974fbf7346fdb31da2395346b623349baa306ca4eb634a41b04e401",
+    "checks": [
+      {
+        "key": "media_integrity",
+        "mandatory": true,
+        "outcome": "pass",
+        "reason": "Isolated bounded native decode only"
+      }
+    ],
+    "reviewer_count": 1,
+    "capability_qualified": false
+  },
+  {
+    "family": "Video",
+    "row_id": "natural-video",
+    "job_id": "f8d2447a2243442b8b1b7d565a47db46",
+    "project_id": "833847201d25494283c539ecdd4192cf",
+    "state": "completed",
+    "current": true,
+    "result_digest": "451730adc83e90247de44e9003d1ae49796185077284650d0cf7f8b57b9cfe22",
+    "checks": [
+      {
+        "key": "media_integrity",
+        "mandatory": true,
+        "outcome": "pass",
+        "reason": "Isolated bounded native decode only"
+      }
+    ],
+    "reviewer_count": 0,
+    "capability_qualified": false
+  }
+]

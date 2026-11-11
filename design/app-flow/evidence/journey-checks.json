@@ -1,0 +1,64 @@
+[
+  {
+    "check": "Draft cannot continue without source-use confirmation",
+    "result": {
+      "rightsMissing": true,
+      "screen": "brief"
+    }
+  },
+  {
+    "check": "Research cap required",
+    "result": {
+      "capMissing": true,
+      "screen": "agreement"
+    }
+  },
+  {
+    "check": "Explicit research preview moves to research status",
+    "screen": "http://127.0.0.1:4173/app-flow/app.html?screen=research&state=normal&role=owner"
+  },
+  {
+    "check": "Feedback needs a direction",
+    "result": "Choose Looks right or Needs changes before saving."
+  },
+  {
+    "check": "Project feedback does not accept other records",
+    "result": "1 of 3 example records accepted for direction.\nAccepting this preview authorizes no production spending.\n\nAccept preview direction"
+  },
+  {
+    "check": "Direction acceptance goes to fresh qualification, not production",
+    "result": "http://127.0.0.1:4173/app-flow/app.html?screen=qualification&state=pending&role=owner"
+  },
+  {
+    "check": "Pending qualification blocks production action",
+    "disabled": true
+  },
+  {
+    "check": "Production cap required independently",
+    "missing": true
+  },
+  {
+    "check": "Pause is explicit and modal focus wraps",
+    "backward": "Pause new batches",
+    "forward": "Close dialog",
+    "state": "http://127.0.0.1:4173/app-flow/app.html?screen=production&state=paused&role=owner"
+  },
+  {
+    "check": "Cancellation is requested, not confirmed",
+    "heading": "Cancellation is being reconciled."
+  },
+  {
+    "check": "Audit quarantine reduces qualified progress",
+    "before": "600",
+    "after": "580"
+  },
+  {
+    "check": "Delivery distinguishes included authored fixtures",
+    "href": "fixtures/dataset-fixture.zip",
+    "dialog": "LOCAL FLOW PREVIEW\n×\nDownload the included fixture?\n\nThe ZIP contains 3 authored example records, a schema, file hashes, split mapping, usage information and an evidence/limitations note.\n\nNo real dataset order was produced. This is not a qualified dataset or a model-performance result.\n\nDownload fixture ZIP\nClose"
+  },
+  {
+    "check": "Invitation stays a draft; no email or membership created",
+    "text": "reviewer@example.com\n\nReviewer · draft preview only"
+  }
+]

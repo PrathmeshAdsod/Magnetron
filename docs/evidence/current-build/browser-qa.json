@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-07",
+  "browser": "connected Chrome, localhost only",
+  "feedbackRecorded": true,
+  "contextNavigation": true,
+  "fixtureConsentGate": true,
+  "keyboardTargetDisclosure": true,
+  "visibleFocus": true,
+  "consoleErrors": [],
+  "screenshots": [
+    "research-desktop.jpg",
+    "research-mobile.jpg"
+  ],
+  "scope": "Research and context screens; not exhaustive accessibility certification"
+}

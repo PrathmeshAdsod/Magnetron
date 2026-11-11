@@ -1,0 +1,65 @@
+[
+  {
+    "concept": "01",
+    "skip": {
+      "focused": "Skip to content",
+      "outline": "solid"
+    },
+    "skipTarget": "main",
+    "backward": {
+      "inside": true,
+      "tag": "BUTTON",
+      "text": "Preview request →"
+    },
+    "forward": {
+      "inside": true,
+      "label": "Close request preview"
+    },
+    "closed": {
+      "focusRestored": true,
+      "open": false
+    }
+  },
+  {
+    "concept": "02",
+    "skip": {
+      "focused": "Skip to content",
+      "outline": "solid"
+    },
+    "skipTarget": "main",
+    "backward": {
+      "inside": true,
+      "tag": "BUTTON",
+      "text": "Preview request →"
+    },
+    "forward": {
+      "inside": true,
+      "label": "Close request preview"
+    },
+    "closed": {
+      "focusRestored": true,
+      "open": false
+    }
+  },
+  {
+    "concept": "03",
+    "skip": {
+      "focused": "Skip to content",
+      "outline": "solid"
+    },
+    "skipTarget": "main",
+    "backward": {
+      "inside": true,
+      "tag": "BUTTON",
+      "text": "Preview request →"
+    },
+    "forward": {
+      "inside": true,
+      "label": "Close request preview"
+    },
+    "closed": {
+      "focusRestored": true,
+      "open": false
+    }
+  }
+]

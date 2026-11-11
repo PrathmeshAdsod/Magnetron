@@ -1,0 +1,11 @@
+{
+  "skill_id": "evaluation-and-feedback-calibration",
+  "version": "0.1.0",
+  "status": "draft",
+  "content_digest": null,
+  "input_schema_ref": null,
+  "output_schema_ref": null,
+  "requested_tools": [],
+  "evaluation_scope": [],
+  "notes": "Authoring template only. Not production-qualified; schemas and runtime policy must be implemented and tested. No permission is granted by this manifest."
+}

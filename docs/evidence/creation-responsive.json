@@ -1,0 +1,162 @@
+[
+  {
+    "client": 305,
+    "overflow": [],
+    "scroll": 305,
+    "sidebarOverlap": false,
+    "stage": "production-authorization",
+    "width": 320
+  },
+  {
+    "client": 375,
+    "overflow": [],
+    "scroll": 375,
+    "sidebarOverlap": false,
+    "stage": "production-authorization",
+    "width": 390
+  },
+  {
+    "client": 753,
+    "overflow": [],
+    "scroll": 753,
+    "sidebarOverlap": false,
+    "stage": "production-authorization",
+    "width": 768
+  },
+  {
+    "client": 1425,
+    "overflow": [],
+    "scroll": 1425,
+    "sidebarOverlap": false,
+    "stage": "production-authorization",
+    "width": 1440
+  },
+  {
+    "client": 305,
+    "overflow": [],
+    "scroll": 305,
+    "sidebarOverlap": false,
+    "stage": "producing",
+    "width": 320
+  },
+  {
+    "client": 375,
+    "overflow": [],
+    "scroll": 375,
+    "sidebarOverlap": false,
+    "stage": "producing",
+    "width": 390
+  },
+  {
+    "client": 753,
+    "overflow": [],
+    "scroll": 753,
+    "sidebarOverlap": false,
+    "stage": "producing",
+    "width": 768
+  },
+  {
+    "client": 1425,
+    "overflow": [],
+    "scroll": 1425,
+    "sidebarOverlap": false,
+    "stage": "producing",
+    "width": 1440
+  },
+  {
+    "client": 305,
+    "overflow": [],
+    "scroll": 305,
+    "sidebarOverlap": false,
+    "stage": "released",
+    "width": 320
+  },
+  {
+    "client": 375,
+    "overflow": [],
+    "scroll": 375,
+    "sidebarOverlap": false,
+    "stage": "released",
+    "width": 390
+  },
+  {
+    "client": 753,
+    "overflow": [],
+    "scroll": 753,
+    "sidebarOverlap": false,
+    "stage": "released",
+    "width": 768
+  },
+  {
+    "client": 1425,
+    "overflow": [],
+    "scroll": 1425,
+    "sidebarOverlap": false,
+    "stage": "released",
+    "width": 1440
+  },
+  {
+    "client": 305,
+    "overflow": [],
+    "scroll": 305,
+    "sidebarOverlap": false,
+    "stage": "intake",
+    "width": 320
+  },
+  {
+    "client": 375,
+    "overflow": [],
+    "scroll": 375,
+    "sidebarOverlap": false,
+    "stage": "intake",
+    "width": 390
+  },
+  {
+    "client": 753,
+    "overflow": [],
+    "scroll": 753,
+    "sidebarOverlap": false,
+    "stage": "intake",
+    "width": 768
+  },
+  {
+    "client": 1425,
+    "overflow": [],
+    "scroll": 1425,
+    "sidebarOverlap": false,
+    "stage": "intake",
+    "width": 1440
+  },
+  {
+    "client": 305,
+    "overflow": [],
+    "scroll": 305,
+    "sidebarOverlap": false,
+    "stage": "checkpoint-delivery",
+    "width": 320
+  },
+  {
+    "client": 375,
+    "overflow": [],
+    "scroll": 375,
+    "sidebarOverlap": false,
+    "stage": "checkpoint-delivery",
+    "width": 390
+  },
+  {
+    "client": 753,
+    "overflow": [],
+    "scroll": 753,
+    "sidebarOverlap": false,
+    "stage": "checkpoint-delivery",
+    "width": 768
+  },
+  {
+    "client": 1425,
+    "overflow": [],
+    "scroll": 1425,
+    "sidebarOverlap": false,
+    "stage": "checkpoint-delivery",
+    "width": 1440
+  }
+]

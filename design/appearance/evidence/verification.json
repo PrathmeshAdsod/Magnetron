@@ -1,0 +1,30 @@
+{
+  "scope": "Local appearance proposals only",
+  "workspace_sources_matched": 15,
+  "locked_landing_files_matched": 13,
+  "sampled_contrast_ratios": {
+    "graphite": {
+      "nav": 9.18,
+      "body": 6.19,
+      "action": 15.45,
+      "focus": 7.18
+    },
+    "juniper": {
+      "nav": 5.91,
+      "panel": 7.96,
+      "action": 10.83,
+      "body": 5.8,
+      "focus": 6.24
+    },
+    "folio": {
+      "nav": 5.74,
+      "panel": 7.0,
+      "action": 9.74,
+      "body": 6.02,
+      "focus": 7.48
+    }
+  },
+  "contrast_scope": "Named palette pairs only",
+  "source_build": "apps/web/dist/assets/index-gNIA4JTn.js",
+  "network": "Captured authored fixture reads; CSP connect-src none"
+}

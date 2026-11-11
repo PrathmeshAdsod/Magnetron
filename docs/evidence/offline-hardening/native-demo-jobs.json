@@ -1,0 +1,189 @@
+[
+  {
+    "id": "b918077b8f6444a29f5aab2d878fb4a7",
+    "revision": 3,
+    "state": "review_ready",
+    "plan_id": "803a410665184c7eb1b7dbb3509e4abd",
+    "filename": "Return-deadline.pdf",
+    "format": "pdf",
+    "original_digest": "86943881a6e2ab688edecab0898749b981b79bbdc3d199ce36b38b2ea61247db",
+    "original_bytes": 702,
+    "source_id": "a3e3971438894f4a9fd482265aee2b23",
+    "attempts": 1,
+    "lease_until": 0,
+    "missing_pages": [],
+    "warnings": [
+      "PDF reading order, tables and hidden OCR layers require original-source review; no OCR executed"
+    ],
+    "last_error": null,
+    "extracted_chars": 90,
+    "receipt": {
+      "image_id": "sha256:a211380425b7e0ee7002568f0d7ffc86fe2ac5c95e4087c8dbb47d188764dda8",
+      "policy_digest": "46ea97323e917a833dcdb6d471e7b90a0d90805525e9a1179060d21d1a0030a4",
+      "container_id": "63469b8347321756b5b583f9b73cbbfdf853e503ec3ef861f041e50de8d23056",
+      "elapsed_ms": 1203,
+      "exit_code": 0,
+      "reason": null,
+      "stdout_digest": "d5401c665011478b419c890b852cab0b51cbd6a75b01d6e30beb088891253ce5",
+      "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0,
+      "policy": {
+        "version": "local-container-v1",
+        "network": "none",
+        "user": "65534:65534",
+        "cpus": "1",
+        "memory": "384m",
+        "pids": 48,
+        "wall_seconds": 18,
+        "code_wall_seconds": 4,
+        "code_output_bytes": 65536,
+        "media_output_bytes": 4500000,
+        "max_attempts": 2,
+        "concurrency": 1,
+        "scope": "local_only_not_hostile_multitenant_qualified"
+      },
+      "confinement": {
+        "NetworkMode": "none",
+        "ReadonlyRootfs": true,
+        "Memory": 402653184,
+        "MemorySwap": 402653184,
+        "NanoCpus": 1000000000,
+        "PidsLimit": 48,
+        "CapDrop": [
+          "ALL"
+        ],
+        "SecurityOpt": [
+          "no-new-privileges:true"
+        ]
+      }
+    },
+    "parser_ready": true,
+    "live_calls": false,
+    "scope": "local extraction; original and source eligibility require owner review"
+  },
+  {
+    "id": "42f949db81ab4c26b81b23cfcbacbcb6",
+    "revision": 3,
+    "state": "review_ready",
+    "plan_id": "803a410665184c7eb1b7dbb3509e4abd",
+    "filename": "Exception-approvals.docx",
+    "format": "docx",
+    "original_digest": "4fb46a77f63dd3ae9c26ab5d62d53fa3326558fcf5bdca42a77dd200dac608aa",
+    "original_bytes": 559,
+    "source_id": "3b9359a31df143738ef343c78f18be21",
+    "attempts": 1,
+    "lease_until": 0,
+    "missing_pages": [],
+    "warnings": [
+      "DOCX paragraphs/table cells in XML order; pagination/layout not inferred"
+    ],
+    "last_error": null,
+    "extracted_chars": 146,
+    "receipt": {
+      "image_id": "sha256:a211380425b7e0ee7002568f0d7ffc86fe2ac5c95e4087c8dbb47d188764dda8",
+      "policy_digest": "46ea97323e917a833dcdb6d471e7b90a0d90805525e9a1179060d21d1a0030a4",
+      "container_id": "222b70825ffc658969f959431783274ed38209263d09fd3666b2766b81b4b034",
+      "elapsed_ms": 1094,
+      "exit_code": 0,
+      "reason": null,
+      "stdout_digest": "d51c6bec96772da4bcdf772fec2576d8037586da95019b3dc64d5996d52073b8",
+      "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0,
+      "policy": {
+        "version": "local-container-v1",
+        "network": "none",
+        "user": "65534:65534",
+        "cpus": "1",
+        "memory": "384m",
+        "pids": 48,
+        "wall_seconds": 18,
+        "code_wall_seconds": 4,
+        "code_output_bytes": 65536,
+        "media_output_bytes": 4500000,
+        "max_attempts": 2,
+        "concurrency": 1,
+        "scope": "local_only_not_hostile_multitenant_qualified"
+      },
+      "confinement": {
+        "NetworkMode": "none",
+        "ReadonlyRootfs": true,
+        "Memory": 402653184,
+        "MemorySwap": 402653184,
+        "NanoCpus": 1000000000,
+        "PidsLimit": 48,
+        "CapDrop": [
+          "ALL"
+        ],
+        "SecurityOpt": [
+          "no-new-privileges:true"
+        ]
+      }
+    },
+    "parser_ready": true,
+    "live_calls": false,
+    "scope": "local extraction; original and source eligibility require owner review"
+  },
+  {
+    "id": "80d2ca78dd5e4846b2e8b108a8901cd5",
+    "revision": 3,
+    "state": "rejected",
+    "plan_id": "803a410665184c7eb1b7dbb3509e4abd",
+    "filename": "Unsupported-nested-Word-exception.docx",
+    "format": "docx",
+    "original_digest": "47dbc1f344af3dd80b940b6f43ddddefd80f6cc1caca3bef566edd53730d69da",
+    "original_bytes": 565,
+    "source_id": null,
+    "attempts": 1,
+    "lease_until": 0,
+    "missing_pages": [],
+    "warnings": [],
+    "last_error": {
+      "reason": "Unsupported nested DOCX text would be omitted; provide a narrowed reviewed text copy",
+      "outcome": "rejected"
+    },
+    "extracted_chars": 0,
+    "receipt": {
+      "image_id": "sha256:a211380425b7e0ee7002568f0d7ffc86fe2ac5c95e4087c8dbb47d188764dda8",
+      "policy_digest": "46ea97323e917a833dcdb6d471e7b90a0d90805525e9a1179060d21d1a0030a4",
+      "container_id": "1c592d9031da461d0f974bd2a6e67dd00e4d085568d726d08ab2c24ce7809c8b",
+      "elapsed_ms": 922,
+      "exit_code": 0,
+      "reason": null,
+      "stdout_digest": "0428eeb8e23c7d16cbec5b096ed9021759f4ec9922cb61f6e0f5eb3d6feecf53",
+      "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0,
+      "policy": {
+        "version": "local-container-v1",
+        "network": "none",
+        "user": "65534:65534",
+        "cpus": "1",
+        "memory": "384m",
+        "pids": 48,
+        "wall_seconds": 18,
+        "code_wall_seconds": 4,
+        "code_output_bytes": 65536,
+        "media_output_bytes": 4500000,
+        "max_attempts": 2,
+        "concurrency": 1,
+        "scope": "local_only_not_hostile_multitenant_qualified"
+      },
+      "confinement": {
+        "NetworkMode": "none",
+        "ReadonlyRootfs": true,
+        "Memory": 402653184,
+        "MemorySwap": 402653184,
+        "NanoCpus": 1000000000,
+        "PidsLimit": 48,
+        "CapDrop": [
+          "ALL"
+        ],
+        "SecurityOpt": [
+          "no-new-privileges:true"
+        ]
+      }
+    },
+    "parser_ready": true,
+    "live_calls": false,
+    "scope": "local extraction; original and source eligibility require owner review"
+  }
+]

@@ -1,0 +1,16 @@
+MAGNETRON CODEX — COMPLETE HANDOFF (7 NOV 2026)
+
+This archive contains all current material required to brief Codex for the approved next stage.
+
+1. Extract the ZIP to its own project folder (e.g. magnetron-codex-brief).
+2. Open that folder in Codex.
+3. Read 00_START_HERE.md; then paste PASTE_INTO_CODEX.txt into Codex.
+4. Give Codex browser access only through supported in-app controls when requested.
+5. FIRST DELIVERABLE: exactly 3 browser-inspected, responsive landing-page HTML/CSS/JS alternatives. Choose one before production UI work.
+
+Authoritative decisions: 02_CURRENT_DECISIONS.md; full assignment: 01_MASTER_CODEX_PROMPT.md.
+Includes 7 data harnesses; synthetic data/evaluation first; GCP-first scale-to-zero; Neon/R2/Firebase; external models; shared Model Access; internal research/prompt-program skills; future training/simulation interfaces.
+
+The archived reference files may describe older AWS/Temporal/Clerk choices. Those are SUPERSEDED by 02_CURRENT_DECISIONS.md and Model Access ADR.
+No paid API calls, account provisioning, or deployment without specific approval.
+This is the Codex BRIEF, not the completed company or functioning backend.

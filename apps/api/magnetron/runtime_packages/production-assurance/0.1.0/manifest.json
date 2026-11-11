@@ -1,0 +1,63 @@
+{
+  "schema_version": "runtime-skill-v1",
+  "id": "production-assurance",
+  "version": "0.1.0",
+  "description": "Owner-authored production-assurance planning instructions; fixture review only, scientific benefit unmeasured.",
+  "provenance": "repository_authored_seed",
+  "usage_basis": "owner_authored_internal",
+  "evidence_status": "authored_unqualified",
+  "families": [
+    "Language & Reasoning",
+    "Agents & Computer Use",
+    "Images",
+    "Video",
+    "Audio & Speech",
+    "Tables & Time Series",
+    "Robotics & 3D"
+  ],
+  "phases": [
+    "production"
+  ],
+  "purposes": [
+    "development"
+  ],
+  "input_schema": {
+    "id": "requirement-v1",
+    "version": "1.0.0",
+    "digest": "d8b3e80e8bcae539102f1111dd0ac9b80cfd71bbff035a06fede925fdbca843f"
+  },
+  "output_schema": {
+    "id": "instruction-proposal-v1",
+    "version": "1.0.0",
+    "digest": "d0184d4ed041c73236f59bb2e930e2b4a909789453f902c6aad1eb4158bb0d5c"
+  },
+  "instructions": {
+    "path": "SKILL.md",
+    "digest": "7cdc07b14b0116fc1106683a6c28805492240a0e378808a2056638431fddafbb",
+    "byte_size": 1751
+  },
+  "references": [
+    {
+      "id": "worksheet",
+      "file": {
+        "path": "references/batch-review.md",
+        "digest": "1368c5dd8099efa5ba0ac5d2a1966dad4b110544ff102539754c3a9569dd46e6",
+        "byte_size": 530
+      },
+      "start_line": 1,
+      "end_line": 2,
+      "section_digest": "b440e182e08a7ff98fa6c98a87c6cbed3f98e243bae4d5a9bdfac1c869b8426b"
+    },
+    {
+      "id": "cautions",
+      "file": {
+        "path": "references/batch-review.md",
+        "digest": "1368c5dd8099efa5ba0ac5d2a1966dad4b110544ff102539754c3a9569dd46e6",
+        "byte_size": 530
+      },
+      "start_line": 4,
+      "end_line": 4,
+      "section_digest": "e21becab023b43f409101950729e072a47965d942ac8f13eccd4ec648f3aeaa2"
+    }
+  ]
+}

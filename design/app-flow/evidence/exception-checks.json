@@ -1,0 +1,32 @@
+[
+  {
+    "check": "Revision returns to research with scoped-feedback context",
+    "text": "Your scoped feedback is under review\n\nA revised interpretation or method must be checked before a new preview is published. Material scope changes need renewed qualification and approval. No new work is authorized by this prototype."
+  },
+  {
+    "check": "Previous preview cannot be accepted after a revision request",
+    "disabled": true
+  },
+  {
+    "check": "Stale versions block production",
+    "disabled": true,
+    "text": "This approval is out of date\n\nThe requirement changed after this preview and policy were reviewed. Affected evidence and approvals must be renewed before production."
+  },
+  {
+    "check": "Read-only role cannot save feedback",
+    "disabled": true
+  },
+  {
+    "check": "Read-only role cannot authorize production",
+    "disabled": true
+  },
+  {
+    "check": "Read-only role cannot export",
+    "disabled": true
+  },
+  {
+    "check": "Ineligibility persists while navigating within the preview",
+    "state": "http://127.0.0.1:4173/app-flow/app.html?screen=delivery&state=revoked&role=owner",
+    "disabled": true
+  }
+]

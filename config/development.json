@@ -1,0 +1,11 @@
+{
+  "environment": "development",
+  "company_name": "Example workspace",
+  "company_provenance": "fictional_fixture",
+  "identity_adapter": "fixture",
+  "provider_adapter": "fixture",
+  "artifact_adapter": "local",
+  "database_adapter": "sqlite",
+  "seed_fixtures": true,
+  "execution": {"version":"fixture-policy-v3","batch_size":4,"preview_size":3,"maximum_fixture_rows":100,"lease_seconds":120,"unit":"fixture_unit","evaluator_version":"structural-fixture-v2"}
+}

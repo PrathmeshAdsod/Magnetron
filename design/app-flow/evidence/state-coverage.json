@@ -1,0 +1,347 @@
+[
+  {
+    "screen": "access",
+    "state": "normal",
+    "forms": [
+      "access-form"
+    ],
+    "title": "Welcome to Magnetron.",
+    "errors": []
+  },
+  {
+    "screen": "access",
+    "state": "verify",
+    "forms": [],
+    "title": "Check your email.",
+    "errors": []
+  },
+  {
+    "screen": "access",
+    "state": "recover",
+    "forms": [
+      "recovery-form"
+    ],
+    "title": "Recover your access.",
+    "errors": []
+  },
+  {
+    "screen": "access",
+    "state": "invite",
+    "forms": [],
+    "title": "Join Demo workspace.",
+    "errors": []
+  },
+  {
+    "screen": "access",
+    "state": "error",
+    "forms": [
+      "access-form"
+    ],
+    "title": "Welcome to Magnetron.",
+    "errors": []
+  },
+  {
+    "screen": "projects",
+    "state": "empty",
+    "forms": [],
+    "title": "Your projects",
+    "errors": []
+  },
+  {
+    "screen": "projects",
+    "state": "filled",
+    "forms": [],
+    "title": "Your projects",
+    "errors": []
+  },
+  {
+    "screen": "projects",
+    "state": "loading",
+    "forms": [],
+    "title": "Your projects",
+    "errors": []
+  },
+  {
+    "screen": "projects",
+    "state": "error",
+    "forms": [],
+    "title": "Your projects",
+    "errors": []
+  },
+  {
+    "screen": "projects",
+    "state": "permission",
+    "forms": [],
+    "title": "Your projects",
+    "errors": []
+  },
+  {
+    "screen": "brief",
+    "state": "normal",
+    "forms": [
+      "brief-form"
+    ],
+    "title": "Define the dataset",
+    "errors": []
+  },
+  {
+    "screen": "brief",
+    "state": "error",
+    "forms": [
+      "brief-form"
+    ],
+    "title": "Define the dataset",
+    "errors": []
+  },
+  {
+    "screen": "brief",
+    "state": "permission",
+    "forms": [
+      "brief-form"
+    ],
+    "title": "Define the dataset",
+    "errors": []
+  },
+  {
+    "screen": "agreement",
+    "state": "normal",
+    "forms": [
+      "research-form"
+    ],
+    "title": "Agree on the requirement",
+    "errors": []
+  },
+  {
+    "screen": "agreement",
+    "state": "stale",
+    "forms": [
+      "research-form"
+    ],
+    "title": "Agree on the requirement",
+    "errors": []
+  },
+  {
+    "screen": "agreement",
+    "state": "permission",
+    "forms": [
+      "research-form"
+    ],
+    "title": "Agree on the requirement",
+    "errors": []
+  },
+  {
+    "screen": "research",
+    "state": "normal",
+    "forms": [],
+    "title": "Research, with a clear boundary.",
+    "errors": []
+  },
+  {
+    "screen": "research",
+    "state": "clarify",
+    "forms": [
+      "clarification-form"
+    ],
+    "title": "A detail needs your input.",
+    "errors": []
+  },
+  {
+    "screen": "research",
+    "state": "error",
+    "forms": [],
+    "title": "Research, with a clear boundary.",
+    "errors": []
+  },
+  {
+    "screen": "research",
+    "state": "canceling",
+    "forms": [],
+    "title": "Cancellation requested.",
+    "errors": []
+  },
+  {
+    "screen": "review",
+    "state": "normal",
+    "forms": [],
+    "title": "Review the direction",
+    "errors": []
+  },
+  {
+    "screen": "review",
+    "state": "empty",
+    "forms": [],
+    "title": "The preview is not ready yet.",
+    "errors": []
+  },
+  {
+    "screen": "review",
+    "state": "loading",
+    "forms": [],
+    "title": "Review the direction",
+    "errors": []
+  },
+  {
+    "screen": "review",
+    "state": "error",
+    "forms": [],
+    "title": "Review the direction",
+    "errors": []
+  },
+  {
+    "screen": "review",
+    "state": "permission",
+    "forms": [],
+    "title": "Review the direction",
+    "errors": []
+  },
+  {
+    "screen": "qualification",
+    "state": "ready",
+    "forms": [],
+    "title": "Qualify the revised method",
+    "errors": []
+  },
+  {
+    "screen": "qualification",
+    "state": "pending",
+    "forms": [],
+    "title": "Qualify the revised method",
+    "errors": []
+  },
+  {
+    "screen": "qualification",
+    "state": "failed",
+    "forms": [],
+    "title": "Qualify the revised method",
+    "errors": []
+  },
+  {
+    "screen": "qualification",
+    "state": "uncertain",
+    "forms": [],
+    "title": "Qualify the revised method",
+    "errors": []
+  },
+  {
+    "screen": "approval",
+    "state": "normal",
+    "forms": [
+      "production-form"
+    ],
+    "title": "Authorize the production scope",
+    "errors": []
+  },
+  {
+    "screen": "approval",
+    "state": "stale",
+    "forms": [
+      "production-form"
+    ],
+    "title": "Authorize the production scope",
+    "errors": []
+  },
+  {
+    "screen": "approval",
+    "state": "permission",
+    "forms": [
+      "production-form"
+    ],
+    "title": "Authorize the production scope",
+    "errors": []
+  },
+  {
+    "screen": "production",
+    "state": "normal",
+    "forms": [],
+    "title": "Controlled production.",
+    "errors": []
+  },
+  {
+    "screen": "production",
+    "state": "hold",
+    "forms": [],
+    "title": "Production is on hold.",
+    "errors": []
+  },
+  {
+    "screen": "production",
+    "state": "paused",
+    "forms": [],
+    "title": "New batches are paused.",
+    "errors": []
+  },
+  {
+    "screen": "production",
+    "state": "canceling",
+    "forms": [],
+    "title": "Cancellation is being reconciled.",
+    "errors": []
+  },
+  {
+    "screen": "production",
+    "state": "releaseReview",
+    "forms": [],
+    "title": "Final release review.",
+    "errors": []
+  },
+  {
+    "screen": "delivery",
+    "state": "normal",
+    "forms": [],
+    "title": "The data, with its evidence.",
+    "errors": []
+  },
+  {
+    "screen": "delivery",
+    "state": "revoked",
+    "forms": [],
+    "title": "The data, with its evidence.",
+    "errors": []
+  },
+  {
+    "screen": "delivery",
+    "state": "error",
+    "forms": [],
+    "title": "The data, with its evidence",
+    "errors": []
+  },
+  {
+    "screen": "delivery",
+    "state": "permission",
+    "forms": [],
+    "title": "The data, with its evidence.",
+    "errors": []
+  },
+  {
+    "screen": "settings",
+    "state": "members",
+    "forms": [],
+    "title": "Workspace settings",
+    "errors": []
+  },
+  {
+    "screen": "settings",
+    "state": "invitations",
+    "forms": [
+      "invite-form"
+    ],
+    "title": "Workspace settings",
+    "errors": []
+  },
+  {
+    "screen": "settings",
+    "state": "data",
+    "forms": [
+      "preferences-form"
+    ],
+    "title": "Workspace settings",
+    "errors": []
+  },
+  {
+    "screen": "settings",
+    "state": "permission",
+    "forms": [],
+    "title": "Workspace settings",
+    "errors": []
+  }
+]

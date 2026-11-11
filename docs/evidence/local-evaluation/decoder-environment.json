@@ -1,0 +1,8 @@
+{
+  "image": "sha256:8a5422d64be875a8ef27c8dbcefb4f1775b451452e29e6374a8ac806edcaa722",
+  "versions": {
+    "python": "3.11.2",
+    "pillow": "9.4.0",
+    "ffmpeg": "ffmpeg version 5.1.9-0+deb12u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  }
+}

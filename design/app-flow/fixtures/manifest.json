@@ -1,0 +1,27 @@
+{
+  "release_id": "illustrative-fixture-v1",
+  "evidence_class": "authored_fixture_not_qualified",
+  "record_count": 3,
+  "files": [
+    {
+      "path": "records.jsonl",
+      "sha256": "7bcc8e863a79f3943a7718b07715f6d6400be518ac2f303ec1937511b1cabebc"
+    },
+    {
+      "path": "schema.json",
+      "sha256": "0213677aab9c486d0bf5bb5af42fed9576e198058d73d123367aaef2bad392da"
+    },
+    {
+      "path": "splits.json",
+      "sha256": "7a9bfa89cd4984504cf369bd920aeb01f26d71f42ac6c8994b3547bed8476fb5"
+    },
+    {
+      "path": "evidence.md",
+      "sha256": "fff45d3541a664894e3b5df96a98c845c939facc5b38b36a12390b14011a5dad"
+    },
+    {
+      "path": "usage.md",
+      "sha256": "ac577b4806971ecd743a2b5e6c283b45b5dc0da3bc1f5b1e50d67a10bc0f056b"
+    }
+  ]
+}

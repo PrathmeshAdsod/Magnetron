@@ -1,0 +1,137 @@
+{
+  "schema": "authored-retrieval-diagnostic-v1",
+  "retrieval_engine": "d2016cf4208ad55c0d935eb2cc9bf86b746938d75d0097fb8eacd9d2ea122331",
+  "corpus_sources": 12,
+  "corpus_chunks": 12,
+  "queries": [
+    {
+      "query": "AB1200 reimbursement tier 0",
+      "expected_source": "authored00",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored00",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2027
+    },
+    {
+      "query": "AB1201 reimbursement tier 1",
+      "expected_source": "authored01",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored01",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2027
+    },
+    {
+      "query": "AB1202 reimbursement tier 2",
+      "expected_source": "authored02",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored02",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2027
+    },
+    {
+      "query": "AB1203 reimbursement tier 3",
+      "expected_source": "authored03",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored03",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2027
+    },
+    {
+      "query": "AB1204 reimbursement tier 4",
+      "expected_source": "authored04",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored04",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2027
+    },
+    {
+      "query": "AB1205 reimbursement tier 5",
+      "expected_source": "authored05",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored05",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2027
+    },
+    {
+      "query": "AB1206 reimbursement tier 6",
+      "expected_source": "authored06",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored06",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2027
+    },
+    {
+      "query": "AB1207 reimbursement tier 7",
+      "expected_source": "authored07",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored07",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2027
+    },
+    {
+      "query": "AB1208 reimbursement tier 8",
+      "expected_source": "authored08",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored08",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2027
+    },
+    {
+      "query": "AB1209 reimbursement tier 9",
+      "expected_source": "authored09",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored09",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2027
+    },
+    {
+      "query": "AB1210 reimbursement tier 10",
+      "expected_source": "authored10",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored10",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2030
+    },
+    {
+      "query": "AB1211 reimbursement tier 11",
+      "expected_source": "authored11",
+      "kind": "identifier_and_explicit_alias",
+      "top_source": "authored11",
+      "expected_in_top3": true,
+      "top1_match": true,
+      "serialized_chars": 2030
+    }
+  ],
+  "unrelated_queries": [
+    {
+      "query": "zygomatic nebula quasars",
+      "gap": true
+    },
+    {
+      "query": "xylophone glacier magma",
+      "gap": true
+    },
+    {
+      "query": "unicorn zephyr igneous",
+      "gap": true
+    }
+  ],
+  "top1_matches": 12,
+  "top3_matches": 12,
+  "unrelated_gaps": 3,
+  "median_rank_and_pack_ms": 0.8,
+  "measurement_scope": "One process, 12 authored short documents and known identifiers/explicit aliases. Not independent semantic, legal, large-corpus, production latency or comparative benchmark evidence.",
+  "semantic_entailment": "not_measured",
+  "live_calls": false
+}

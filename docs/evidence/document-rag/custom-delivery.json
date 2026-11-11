@@ -1,0 +1,13 @@
+{
+  "project_id": "bbf9a335f49444d8bff87acffecd6842",
+  "campaign_id": "1c39b2ba420e40eeb63538777db9cd9b",
+  "checkpoint_id": "b4aef88bf1464e8fa138cb8ca47cdb28",
+  "verifier_id": "85962b2745ce40c0864b669271f17b6e",
+  "definition_digest": "7f7db021196e2785db05805cdbdb4936a5aaec4fc277e8225990ef4d4633389f",
+  "state": "released",
+  "visible_records": 8,
+  "portable_evaluation_traces": 8,
+  "current": true,
+  "scientific_qualification": false,
+  "url": "http://127.0.0.1:5187/?project=bbf9a335f49444d8bff87acffecd6842&view=creation"
+}

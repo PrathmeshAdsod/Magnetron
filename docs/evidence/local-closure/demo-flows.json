@@ -1,0 +1,376 @@
+[
+  {
+    "family": "Language & Reasoning",
+    "project_id": "c6775a13b8ac4163a1c8a7cd5cb5eeb5",
+    "url": "http://127.0.0.1:5187/?project=c6775a13b8ac4163a1c8a7cd5cb5eeb5&view=creation",
+    "campaign_id": "0c31a3ee4a864f0f8e29e96e311b1ef5",
+    "state": "released",
+    "result_id": "35a98c9367ff4d11a71240feccc44ffd",
+    "local_review": {
+      "eligible": 8,
+      "pass": 8,
+      "fail": 0,
+      "hold": 0,
+      "quarantined": 0,
+      "coverage_pass_counts": {
+        "L1": 2,
+        "L2": 2,
+        "L3": 2,
+        "L4": 2
+      },
+      "input_duplicates": 0,
+      "protected_input_overlap": 0,
+      "protected_group_leakage": false,
+      "distinct_declared_groups": 8,
+      "local_pass": true,
+      "semantic_near_duplicates": "not_measured",
+      "scientifically_qualified": 0,
+      "population_defect_rate": "not_estimated",
+      "qualification": {
+        "pass": 4
+      },
+      "qualification_coverage": {
+        "L1": 1,
+        "L2": 1,
+        "L3": 1,
+        "L4": 1
+      },
+      "sealed_count": 4,
+      "sealed_evaluated": false,
+      "calibration_contract_pass": true,
+      "requested_records": 8,
+      "limit": "Fresh authored controls and exact checks only; no natural-error, domain, privacy, physical or downstream qualification"
+    },
+    "scientific_qualification": false,
+    "current": true,
+    "download": {
+      "verified": true,
+      "records": 8,
+      "capability_qualified": false
+    }
+  },
+  {
+    "family": "Agents & Computer Use",
+    "project_id": "1718908993844620913752b1298c7751",
+    "url": "http://127.0.0.1:5187/?project=1718908993844620913752b1298c7751&view=creation",
+    "campaign_id": "c7316bddcef14cf8b74af5f7a6a1f657",
+    "state": "released",
+    "result_id": "fb0a82de91c648a2b0f56c0b70c23d74",
+    "local_review": {
+      "eligible": 8,
+      "pass": 8,
+      "fail": 0,
+      "hold": 0,
+      "quarantined": 0,
+      "coverage_pass_counts": {
+        "A1": 2,
+        "A2": 2,
+        "A3": 2,
+        "A4": 2
+      },
+      "input_duplicates": 0,
+      "protected_input_overlap": 0,
+      "protected_group_leakage": false,
+      "distinct_declared_groups": 8,
+      "local_pass": true,
+      "semantic_near_duplicates": "not_measured",
+      "scientifically_qualified": 0,
+      "population_defect_rate": "not_estimated",
+      "qualification": {
+        "pass": 4
+      },
+      "qualification_coverage": {
+        "A1": 1,
+        "A2": 1,
+        "A3": 1,
+        "A4": 1
+      },
+      "sealed_count": 4,
+      "sealed_evaluated": false,
+      "calibration_contract_pass": true,
+      "requested_records": 8,
+      "limit": "Fresh authored controls and exact checks only; no natural-error, domain, privacy, physical or downstream qualification"
+    },
+    "scientific_qualification": false,
+    "current": true,
+    "download": {
+      "verified": true,
+      "records": 8,
+      "capability_qualified": false
+    }
+  },
+  {
+    "family": "Images",
+    "project_id": "dd93f1d2911943c992a19801c8ba705b",
+    "url": "http://127.0.0.1:5187/?project=dd93f1d2911943c992a19801c8ba705b&view=creation",
+    "campaign_id": "70b0f606abcf4bf4869c4802a227e074",
+    "state": "released",
+    "result_id": "fd7c0d6260564e7d97c3b7d5236106f0",
+    "local_review": {
+      "eligible": 8,
+      "pass": 8,
+      "fail": 0,
+      "hold": 0,
+      "quarantined": 0,
+      "coverage_pass_counts": {
+        "I1": 2,
+        "I2": 2,
+        "I3": 2,
+        "I4": 2
+      },
+      "input_duplicates": 0,
+      "protected_input_overlap": 0,
+      "protected_group_leakage": false,
+      "distinct_declared_groups": 8,
+      "local_pass": true,
+      "semantic_near_duplicates": "not_measured",
+      "scientifically_qualified": 0,
+      "population_defect_rate": "not_estimated",
+      "qualification": {
+        "pass": 4
+      },
+      "qualification_coverage": {
+        "I1": 1,
+        "I2": 1,
+        "I3": 1,
+        "I4": 1
+      },
+      "sealed_count": 4,
+      "sealed_evaluated": false,
+      "calibration_contract_pass": true,
+      "requested_records": 8,
+      "limit": "Fresh authored controls and exact checks only; no natural-error, domain, privacy, physical or downstream qualification"
+    },
+    "scientific_qualification": false,
+    "current": true,
+    "download": {
+      "verified": true,
+      "records": 8,
+      "capability_qualified": false
+    }
+  },
+  {
+    "family": "Video",
+    "project_id": "8e5b6f2155884f3187800e9fe2c43b81",
+    "url": "http://127.0.0.1:5187/?project=8e5b6f2155884f3187800e9fe2c43b81&view=creation",
+    "campaign_id": "af75c604192b4772a3304f743356924f",
+    "state": "released",
+    "result_id": "05b3e1da46b5454da7afa29891f0afcb",
+    "local_review": {
+      "eligible": 8,
+      "pass": 8,
+      "fail": 0,
+      "hold": 0,
+      "quarantined": 0,
+      "coverage_pass_counts": {
+        "V1": 2,
+        "V2": 2,
+        "V3": 2,
+        "V4": 2
+      },
+      "input_duplicates": 0,
+      "protected_input_overlap": 0,
+      "protected_group_leakage": false,
+      "distinct_declared_groups": 8,
+      "local_pass": true,
+      "semantic_near_duplicates": "not_measured",
+      "scientifically_qualified": 0,
+      "population_defect_rate": "not_estimated",
+      "qualification": {
+        "pass": 4
+      },
+      "qualification_coverage": {
+        "V1": 1,
+        "V2": 1,
+        "V3": 1,
+        "V4": 1
+      },
+      "sealed_count": 4,
+      "sealed_evaluated": false,
+      "calibration_contract_pass": true,
+      "requested_records": 8,
+      "limit": "Fresh authored controls and exact checks only; no natural-error, domain, privacy, physical or downstream qualification"
+    },
+    "scientific_qualification": false,
+    "current": true,
+    "download": {
+      "verified": true,
+      "records": 8,
+      "capability_qualified": false
+    }
+  },
+  {
+    "family": "Audio & Speech",
+    "project_id": "8a962baf96914f6cbe99f69a395583f4",
+    "url": "http://127.0.0.1:5187/?project=8a962baf96914f6cbe99f69a395583f4&view=creation",
+    "campaign_id": "13434396cbb64b3ebf020c965bef50bd",
+    "state": "preview_held",
+    "result_id": null,
+    "local_review": null,
+    "scientific_qualification": false,
+    "current": true,
+    "download": {
+      "verified": true,
+      "records": 4,
+      "capability_qualified": false
+    }
+  },
+  {
+    "family": "Tables & Time Series",
+    "project_id": "36a64691f3604590839ecf419e7df719",
+    "url": "http://127.0.0.1:5187/?project=36a64691f3604590839ecf419e7df719&view=creation",
+    "campaign_id": "669494220729431580dddf94aaee6c94",
+    "state": "released",
+    "result_id": "db2f5c04054b4ea0be08ab189d981082",
+    "local_review": {
+      "eligible": 8,
+      "pass": 8,
+      "fail": 0,
+      "hold": 0,
+      "quarantined": 0,
+      "coverage_pass_counts": {
+        "T1": 2,
+        "T2": 2,
+        "T3": 2,
+        "T4": 2
+      },
+      "input_duplicates": 0,
+      "protected_input_overlap": 0,
+      "protected_group_leakage": false,
+      "distinct_declared_groups": 8,
+      "local_pass": true,
+      "semantic_near_duplicates": "not_measured",
+      "scientifically_qualified": 0,
+      "population_defect_rate": "not_estimated",
+      "qualification": {
+        "pass": 4
+      },
+      "qualification_coverage": {
+        "T1": 1,
+        "T2": 1,
+        "T3": 1,
+        "T4": 1
+      },
+      "sealed_count": 4,
+      "sealed_evaluated": false,
+      "calibration_contract_pass": true,
+      "requested_records": 8,
+      "limit": "Fresh authored controls and exact checks only; no natural-error, domain, privacy, physical or downstream qualification",
+      "descriptive_distribution_probes": [
+        {
+          "reference": {
+            "n": 2,
+            "mean": 4.0,
+            "variance_population": 9.0,
+            "min": 1,
+            "max": 7,
+            "lag1_descriptive": -0.5
+          },
+          "candidate": {
+            "n": 2,
+            "mean": 242606.0,
+            "variance_population": 9.0,
+            "min": 242603,
+            "max": 242609,
+            "lag1_descriptive": -0.5
+          },
+          "empirical_cdf_max_gap": 1.0,
+          "nearest_absolute_distances": [
+            242596,
+            242602
+          ],
+          "exact_reference_match_fraction": 0.0,
+          "scope": "univariate_descriptive_probe_no_pvalue_no_independence_or_privacy_claim",
+          "formal_privacy": "not_established",
+          "downstream_utility": "not_measured",
+          "joint_fidelity": "not_measured"
+        },
+        {
+          "reference": {
+            "n": 2,
+            "mean": 4.0,
+            "variance_population": 9.0,
+            "min": 1,
+            "max": 7,
+            "lag1_descriptive": -0.5
+          },
+          "candidate": {
+            "n": 2,
+            "mean": 651962.0,
+            "variance_population": 9.0,
+            "min": 651959,
+            "max": 651965,
+            "lag1_descriptive": -0.5
+          },
+          "empirical_cdf_max_gap": 1.0,
+          "nearest_absolute_distances": [
+            651952,
+            651958
+          ],
+          "exact_reference_match_fraction": 0.0,
+          "scope": "univariate_descriptive_probe_no_pvalue_no_independence_or_privacy_claim",
+          "formal_privacy": "not_established",
+          "downstream_utility": "not_measured",
+          "joint_fidelity": "not_measured"
+        }
+      ]
+    },
+    "scientific_qualification": false,
+    "current": true,
+    "download": {
+      "verified": true,
+      "records": 8,
+      "capability_qualified": false
+    }
+  },
+  {
+    "family": "Robotics & 3D",
+    "project_id": "6407657a43694d20bc96421a805cf4a9",
+    "url": "http://127.0.0.1:5187/?project=6407657a43694d20bc96421a805cf4a9&view=creation",
+    "campaign_id": "52c06ddf6b7346bda3334e35d6b71afc",
+    "state": "released",
+    "result_id": "a7ae7ba6f03b41218bdfb2fc798f6c34",
+    "local_review": {
+      "eligible": 8,
+      "pass": 8,
+      "fail": 0,
+      "hold": 0,
+      "quarantined": 0,
+      "coverage_pass_counts": {
+        "R1": 2,
+        "R2": 2,
+        "R3": 2,
+        "R4": 2
+      },
+      "input_duplicates": 0,
+      "protected_input_overlap": 0,
+      "protected_group_leakage": false,
+      "distinct_declared_groups": 8,
+      "local_pass": true,
+      "semantic_near_duplicates": "not_measured",
+      "scientifically_qualified": 0,
+      "population_defect_rate": "not_estimated",
+      "qualification": {
+        "pass": 4
+      },
+      "qualification_coverage": {
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "R4": 1
+      },
+      "sealed_count": 4,
+      "sealed_evaluated": false,
+      "calibration_contract_pass": true,
+      "requested_records": 8,
+      "limit": "Fresh authored controls and exact checks only; no natural-error, domain, privacy, physical or downstream qualification"
+    },
+    "scientific_qualification": false,
+    "current": true,
+    "download": {
+      "verified": true,
+      "records": 8,
+      "capability_qualified": false
+    }
+  }
+]

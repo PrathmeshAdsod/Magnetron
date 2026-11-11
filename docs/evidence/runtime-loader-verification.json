@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-07",
+  "kind": "local loader and authored-fixture engineering evidence, not scientific qualification",
+  "tests": {
+    "tests": "213",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "1",
+    "time": "39.522"
+  },
+  "passed": 212,
+  "new_runtime_passed": 72,
+  "skip_reason": "Actual symlink creation requires unavailable Windows privilege; simulated link checks passed",
+  "postgres_rerun": "blocked: unavailable desktop-linux named pipe; no cloud fallback",
+  "packages": [
+    {
+      "id": "requirement-to-data-contract",
+      "version": "0.1.0",
+      "manifest_digest": "a4fdd681b9b7bda14c60f3a0f16c70a91ad76969ce74f5450633900856c43a09",
+      "all_declared_sections_verified": 2,
+      "template_bytes_preserved": true,
+      "scientifically_qualified": false
+    },
+    {
+      "id": "context-evidence",
+      "version": "0.1.0",
+      "manifest_digest": "db2bd1700117330ba553ead212c44e2c24e4b08b573199caee220bee23412425",
+      "all_declared_sections_verified": 0,
+      "template_bytes_preserved": true,
+      "scientifically_qualified": false
+    },
+    {
+      "id": "prompt-program-search",
+      "version": "0.1.0",
+      "manifest_digest": "95b4b4604787eb124b7cdbf8884802d133240a31a06bf8bf4f95f132cac16e7c",
+      "all_declared_sections_verified": 2,
+      "template_bytes_preserved": true,
+      "scientifically_qualified": false
+    },
+    {
+      "id": "evaluation-and-feedback-calibration",
+      "version": "0.1.0",
+      "manifest_digest": "158ce92227cbde3046a6abe8acbc00d21f990962051f8bf7b9db5898f21a0bff",
+      "all_declared_sections_verified": 2,
+      "template_bytes_preserved": true,
+      "scientifically_qualified": false
+    },
+    {
+      "id": "production-assurance",
+      "version": "0.1.0",
+      "manifest_digest": "ba910c82749afa2c7304f7b5a63f955c6e81ce3cb17f10e21b4bfaaada3aa39f",
+      "all_declared_sections_verified": 2,
+      "template_bytes_preserved": true,
+      "scientifically_qualified": false
+    },
+    {
+      "id": "dataset-improvement",
+      "version": "0.1.0",
+      "manifest_digest": "17df52a3a2a6bb451280fba36d15e9200bfba3543470d34f6060cefd0514c7bc",
+      "all_declared_sections_verified": 0,
+      "template_bytes_preserved": true,
+      "scientifically_qualified": false
+    }
+  ],
+  "landing_lock_checks": [
+    {
+      "path": "design/prototypes/01-studio.html",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/styles.css",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/interactions.js",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/studio.css",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/studio.js",
+      "unchanged": true
+    },
+    {
+      "path": "design/build_prototypes.py",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/assets/GEIST-LICENSE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/assets/Geist-Variable.woff2",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/assets/GeistMono-Variable.woff2",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/assets/lenis-1.3.27.css",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/assets/lenis-1.3.27.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/assets/LENIS-LICENSE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "design/prototypes/assets/vendor-manifest.json",
+      "unchanged": true
+    }
+  ],
+  "broken_document_links": [],
+  "ui_changed": false,
+  "database_schema_changed": false,
+  "billable_calls": 0,
+  "private_data_transmitted": false,
+  "newly_qualified_capabilities": 0,
+  "source_digests": {
+    "runtime_contracts.py": "a40d2bba57f273f07cd74ddc0dbb2374cafb200cef73b64328081f618f646562",
+    "runtime_loader.py": "e177e9d32b1be8782899ffdce6e732cbe2f1f10d5ddc40de8e0eabd0444ec523",
+    "runtime_catalog.py": "7467d93fb7bd300412e6ee6134e34280193bad303efb595fb4311c113f3dfa4f",
+    "execution.py": "a322d850578de4c8b5326543544815046002a1f83bbde7dddcb01a12ce07d93b",
+    "ports.py": "14573d71ab9a7f117373056a05fe76ab3c9f33dca01b5b0cc01417f6f889c52d",
+    "api.py": "3c2fbbea45aa10effaa5f49b4c925fe6d786dab267b6afa8403ea3f7859d701c",
+    "science_routes.py": "64b9275934f27b0d916bca0510855dd2487c038e095461e1e0d02ca1f2c541f7",
+    "harnesses/registry.py": "e0820464438a80dfc27b1a9bcda40aab86ec3f14e3a3a60e0c8ebbad39f25cf2",
+    "harnesses/language.py": "b58ad606300a3f52d14e6b8b4fd8a1521f8d89277bc00cc3b4d484ea6f5db12a"
+  },
+  "test_digest": "20c09349700f04196ae05d992770f213b00b542d6ca37382beae9c9d12f3d24e"
+}

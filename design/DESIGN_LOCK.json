@@ -1,0 +1,62 @@
+{
+  "decision": "LANDING-001",
+  "status": "founder-approved-locked",
+  "date": "2026-11-07",
+  "direction": "01 Studio refined",
+  "authority": "Founder: Looks good.. lock 01 and move on to the app screens.",
+  "scope": "Approved visual foundation; no deployment or production application approval.",
+  "files": [
+    {
+      "path": "design/prototypes/01-studio.html",
+      "sha256": "8a5d25bec777b8d8ad30a5384af8252bf7628db2d4619c086f3dfb4f02f54518"
+    },
+    {
+      "path": "design/prototypes/styles.css",
+      "sha256": "545ee467b22e58ac96648e8a5e42490d77545577cd440d8684176b5c405a38df"
+    },
+    {
+      "path": "design/prototypes/interactions.js",
+      "sha256": "8a1b0a077da9799c6efc9c284f364c12b89c5d7d6570ea90431c7ed19f685526"
+    },
+    {
+      "path": "design/prototypes/studio.css",
+      "sha256": "13fbf552122273faa25c019ad11652b36b682b869d60f73c741c1011f85c2f3e"
+    },
+    {
+      "path": "design/prototypes/studio.js",
+      "sha256": "86c54e02780450b392fd60ede7ebba1900cfd9a6b4824cddd3ba054bd184a4c8"
+    },
+    {
+      "path": "design/build_prototypes.py",
+      "sha256": "e09ab3e26c746d63b1f15607d8daf83bfb413fb854420b16137d60e4f350c710"
+    },
+    {
+      "path": "design/prototypes/assets/GEIST-LICENSE.txt",
+      "sha256": "930853ee1daa68554d9e35c8a9175affb74f699fad9a5da6ee5ebe76379d9137"
+    },
+    {
+      "path": "design/prototypes/assets/Geist-Variable.woff2",
+      "sha256": "3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e"
+    },
+    {
+      "path": "design/prototypes/assets/GeistMono-Variable.woff2",
+      "sha256": "5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4"
+    },
+    {
+      "path": "design/prototypes/assets/lenis-1.3.27.css",
+      "sha256": "2f668ae84a668327f246faf8a770383a2bf69196d214290fbc4d5548910606c5"
+    },
+    {
+      "path": "design/prototypes/assets/lenis-1.3.27.mjs",
+      "sha256": "4cdb25138c7233e7419f630d9536adb41d71fa51906c059f0a27a1268ddedacc"
+    },
+    {
+      "path": "design/prototypes/assets/LENIS-LICENSE.txt",
+      "sha256": "7d1896b31f2eed9f286b05faca067c4e35b2f109ae7c4ed5105220e2d2820228"
+    },
+    {
+      "path": "design/prototypes/assets/vendor-manifest.json",
+      "sha256": "95aa8e1f19d0e5da3238148fc4233984c68701524ce41fc2e5439a1587321596"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="5" skipped="0" tests="5" time="5.271" timestamp="2026-11-08T05:25:37.869669+05:30" hostname="Prathmesh_"><testcase classname="tests.test_offline_hardening" name="test_integer_sum_cannot_round_away_a_substantive_error" time="0.001"><failure message="AssertionError: assert 'pass' == 'fail'&#10;  &#10;  - fail&#10;  + pass">tests\test_offline_hardening.py:23: in test_integer_sum_cannot_round_away_a_substantive_error
+    assert evaluate(program,sample)['gate']=='fail'
+E   AssertionError: assert 'pass' == 'fail'
+E     
+E     - fail
+E     + pass</failure></testcase><testcase classname="tests.test_offline_hardening" name="test_table_cell_wrappers_cannot_silently_drop_material_text[sdt]" time="0.007"><failure message="Failed: DID NOT RAISE ValueError">tests\test_offline_hardening.py:33: in test_table_cell_wrappers_cannot_silently_drop_material_text
+    with pytest.raises(ValueError):parser.parse(docx(nested),'docx')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError</failure></testcase><testcase classname="tests.test_offline_hardening" name="test_table_cell_wrappers_cannot_silently_drop_material_text[customXml]" time="0.002"><failure message="Failed: DID NOT RAISE ValueError">tests\test_offline_hardening.py:33: in test_table_cell_wrappers_cannot_silently_drop_material_text
+    with pytest.raises(ValueError):parser.parse(docx(nested),'docx')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError</failure></testcase><testcase classname="tests.test_offline_hardening" name="test_annotation_cannot_use_another_needs_chunk_from_the_shared_pack" time="0.919"><failure message="Failed: DID NOT RAISE DomainError">tests\test_offline_hardening.py:60: in test_annotation_cannot_use_another_needs_chunk_from_the_shared_pack
+    with pytest.raises(DomainError,match='information need'):app.state.workbench.source_review('demoowner',pid,wrong)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE DomainError</failure></testcase><testcase classname="tests.test_offline_hardening" name="test_reassessment_does_not_inherit_a_historical_cross_need_annotation" time="0.838"><failure message="AssertionError: assert 'pass' == 'unknown'&#10;  &#10;  - unknown&#10;  + pass">tests\test_offline_hardening.py:75: in test_reassessment_does_not_inherit_a_historical_cross_need_annotation
+    assert next(c for c in checks if c['key']=='source_approvals')['outcome']=='unknown'
+E   AssertionError: assert 'pass' == 'unknown'
+E     
+E     - unknown
+E     + pass</failure></testcase></testsuite></testsuites>

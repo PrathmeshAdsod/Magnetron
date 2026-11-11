@@ -1,0 +1,18 @@
+{
+  "snapshot": ".local\\recovery\\local-evaluation-20261107",
+  "restore": ".local\\recovery\\restored-local-evaluation-20261107",
+  "original": {
+    "verified": true,
+    "artifact_count": 176,
+    "bytes": 2348040,
+    "evidence_class": "local_recovery_only",
+    "workers_activated": false
+  },
+  "restored": {
+    "verified": true,
+    "artifact_count": 176,
+    "bytes": 2348040,
+    "evidence_class": "local_recovery_only",
+    "workers_activated": false
+  }
+}

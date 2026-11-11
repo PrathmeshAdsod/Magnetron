@@ -1,0 +1,42 @@
+{
+  "schema_version": "runtime-skill-v1",
+  "id": "context-evidence",
+  "version": "0.1.0",
+  "description": "Owner-authored context-evidence planning instructions; fixture review only, scientific benefit unmeasured.",
+  "provenance": "repository_authored_seed",
+  "usage_basis": "owner_authored_internal",
+  "evidence_status": "authored_unqualified",
+  "families": [
+    "Language & Reasoning",
+    "Agents & Computer Use",
+    "Images",
+    "Video",
+    "Audio & Speech",
+    "Tables & Time Series",
+    "Robotics & 3D"
+  ],
+  "phases": [
+    "context",
+    "research",
+    "production"
+  ],
+  "purposes": [
+    "development"
+  ],
+  "input_schema": {
+    "id": "requirement-v1",
+    "version": "1.0.0",
+    "digest": "d8b3e80e8bcae539102f1111dd0ac9b80cfd71bbff035a06fede925fdbca843f"
+  },
+  "output_schema": {
+    "id": "instruction-proposal-v1",
+    "version": "1.0.0",
+    "digest": "d0184d4ed041c73236f59bb2e930e2b4a909789453f902c6aad1eb4158bb0d5c"
+  },
+  "instructions": {
+    "path": "SKILL.md",
+    "digest": "a9e11d4a02adc3c3d8606eac5d111e421fd1366bb8fde68a577d0f7fe004d41e",
+    "byte_size": 2452
+  },
+  "references": []
+}

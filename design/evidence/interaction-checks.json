@@ -1,0 +1,171 @@
+{
+  "mobileNavigationAndFamilies": [
+    {
+      "concept": "01",
+      "mobileMenuOpened": true,
+      "mobileMenuClosedOnAnchor": true,
+      "familiesChecked": [
+        "Language & Reasoning",
+        "Agents & Computer Use",
+        "Images",
+        "Video",
+        "Audio & Speech",
+        "Tables & Time Series",
+        "Robotics & 3D"
+      ],
+      "faqKeyboardExpanded": true
+    },
+    {
+      "concept": "02",
+      "mobileMenuOpened": true,
+      "mobileMenuClosedOnAnchor": true,
+      "familiesChecked": [
+        "Language & Reasoning",
+        "Agents & Computer Use",
+        "Images",
+        "Video",
+        "Audio & Speech",
+        "Tables & Time Series",
+        "Robotics & 3D"
+      ],
+      "faqKeyboardExpanded": true
+    },
+    {
+      "concept": "03",
+      "mobileMenuOpened": true,
+      "mobileMenuClosedOnAnchor": true,
+      "familiesChecked": [
+        "Language & Reasoning",
+        "Agents & Computer Use",
+        "Images",
+        "Video",
+        "Audio & Speech",
+        "Tables & Time Series",
+        "Robotics & 3D"
+      ],
+      "faqKeyboardExpanded": true
+    }
+  ],
+  "requestForms": [
+    {
+      "concept": "01",
+      "invalidEmailBlocked": true,
+      "draftVisible": true,
+      "editFocus": "request-email"
+    },
+    {
+      "concept": "02",
+      "invalidEmailBlocked": true,
+      "draftVisible": true,
+      "editFocus": "request-email"
+    },
+    {
+      "concept": "03",
+      "invalidEmailBlocked": true,
+      "draftVisible": true,
+      "editFocus": "request-email"
+    }
+  ],
+  "keyboardFinal": [
+    {
+      "concept": "01",
+      "skip": {
+        "focused": "Skip to content",
+        "outline": "solid"
+      },
+      "skipTarget": "main",
+      "backward": {
+        "inside": true,
+        "tag": "BUTTON",
+        "text": "Preview request →"
+      },
+      "forward": {
+        "inside": true,
+        "label": "Close request preview"
+      },
+      "closed": {
+        "focusRestored": true,
+        "open": false
+      }
+    },
+    {
+      "concept": "02",
+      "skip": {
+        "focused": "Skip to content",
+        "outline": "solid"
+      },
+      "skipTarget": "main",
+      "backward": {
+        "inside": true,
+        "tag": "BUTTON",
+        "text": "Preview request →"
+      },
+      "forward": {
+        "inside": true,
+        "label": "Close request preview"
+      },
+      "closed": {
+        "focusRestored": true,
+        "open": false
+      }
+    },
+    {
+      "concept": "03",
+      "skip": {
+        "focused": "Skip to content",
+        "outline": "solid"
+      },
+      "skipTarget": "main",
+      "backward": {
+        "inside": true,
+        "tag": "BUTTON",
+        "text": "Preview request →"
+      },
+      "forward": {
+        "inside": true,
+        "label": "Close request preview"
+      },
+      "closed": {
+        "focusRestored": true,
+        "open": false
+      }
+    }
+  ],
+  "fileTabs": [
+    {
+      "selected": "manifest.json",
+      "tabStops": 1,
+      "visiblePanels": 1
+    },
+    {
+      "selected": "records.jsonl",
+      "tabStops": 1,
+      "visiblePanels": 1
+    },
+    {
+      "selected": "evidence.md",
+      "tabStops": 1,
+      "visiblePanels": 1
+    },
+    {
+      "selected": "usage.md",
+      "tabStops": 1,
+      "visiblePanels": 1
+    }
+  ],
+  "sampleFeedback": [
+    {
+      "concept": 1,
+      "validation": "Choose a review direction first.",
+      "saved": "Changes requested; comment included. Saved in this page session only. No production authorized."
+    },
+    {
+      "concept": 3,
+      "result": "Direction looks right — local demo only. No production authorized."
+    }
+  ],
+  "corrections": [
+    "Explicit modal Tab wrapping added and verified after initial focus escaped to browser chrome.",
+    "Secondary text darkened and contrast rerun."
+  ]
+}

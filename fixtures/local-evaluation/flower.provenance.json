@@ -1,0 +1,12 @@
+{
+  "source": "https://upload.wikimedia.org/wikipedia/commons/3/3f/JPEG_example_flower.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JPEG_example_flower.jpg",
+  "attribution": "Photo and composition by David Crawshaw; optimized Commons revision by Gnash, 2017-03-04",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "changes": "Original bytes unchanged; local preview re-encodes and strips metadata, under the same license",
+  "sha256": "c160fa1bc488af7f48984bd627bc5cbc5a20b98eaaf11af92e99a206b376252d",
+  "bytes": 36287,
+  "retrieved": "2026-11-07",
+  "usage": "Natural photograph fixture, not independently labeled semantic ground truth"
+}

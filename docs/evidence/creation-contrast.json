@@ -1,0 +1,22 @@
+[
+  {
+    "failures": [],
+    "view": "creation-intake",
+    "width": 390
+  },
+  {
+    "failures": [],
+    "view": "creation-intake",
+    "width": 1440
+  },
+  {
+    "failures": [],
+    "view": "creation-delivered",
+    "width": 390
+  },
+  {
+    "failures": [],
+    "view": "creation-delivered",
+    "width": 1440
+  }
+]

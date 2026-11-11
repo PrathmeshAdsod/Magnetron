@@ -1,0 +1,393 @@
+{
+  "context_ready": true,
+  "records": {
+    "checkpoint_id": "71ec8ea262274c55bd27090b45552010",
+    "protected_count": 0,
+    "visible_count": 1,
+    "offset": 0,
+    "limit": 8,
+    "records": [
+      {
+        "record": {
+          "schema_version": "semantic-record-v1",
+          "id": "L1-73-development",
+          "project_id": "4119826605ec43e3b6e69421dab5ab8f",
+          "family": "Language & Reasoning",
+          "case_id": "L1",
+          "group_ids": [
+            "L1-source-73"
+          ],
+          "partition": "development",
+          "inputs": {
+            "attributes": {
+              "restricted": false
+            },
+            "event_date": "2026-03-15",
+            "jurisdiction": "fictional-A",
+            "knowledge_date": "2026-03-20",
+            "rules": [
+              {
+                "available_on": "2026-01-01",
+                "decision": "allow",
+                "effective_from": "2026-01-01",
+                "effective_to": "2026-12-31",
+                "id": "base",
+                "jurisdiction": "fictional-A",
+                "priority": 0,
+                "when": {}
+              },
+              {
+                "available_on": "2026-01-01",
+                "decision": "escalate",
+                "effective_from": "2026-01-01",
+                "effective_to": "2026-12-31",
+                "id": "exception",
+                "jurisdiction": "fictional-A",
+                "priority": 1,
+                "when": {
+                  "restricted": true
+                }
+              },
+              {
+                "available_on": "2026-04-14",
+                "decision": "deny",
+                "effective_from": "2026-04-14",
+                "effective_to": "2026-12-31",
+                "id": "future",
+                "jurisdiction": "fictional-A",
+                "priority": 2,
+                "when": {}
+              }
+            ]
+          },
+          "target": {
+            "decision": "allow",
+            "rule_ids": [
+              "base"
+            ]
+          },
+          "artifacts": {},
+          "reference": {},
+          "reference_class": "owner_annotation",
+          "evidence_needs": [
+            {
+              "key": "returns",
+              "query": "fictional return deadline thirty days",
+              "claim": "The fictional return deadline is thirty days after purchase."
+            },
+            {
+              "key": "approvals",
+              "query": "exception approval supervisor signature",
+              "claim": "The fictional supervisor must sign exceptions."
+            }
+          ],
+          "origin": "owner_supplied",
+          "quarantined": false
+        },
+        "assessment": {
+          "gate": "pass",
+          "checks": [
+            {
+              "key": "temporal_exception_semantics",
+              "outcome": "pass",
+              "reason": "Replay visible fictional rules by jurisdiction, availability, effective interval and exception priority",
+              "mandatory": true
+            },
+            {
+              "key": "source_returns",
+              "outcome": "pass",
+              "reason": "Owner-asserted claim/source relationship; not independent factual or domain qualification",
+              "mandatory": true,
+              "annotation_digest": "bbe1f53331f212354d210fd72dcc7b2278b2a19f336ba8bfd7016d2cef8ae1a6"
+            },
+            {
+              "key": "source_approvals",
+              "outcome": "pass",
+              "reason": "Owner-asserted claim/source relationship; not independent factual or domain qualification",
+              "mandatory": true,
+              "annotation_digest": "a3d4a04a215f6cfccf3e813b53b5b603feffc57bc06a73681937ba0e16c8ce64"
+            }
+          ],
+          "repair": {
+            "decision": "allow",
+            "rule_ids": [
+              "base"
+            ]
+          },
+          "capability_qualified": false,
+          "scope": "Explicit local task contract only; generalization and downstream utility unmeasured",
+          "evaluator_digest": "3b39ff1e28103276a50760e627b797390bb99bbb3011822358725ab05b941e61",
+          "record_digest": "daae81685b686cad0cab520853f240a67ee4f9c5aef93afb119f4eb775ab3179",
+          "source_evidence": {
+            "snapshot_id": "71fcfe0e911a4fb2aec267ce93df7a9a",
+            "pack_digest": "78b3cb5ea3efc8b17d3612333821d8fb403af55a2660a497b4a38556518d4444",
+            "selected_chunk_ids": [
+              "a3e3971438894f4a9fd482265aee2b23:0",
+              "3b9359a31df143738ef343c78f18be21:2"
+            ],
+            "serialized_chars": 1263,
+            "gaps": [],
+            "annotation_digests": [
+              "bbe1f53331f212354d210fd72dcc7b2278b2a19f336ba8bfd7016d2cef8ae1a6",
+              "a3d4a04a215f6cfccf3e813b53b5b603feffc57bc06a73681937ba0e16c8ce64"
+            ],
+            "qualification": "owner_assertion_only"
+          },
+          "custom_verifiers": []
+        }
+      }
+    ],
+    "capability_qualified": false
+  },
+  "input_program": {
+    "schema": "bounded-input-program-v1",
+    "record_id": "L1-73-development",
+    "learner": {
+      "task": {
+        "attributes": {
+          "restricted": false
+        },
+        "event_date": "2026-03-15",
+        "jurisdiction": "fictional-A",
+        "knowledge_date": "2026-03-20",
+        "rules": [
+          {
+            "available_on": "2026-01-01",
+            "decision": "allow",
+            "effective_from": "2026-01-01",
+            "effective_to": "2026-12-31",
+            "id": "base",
+            "jurisdiction": "fictional-A",
+            "priority": 0,
+            "when": {}
+          },
+          {
+            "available_on": "2026-01-01",
+            "decision": "escalate",
+            "effective_from": "2026-01-01",
+            "effective_to": "2026-12-31",
+            "id": "exception",
+            "jurisdiction": "fictional-A",
+            "priority": 1,
+            "when": {
+              "restricted": true
+            }
+          },
+          {
+            "available_on": "2026-04-14",
+            "decision": "deny",
+            "effective_from": "2026-04-14",
+            "effective_to": "2026-12-31",
+            "id": "future",
+            "jurisdiction": "fictional-A",
+            "priority": 2,
+            "when": {}
+          }
+        ]
+      },
+      "artifacts": {}
+    },
+    "context": {
+      "chunks": [
+        {
+          "chunk_id": "a3e3971438894f4a9fd482265aee2b23:0",
+          "citations": [],
+          "end": 90,
+          "kind": "ingested_document",
+          "locator": {
+            "id": "1",
+            "kind": "pdf_page",
+            "page": 1
+          },
+          "ordinal": 0,
+          "source_digest": "8be8a70e2128447be139b3423713a5ce1bc95a5b563240540d31352a43607b45",
+          "source_id": "a3e3971438894f4a9fd482265aee2b23",
+          "source_title": "Return deadline",
+          "start": 0,
+          "text": "Fictional Harbor return deadline: thirty days after purchase. Cash refunds are prohibited.",
+          "score": 1.43841,
+          "rank_evidence": {
+            "matched_terms": [
+              "days",
+              "deadline",
+              "fictional",
+              "return",
+              "thirty"
+            ],
+            "alias_terms": [],
+            "exact_phrase": false,
+            "identifier_similarity": 0
+          },
+          "semantic_support": "not_established"
+        },
+        {
+          "chunk_id": "3b9359a31df143738ef343c78f18be21:2",
+          "citations": [],
+          "end": 146,
+          "kind": "ingested_document",
+          "locator": {
+            "id": "3",
+            "kind": "paragraph",
+            "paragraph": 3
+          },
+          "ordinal": 2,
+          "source_digest": "c01af68d107395a1e32ee449c613b0092b416e561d4e9b21c7c52b7d2eceadec",
+          "source_id": "3b9359a31df143738ef343c78f18be21",
+          "source_title": "Exception approvals",
+          "start": 77,
+          "text": "Fictional exception approval requires the named supervisor signature.",
+          "score": 3.626596,
+          "rank_evidence": {
+            "matched_terms": [
+              "approval",
+              "exception",
+              "signature",
+              "supervisor"
+            ],
+            "alias_terms": [],
+            "exact_phrase": false,
+            "identifier_similarity": 0
+          },
+          "semantic_support": "not_established"
+        }
+      ],
+      "need_chunk_ids": {
+        "returns": [
+          "a3e3971438894f4a9fd482265aee2b23:0"
+        ],
+        "approvals": [
+          "3b9359a31df143738ef343c78f18be21:2"
+        ]
+      },
+      "covered_needs": [
+        "returns",
+        "approvals"
+      ],
+      "gaps": [],
+      "serialized_chars": 1263,
+      "budget_chars": 4000,
+      "top_k": 2,
+      "snapshot_id": "71fcfe0e911a4fb2aec267ce93df7a9a",
+      "snapshot_digest": "501c41452f0b7b3330cb7133e1ec088ee2535a7feeaefb7f3d250e98842dd0dc",
+      "semantic_support": "retrieval_is_not_entailment",
+      "automatic_web_call": false,
+      "retriever": "bounded-hybrid-lexical-v2"
+    },
+    "engine_digest": "c54e9660cc1c5569a996827ed7873ac74f475cd39d642b867ac65446ea59aecd",
+    "target_included": false,
+    "reference_included": false
+  },
+  "verifiers": {
+    "versions": [
+      {
+        "id": "50714835c0ac48738ff89d639115cb60",
+        "key": "exact_line_sum",
+        "version": 1,
+        "revision": 1,
+        "status": "draft",
+        "active": false,
+        "definition_digest": "69e1da730d0e114212d491b434961688930d4b5af15c5d518df37390b45249ae",
+        "definition": {
+          "key": "exact_line_sum",
+          "title": "Exact authored amount reconciliation",
+          "rationale": "Authored controls exercise a precise arithmetic boundary; no accounting or domain qualification is claimed.",
+          "family": "Language & Reasoning",
+          "case_ids": [
+            "L2"
+          ],
+          "scope": "row",
+          "rules": [
+            {
+              "key": "exact_total",
+              "description": "Do not round away a missing integer unit in line totals.",
+              "op": "sum_equals",
+              "path": [
+                "input",
+                "lines"
+              ],
+              "expected": null,
+              "other_path": [
+                "target",
+                "total"
+              ],
+              "field": [
+                "amount"
+              ],
+              "comparator": "eq",
+              "tolerance": 0.0
+            },
+            {
+              "key": "large_literal",
+              "description": "Preserve the exact reviewed integer total literal.",
+              "op": "equals",
+              "path": [
+                "target",
+                "total"
+              ],
+              "expected": 9007199254740993,
+              "other_path": null,
+              "field": [],
+              "comparator": "eq",
+              "tolerance": 0.0
+            }
+          ],
+          "claim_scope": "local_contract"
+        },
+        "definition_json": "{\"case_ids\":[\"L2\"],\"claim_scope\":\"local_contract\",\"family\":\"Language & Reasoning\",\"key\":\"exact_line_sum\",\"rationale\":\"Authored controls exercise a precise arithmetic boundary; no accounting or domain qualification is claimed.\",\"rules\":[{\"comparator\":\"eq\",\"description\":\"Do not round away a missing integer unit in line totals.\",\"expected\":null,\"field\":[\"amount\"],\"key\":\"exact_total\",\"op\":\"sum_equals\",\"other_path\":[\"target\",\"total\"],\"path\":[\"input\",\"lines\"],\"tolerance\":0.0},{\"comparator\":\"eq\",\"description\":\"Preserve the exact reviewed integer total literal.\",\"expected\":9007199254740993,\"field\":[],\"key\":\"large_literal\",\"op\":\"equals\",\"other_path\":null,\"path\":[\"target\",\"total\"],\"tolerance\":0.0}],\"scope\":\"row\",\"title\":\"Exact authored amount reconciliation\"}",
+        "calibration": {
+          "cases": [
+            {
+              "expected": "pass",
+              "matched": true,
+              "name": "exact integer total",
+              "observed": "pass"
+            },
+            {
+              "expected": "fail",
+              "matched": true,
+              "name": "rounded wrong total",
+              "observed": "fail"
+            },
+            {
+              "expected": "hold",
+              "matched": true,
+              "name": "missing evidence",
+              "observed": "hold"
+            }
+          ],
+          "contract_pass": true,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "missing_input_gate": "hold",
+          "natural_error_calibration": false,
+          "scientific_qualification": false
+        },
+        "calibration_examples": null,
+        "review": {},
+        "engine_current": true,
+        "capability_qualified": false,
+        "permissions": {
+          "max_rules": 24,
+          "max_rows": 1000,
+          "max_operations": 30000,
+          "tools": [],
+          "can_grant_authority": false,
+          "scope": "local_declared_contract_only"
+        }
+      }
+    ],
+    "limits": {
+      "max_rules": 24,
+      "max_rows": 1000,
+      "max_operations": 30000,
+      "tools": [],
+      "can_grant_authority": false,
+      "scope": "local_declared_contract_only"
+    },
+    "live_calls": false,
+    "scientific_qualification": false
+  },
+  "url": "http://127.0.0.1:5187/?project=4119826605ec43e3b6e69421dab5ab8f&view=workbench",
+  "context_url": "http://127.0.0.1:5187/?project=4119826605ec43e3b6e69421dab5ab8f&view=context",
+  "scientific_qualification": false
+}

@@ -1,0 +1,5 @@
+{
+  "missingQuantityBlocked": true,
+  "forward": "output",
+  "backward": "input"
+}

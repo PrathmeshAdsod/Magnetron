@@ -1,0 +1,85 @@
+{
+  "browser": "Connected Chrome, localhost only",
+  "viewports": {
+    "desktop": [
+      1536,
+      686
+    ],
+    "sourceMobile390": [
+      390,
+      844
+    ],
+    "sourceAndExpandedVerifier320": [
+      320,
+      740
+    ]
+  },
+  "overflow": {
+    "source": false,
+    "expandedVerifier": "found unbroken digest overflow; corrected with existing digest wrapper; rechecked false"
+  },
+  "font": "Geist, Arial, sans-serif",
+  "keyboard": {
+    "visibleSolidFocus": true,
+    "focusedControl": "Continue to dataset creation"
+  },
+  "document": {
+    "pdfUploadedViaChooser": true,
+    "consentRequired": true,
+    "queuePersisted": true,
+    "separateOperatorParser": true,
+    "originalDownloadedAndCompared": true,
+    "uncheckedOriginalReviewBlocked": true,
+    "sourceApprovedThenFrozen": true
+  },
+  "rag": {
+    "candidateChunks": 2,
+    "serializedCharacters": 1347,
+    "budgetCharacters": 4000,
+    "pageLocators": [
+      1,
+      2
+    ],
+    "exactNormalizedOffsets": true,
+    "unrelatedQuery": "evidence_gap",
+    "automaticWebCall": false
+  },
+  "transcript": {
+    "nativeRasterPdfHeld": true,
+    "wrongPageRejected": true,
+    "malformedJsonRejected": true,
+    "correctOriginalBoundPageSaved": true,
+    "separateSourceReviewAndFreeze": true,
+    "automaticOcr": false
+  },
+  "custom": {
+    "draftInactive": true,
+    "authoredControls": true,
+    "wrongShapeProbe": "fail",
+    "exactOwnerActivation": true,
+    "previewShowsNativeAndCustomChecks": true,
+    "separateBatchConsent": true,
+    "independentRelease": true,
+    "finalCurrentBackendReplayAndBrowserDownload": true,
+    "portableVisibleRecordTraces": 8,
+    "improvementOpenedAndDiagnosed": true
+  },
+  "viewportOverrideReset": true,
+  "unrelatedTabsOrAccountsAccessed": false,
+  "liveProviderCalls": false,
+  "final_corrected_verifier_delivery": {
+    "project_id": "bbf9a335f49444d8bff87acffecd6842",
+    "state": "released",
+    "tasks_finished": 57,
+    "portable_traces": 8,
+    "actual_download_verified": true,
+    "keyboard_focus": "Improve this checkpoint",
+    "viewport": [
+      1536,
+      686
+    ],
+    "overflow": false,
+    "font": "Geist, Arial, sans-serif",
+    "screenshot_capture": "full-page capture timed out; viewport screenshot succeeded"
+  }
+}

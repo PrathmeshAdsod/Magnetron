@@ -1,0 +1,326 @@
+[
+  {
+    "client": 305,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 305,
+    "view": "overview",
+    "width": 320
+  },
+  {
+    "client": 305,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 305,
+    "view": "brief",
+    "width": 320
+  },
+  {
+    "client": 305,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 305,
+    "view": "dataset",
+    "width": 320
+  },
+  {
+    "client": 305,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 305,
+    "view": "improve",
+    "width": 320
+  },
+  {
+    "client": 305,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 305,
+    "view": "changes",
+    "width": 320
+  },
+  {
+    "client": 305,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 305,
+    "view": "versions",
+    "width": 320
+  },
+  {
+    "client": 305,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 305,
+    "view": "evidence",
+    "width": 320
+  },
+  {
+    "client": 375,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 375,
+    "view": "overview",
+    "width": 390
+  },
+  {
+    "client": 375,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 375,
+    "view": "brief",
+    "width": 390
+  },
+  {
+    "client": 375,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 375,
+    "view": "dataset",
+    "width": 390
+  },
+  {
+    "client": 375,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 375,
+    "view": "improve",
+    "width": 390
+  },
+  {
+    "client": 375,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 375,
+    "view": "changes",
+    "width": 390
+  },
+  {
+    "client": 375,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 375,
+    "view": "versions",
+    "width": 390
+  },
+  {
+    "client": 375,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 375,
+    "view": "evidence",
+    "width": 390
+  },
+  {
+    "client": 753,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 753,
+    "view": "overview",
+    "width": 768
+  },
+  {
+    "client": 753,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 753,
+    "view": "brief",
+    "width": 768
+  },
+  {
+    "client": 753,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 753,
+    "view": "dataset",
+    "width": 768
+  },
+  {
+    "client": 753,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 753,
+    "view": "improve",
+    "width": 768
+  },
+  {
+    "client": 753,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 753,
+    "view": "changes",
+    "width": 768
+  },
+  {
+    "client": 753,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 753,
+    "view": "versions",
+    "width": 768
+  },
+  {
+    "client": 753,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 753,
+    "view": "evidence",
+    "width": 768
+  },
+  {
+    "client": 1440,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 1440,
+    "view": "overview",
+    "width": 1440
+  },
+  {
+    "client": 1440,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 1440,
+    "view": "brief",
+    "width": 1440
+  },
+  {
+    "client": 1425,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 1425,
+    "view": "dataset",
+    "width": 1440
+  },
+  {
+    "client": 1425,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 1425,
+    "view": "improve",
+    "width": 1440
+  },
+  {
+    "client": 1425,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 1425,
+    "view": "changes",
+    "width": 1440
+  },
+  {
+    "client": 1425,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 1425,
+    "view": "versions",
+    "width": 1440
+  },
+  {
+    "client": 1425,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 1425,
+    "view": "evidence",
+    "width": 1440
+  },
+  {
+    "client": 305,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 305,
+    "view": "projects",
+    "width": 320
+  },
+  {
+    "client": 305,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 305,
+    "view": "new-project-dialog",
+    "width": 320
+  },
+  {
+    "client": 375,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 375,
+    "view": "projects",
+    "width": 390
+  },
+  {
+    "client": 375,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 375,
+    "view": "new-project-dialog",
+    "width": 390
+  },
+  {
+    "client": 753,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 753,
+    "view": "projects",
+    "width": 768
+  },
+  {
+    "client": 753,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 753,
+    "view": "new-project-dialog",
+    "width": 768
+  },
+  {
+    "client": 1425,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 1425,
+    "view": "projects",
+    "width": 1440
+  },
+  {
+    "client": 1425,
+    "encodingDefects": false,
+    "h1": 1,
+    "overflow": [],
+    "scroll": 1425,
+    "view": "new-project-dialog",
+    "width": 1440
+  }
+]

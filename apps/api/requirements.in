@@ -1,0 +1,13 @@
+fastapi>=0.121,<1
+pydantic>=2.12,<3
+sqlalchemy>=2.0.44,<2.2
+alembic>=1.17,<2
+psycopg[binary]>=3.2,<4
+uvicorn>=0.38,<1
+httpx>=0.28,<1
+pytest>=8.4,<10
+mlflow-skinny>=3.7,<4
+boto3>=1.40,<2
+firebase-admin>=7,<10
+google-cloud-tasks>=2.20,<3
+pillow>=12,<14

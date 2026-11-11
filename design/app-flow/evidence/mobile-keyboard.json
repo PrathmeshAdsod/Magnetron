@@ -1,0 +1,12 @@
+{
+  "focusStart": "Close workspace navigation",
+  "backwardMenu": {
+    "inside": true,
+    "label": "Delivery"
+  },
+  "forwardMenu": "Close workspace navigation",
+  "closedMenu": {
+    "expanded": "false",
+    "focus": "Open workspace navigation"
+  }
+}

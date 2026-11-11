@@ -1,0 +1,80 @@
+[
+  {
+    "source_filename": "Magnetron_Model_Access_ADR_v1.md",
+    "included_as": "reference/Magnetron_Model_Access_ADR_v1.md",
+    "sha256": "1c7435c99393aa2e42648e9c71ddfe46573640e573eb5fa2f5793ee7dddd2a02",
+    "status": "Compatible execution authority; twenty-model pool clarification in current decisions is newer."
+  },
+  {
+    "source_filename": "Magnetron_Data_First_Architecture_v3.pdf",
+    "included_as": "reference/historical/Magnetron_Data_First_Architecture_v3.pdf",
+    "sha256": "1aa425f19c97a484de514d4f0f082be6e695cb010287e30b5841f00970869d09",
+    "status": "Historical detailed architecture; cloud/orchestration selections overridden by current decisions."
+  },
+  {
+    "source_filename": "Magnetron_Landing_Standalone.html",
+    "included_as": "reference/ui/Magnetron_Landing_Standalone.html",
+    "sha256": "4f30a3373522b31df77f6605eb2bb5f3c1e5a12d0eeeb83394bf0d83aaaf8861",
+    "status": "Temporary nonbinding UI example. Do not copy faithfully by default."
+  },
+  {
+    "source_filename": "Magnetron_Engineering_Handoff_v3.zip::ARCHITECTURE_v3.md",
+    "included_as": "reference/historical/ARCHITECTURE_v3.md",
+    "sha256": "fa1c7ea27ea910331be4c28b8a0384bcb8a5278a983b60a1e0b96933e80eaed5",
+    "status": "Historical v3 detail; current decisions override conflicting deployment/orchestration choices."
+  },
+  {
+    "source_filename": "Magnetron_Engineering_Handoff_v3.zip::CONTRACTS_AND_EVENTS.md",
+    "included_as": "reference/historical/CONTRACTS_AND_EVENTS.md",
+    "sha256": "ecd820f4b03d18ea057017b46e15eade27923c97d7cd9483dd0ce47d676d7932",
+    "status": "Historical v3 detail; current decisions override conflicting deployment/orchestration choices."
+  },
+  {
+    "source_filename": "Magnetron_Engineering_Handoff_v3.zip::ACCEPTANCE_TEST_MATRIX.md",
+    "included_as": "reference/historical/ACCEPTANCE_TEST_MATRIX.md",
+    "sha256": "6126b5548cdc36de15c545d7f6647b2f27d32938a326e8e427abad92734f6759",
+    "status": "Historical v3 detail; current decisions override conflicting deployment/orchestration choices."
+  },
+  {
+    "source_filename": "Magnetron_Engineering_Handoff_v3.zip::FUTURE_INTERFACE_CONTRACTS.md",
+    "included_as": "reference/historical/FUTURE_INTERFACE_CONTRACTS.md",
+    "sha256": "ab7f31a89a455c4fd5b16e8fd8801be06c1a6c4c7bc2f939b0aecf99e08f94ac",
+    "status": "Historical v3 detail; current decisions override conflicting deployment/orchestration choices."
+  },
+  {
+    "source_filename": "Magnetron_Engineering_Handoff_v3.zip::REPOSITORY_AND_OWNERSHIP.md",
+    "included_as": "reference/historical/REPOSITORY_AND_OWNERSHIP.md",
+    "sha256": "ed97979abefecc61f5c2aba631a652064b01457061a998e626f9824c52ea1505",
+    "status": "Historical v3 detail; current decisions override conflicting deployment/orchestration choices."
+  },
+  {
+    "source_filename": "Magnetron_Engineering_Handoff_v3.zip::VALIDATION_AND_LIMITATIONS.md",
+    "included_as": "reference/historical/VALIDATION_AND_LIMITATIONS.md",
+    "sha256": "5efa83bd799465454d2cd5677ab435637a0b6ae4cc99bc58e1d23719b8801f05",
+    "status": "Historical v3 detail; current decisions override conflicting deployment/orchestration choices."
+  },
+  {
+    "source_filename": "Magnetron_Landing_Source.zip::index.html",
+    "included_as": "reference/ui/old_source/index.html",
+    "sha256": "e1aa2178dfb65311f9b945d4bdc89ef8b1e3230341b2a77411eda5eda96669ff",
+    "status": "Historical nonbinding UI example; inspect rather than assume production readiness."
+  },
+  {
+    "source_filename": "Magnetron_Landing_Source.zip::styles.css",
+    "included_as": "reference/ui/old_source/styles.css",
+    "sha256": "2564e098c5cd86f5b0547e47d0ca6c4078d7667644773e2fffd66ce2b9fbf878",
+    "status": "Historical nonbinding UI example; inspect rather than assume production readiness."
+  },
+  {
+    "source_filename": "Magnetron_Landing_Source.zip::app.js",
+    "included_as": "reference/ui/old_source/app.js",
+    "sha256": "5da90344ae866d9066fdb37a6c6335c251aeaac20bc1ea1cb094368c196bcf28",
+    "status": "Historical nonbinding UI example; inspect rather than assume production readiness."
+  },
+  {
+    "source_filename": "Magnetron_Landing_Source.zip::README.md",
+    "included_as": "reference/ui/old_source/README.md",
+    "sha256": "2b19665ad4b1c6c89e5824e033138efe278071d5692efaf96d3a978d3a36f309",
+    "status": "Historical nonbinding UI example; inspect rather than assume production readiness."
+  }
+]

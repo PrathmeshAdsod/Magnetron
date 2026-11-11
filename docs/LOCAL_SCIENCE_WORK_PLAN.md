@@ -1,0 +1,14 @@
+# Local semantic and advanced workflow implementation
+
+7 November 2026. Authorized scope: complete local engineering before live integrations/approvals. Preserve the approved UI and current HLD. No model weights, external calls, cloud changes or private-data transmission.
+
+1. Implement bounded structured-semantic records and distinct task constructors/evaluators for all seven families, mapped explicitly to the four advanced casebook workloads per family. Run actual media/geometry/state checks where locally supported; report missing speech, arbitrary-code, expert or natural-media evidence as unknown. Do not relabel partial casebook coverage as full qualification.
+2. Implement import/current-checkpoint diagnosis, diverse development sampling, whole-dataset structural/coverage checks, versioned proposals, scoped review, deterministic repairs only where justified, add/remove/quarantine lineage, independent audits and child checkpoints. Separate protected groups and never use a diverse diagnostic sample to estimate population prevalence.
+3. Bind plans and approvals to source/context/constructor/evaluator versions. Fail closed on stale requirements, missing artifacts, evaluator errors, conflicting facts, protected-group changes and concurrent commands. Keep local review/fixture delivery separate from production qualification.
+4. Connect the full local customer review flow, negative/hold states and media evidence to the app. Browser-check desktop/mobile/navigation/focus. Run local/PG regressions, preserve the landing lock and record exact results/remaining capability limits.
+
+A local semantic check establishes consistency with its explicit reviewed rule/observation contract. It is not a universal language judge or evidence of real legal, financial, physical, privacy or downstream learning accuracy. Development fixtures, owner assertions, measurements and unavailable checks remain separate throughout.
+
+Implemented local scope and executed evidence are now recorded in SEMANTIC_WORKFLOW_READINESS.md and ADR-009. All four steps above have executable paths within the declared support envelopes; missing real/code/speech/domain evidence is an explicit hold. Full casebook capability and production acceptance remain incomplete. The final test/source manifest records actual results; this plan alone is not execution evidence.
+
+The next authorized local increment is implemented in ADR-010 and LOCAL_EVALUATION_READINESS.md: isolated actual code execution with a separate grader, recorded-speech reference metrics, natural-media ingestion/preview and typed reviewer observations. Candidate/evaluator evidence is now carried by durable local jobs and included in dataset-improvement bindings. The host lock and container profile are local controls; stronger hostile multi-tenant isolation is a separate architecture/security gate. Acoustic/vision/expert qualification is still held, even after local reviewer agreement.

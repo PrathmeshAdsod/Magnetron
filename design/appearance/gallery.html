@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:,"><title>Magnetron · Three app finishes</title>
+<style>
+@font-face{font-family:Geist;src:url(../prototypes/assets/Geist-Variable.woff2);font-weight:100 900}
+*{box-sizing:border-box}body{margin:0;background:#f6f6f3;color:#242623;font:15px/1.5 Geist,Arial,sans-serif}
+main{max-width:1560px;margin:auto;padding:36px clamp(18px,4vw,70px) 44px}header,footer{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header{padding-bottom:16px;border-bottom:1px solid #c9ccc7;font-size:13px}header b{font-size:22px;letter-spacing:-.065em}
+h1{font-size:clamp(30px,4.4vw,62px);font-weight:520;line-height:1.04;letter-spacing:-.062em;margin:32px 0 6px}
+.intro{color:#515751;margin:0 0 24px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+article{min-width:0;border:1px solid var(--line);background:var(--bg);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.graphite{--bg:#f3f4f5;--line:#c9ced2;--ink:#22272b;--tone:#dce0e3}.juniper{--bg:#f4f7f3;--line:#c6d4c9;--ink:#214d3c;--tone:#d0e3d3}.folio{--bg:#f8f2e9;--line:#d7cbbf;--ink:#683348;--tone:#e8d7d6}
+.sample{height:70px;display:flex;border-bottom:1px solid var(--line)}.sample i:nth-child(1){width:45%;background:var(--ink)}.sample i:nth-child(2){width:34%;background:var(--tone)}.sample i:nth-child(3){flex:1;background:var(--bg)}
+.content{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+h2{color:var(--ink);font-weight:580;font-size:30px;line-height:1.1;letter-spacing:-.05em;margin:0 0 9px}h2 span{font:500 12px Geist;display:block;margin:0 0 5px}.folio h2{font-family:Georgia,serif;font-weight:500}
+.content p{color:#454942;font-size:13px;margin:0 0 14px}.shot{overflow:hidden;display:block;border:1px solid var(--line);border-radius:4px;background:#fff;aspect-ratio:1.8}.shot img{width:100%;display:block;margin-top:-8.15%}
+.open{align-self:flex-start;margin-top:16px;color:var(--ink);font-size:13px;font-weight:600;text-underline-offset:4px}.open:hover{text-decoration-thickness:2px}a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+footer{margin-top:20px;color:#555a53;font-size:12px}footer a{color:inherit;text-underline-offset:4px}
+@media(max-width:760px){.cards{grid-template-columns:1fr}header span{font-size:11px}footer{align-items:start;flex-direction:column}}
+</style></head><body><main>
+<header><b>magnetron</b><span>App appearance study</span></header>
+<h1>Three app finishes</h1><p class="intro">Open a finish to try it on the same workspace, then switch while you scroll.</p>
+<div class="cards">
+<article class="graphite"><div class="sample"><i></i><i></i><i></i></div><div class="content"><h2><span>Option A</span>Graphite</h2><p>A charcoal navigation rail defines the workspace. Silver surfaces and crisp black controls keep the records quiet.</p><a class="shot" href="./?look=graphite"><img src="evidence/graphite-desktop.png" alt="Graphite project overview"></a><a class="open" href="./?look=graphite">Try Graphite →</a></div></article>
+<article class="juniper"><div class="sample"><i></i><i></i><i></i></div><div class="content"><h2><span>Option B</span>Juniper</h2><p>A sage rail frames the data. The forest panel and mint action draw the eye to the next checkpoint.</p><a class="shot" href="./?look=juniper"><img src="evidence/juniper-desktop.png" alt="Juniper project overview"></a><a class="open" href="./?look=juniper">Try Juniper →</a></div></article>
+<article class="folio"><div class="sample"><i></i><i></i><i></i></div><div class="content"><h2><span>Option C</span>Folio</h2><p>Warm paper and mulberry controls give evidence review an editorial character. Serif headings set the reading rhythm.</p><a class="shot" href="./?look=folio"><img src="evidence/folio-desktop.png" alt="Folio project overview"></a><a class="open" href="./?look=folio">Try Folio →</a></div></article>
+</div><footer><span>Local visual proposals · fictional workspace</span><a href="./?look=original">Compare with the current UI →</a></footer>
+</main></body></html>

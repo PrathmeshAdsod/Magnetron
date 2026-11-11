@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-07",
+  "browser": "connected Chrome",
+  "url": "http://127.0.0.1:5187/?project=681ae2e58e864c958ca477c2a5acd0e2&view=context",
+  "markdownImport": "verified via supported file chooser",
+  "sourceReview": "verified",
+  "snapshotFreeze": "verified",
+  "retrievalCandidate": "994 / 4000 serialized chunk characters; original document only",
+  "evidenceGap": "unmatchedquux produced zero candidates; no automatic web call",
+  "search": "2-call fixture grant; row-gap operation captured pending review; 1 used, 0 reserved",
+  "pendingSourceExcluded": "verified retrieval still used approved original source",
+  "creationHandoff": "verified; page heading received focus",
+  "planEditCancel": "verified without creating a new plan",
+  "fullPageCapture": "one timeout; clip/viewport fallback captured",
+  "liveProviderCalls": 0
+}

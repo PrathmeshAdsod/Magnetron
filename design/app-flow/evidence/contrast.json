@@ -1,0 +1,112 @@
+[
+  {
+    "screen": "access",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "access",
+    "width": 1440,
+    "failures": []
+  },
+  {
+    "screen": "projects",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "projects",
+    "width": 1440,
+    "failures": []
+  },
+  {
+    "screen": "brief",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "brief",
+    "width": 1440,
+    "failures": []
+  },
+  {
+    "screen": "agreement",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "agreement",
+    "width": 1440,
+    "failures": []
+  },
+  {
+    "screen": "research",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "research",
+    "width": 1440,
+    "failures": []
+  },
+  {
+    "screen": "review",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "review",
+    "width": 1440,
+    "failures": []
+  },
+  {
+    "screen": "qualification",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "qualification",
+    "width": 1440,
+    "failures": []
+  },
+  {
+    "screen": "approval",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "approval",
+    "width": 1440,
+    "failures": []
+  },
+  {
+    "screen": "production",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "production",
+    "width": 1440,
+    "failures": []
+  },
+  {
+    "screen": "delivery",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "delivery",
+    "width": 1440,
+    "failures": []
+  },
+  {
+    "screen": "settings",
+    "width": 390,
+    "failures": []
+  },
+  {
+    "screen": "settings",
+    "width": 1440,
+    "failures": []
+  }
+]
