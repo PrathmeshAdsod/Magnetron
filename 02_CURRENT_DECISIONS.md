@@ -1,5 +1,9 @@
 # Current decisions — authoritative reconciliation
 
+## Primark-inspired appearance (2026-11-14)
+
+The founder directed a blue visual redesign after reviewing the earlier appearance options. The current local landing uses an aqua editorial grid with synthetic-data and evidence examples. The workspace uses the same palette and typography within the approved layouts and workflow. This direction supersedes the earlier monochrome appearance constraint for these surfaces. The original Studio prototype and its design lock remain the record of that earlier approval. See [the redesign record](design/landing/README.md) for sources and local verification.
+
 ## Offline evidence hardening (ADR-013, 2026-11-08)
 
 The founder authorized further safe local review and fixes. Exact sum arithmetic and original-text verifier JSON preserve numeric evidence. Shared retrieval now binds selected passages to each precise information need at annotation and reassessment. DOCX cannot silently omit nested supported text, and parser/image/policy changes invalidate affected binary source eligibility until replacement ingestion/review. UI material changes reset source-annotation confirmation. Histories remain intact; no automatic repair/activation or new migration/vendor/live call is introduced. See ADR-013 and OFFLINE_HARDENING_REVIEW.md for measured evidence and the remaining gates.

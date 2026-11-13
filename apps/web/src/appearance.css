@@ -1,0 +1,177 @@
+:root {
+  color: #142334;
+  background: #f5fafc;
+  --line: #d0dfe6;
+  --sub: #45596a;
+  --wash: #edf7fb;
+  --blue: #006489;
+  --blue-dark: #004966;
+  --aqua: #a4e8fc;
+  --ice: #e9f8fd;
+  --field-border: #758f9b;
+}
+
+.implementation-bar {
+  background: #e4f6fc;
+  color: #284f64;
+}
+.implementation-bar i {
+  background: var(--blue);
+}
+.sidebar {
+  background: #fff;
+}
+.wordmark {
+  color: var(--blue);
+  font-weight: 680;
+  font-size: 18px;
+  letter-spacing: 0.105em;
+  text-transform: uppercase;
+}
+.main-wrap {
+  background: #f5fafc;
+}
+.topbar {
+  background: #fff;
+}
+.workspace-switch {
+  border-radius: 4px;
+  background: #f5fbfd;
+}
+.avatar,
+.account-avatar,
+.project-icon {
+  background: var(--ice);
+  border-color: #bfdce8;
+  color: var(--blue);
+}
+.nav-item {
+  color: #465968;
+  transition:
+    background-color 160ms,
+    color 160ms;
+}
+.nav-item:hover {
+  background: #f0f9fc;
+  color: var(--blue-dark);
+}
+.nav-item.active {
+  color: var(--blue-dark);
+  background: #dff3fa;
+  box-shadow: inset 2px 0 var(--blue);
+}
+.sidebar > .nav-item.active {
+  color: var(--blue-dark);
+  background: #dff3fa;
+}
+.eyebrow,
+.nav-label {
+  color: #366477;
+}
+.page-heading h1,
+.primary-panel h2,
+.context-hero h2,
+.semantic-intro h2 {
+  font-weight: 670;
+}
+.panel,
+.summary-grid,
+.project-card,
+.new-project-card {
+  border-radius: 5px;
+}
+.summary-grid {
+  background: #fff;
+  border-top-color: #80c6dc;
+}
+.summary strong {
+  color: #142334;
+  font-variant-numeric: tabular-nums;
+}
+.panel.subtle,
+.new-project-card {
+  background: #f8fcfd;
+}
+.primary-panel {
+  background: #c8effa;
+  border-color: #a3d9e9;
+}
+.primary-panel p,
+.primary-panel .fine {
+  color: #294e62;
+}
+.context-flow .context-hero {
+  background: var(--ice);
+  border-color: #bddde9;
+}
+.tag {
+  color: #275267;
+  background: var(--ice);
+  border-color: #c1dce7;
+  border-radius: 4px;
+}
+.button {
+  color: #193447;
+  background: white;
+  border-color: var(--field-border);
+  border-radius: 4px;
+  transition:
+    background-color 160ms,
+    border-color 160ms,
+    color 160ms;
+}
+.button:hover {
+  background: #eaf7fb;
+  border-color: var(--blue);
+}
+.button.primary {
+  color: white;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+.button.primary:hover {
+  background: var(--blue-dark);
+  border-color: var(--blue-dark);
+}
+.project-card:hover,
+.new-project-card:hover {
+  border-color: var(--blue);
+}
+input:not([type="checkbox"]),
+textarea,
+select {
+  border-color: var(--field-border);
+  border-radius: 4px;
+}
+input[type="checkbox"],
+progress {
+  accent-color: var(--blue);
+}
+.notice:not(.error) {
+  color: #19495e;
+  background: var(--ice);
+  border-color: #bfdce8;
+}
+.record-list button.selected,
+.change-list button.selected,
+.semantic-record-list > button[aria-pressed="true"] {
+  color: var(--blue-dark);
+  background: var(--ice);
+  border-color: #82b6c8;
+}
+.flow-strip .current {
+  color: var(--blue-dark);
+}
+:is(button, a, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .wordmark {
+    font-size: 20px;
+  }
+  .nav-item.active {
+    box-shadow: inset 0 -2px var(--blue);
+  }
+}

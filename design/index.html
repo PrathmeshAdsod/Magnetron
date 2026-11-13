@@ -1,14 +1,268 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Magnetron — Three design directions</title><link rel="icon" href="data:,"><style>
-*{box-sizing:border-box}body{font:15px/1.6 Arial,Helvetica,sans-serif;color:#191919;margin:0;background:#fafaf8}a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:2px solid #111;outline-offset:5px}main{max-width:1240px;margin:auto;padding:50px 35px 80px}header{display:flex;justify-content:space-between;gap:30px;padding-bottom:25px;border-bottom:1px solid #ddd}header a{font-weight:600;text-decoration:none;font-size:22px;letter-spacing:-1px}header span{font-size:11px;color:#62625e}h1{font-size:50px;line-height:1.1;letter-spacing:-2.5px;font-weight:500;max-width:780px;margin:45px 0 20px}p{color:#6a6a65;max-width:750px;margin:0 0 30px}section{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}.option{background:#fff;border:1px solid #deded9;border-radius:9px;overflow:hidden}.preview{height:245px;display:flex;gap:7px;padding:13px;background:#efefec;border-bottom:1px solid #ddd;overflow:hidden}.preview img{width:100%;object-fit:cover;object-position:top;display:block;border:1px solid #ddd;border-radius:3px}.preview a{width:77%;display:block}.preview a:last-child{width:23%}.body{padding:25px}.number{font-size:10px;letter-spacing:1px;color:#62625e}h2{font-size:25px;font-weight:500;letter-spacing:-1px;margin:12px 0 5px}.body p{font-size:12px;min-height:100px;margin-bottom:20px}.open{display:inline-flex;background:#171717;color:#fff;border-radius:5px;padding:10px 13px;text-decoration:none;font-size:12px;min-height:42px}.tradeoff{font-size:11px;border-top:1px solid #eee;margin-top:22px;padding-top:16px;color:#62625e;min-height:70px}footer{margin-top:40px;border-top:1px solid #ddd;padding-top:22px;font-size:11px;color:#62625e;display:flex;justify-content:space-between;gap:30px}.recommendation{font-size:13px;margin:30px 0 0;padding:20px 24px;border:1px solid #ddd;border-radius:7px;background:#fff;max-width:none}.recommendation strong{color:#222;font-weight:600}@media(max-width:900px){section{grid-template-columns:1fr}.option{display:grid;grid-template-columns:1fr 1fr}.preview{height:100%;min-height:300px;border-bottom:0;border-right:1px solid #ddd}.body p{min-height:0}.tradeoff{min-height:0}}@media(max-width:600px){main{padding:28px 20px 60px}h1{font-size:38px;letter-spacing:-1.8px}header span{max-width:130px;text-align:right}section{gap:25px}.option{display:block}.preview{height:250px;min-height:0;border-right:0;border-bottom:1px solid #ddd}footer{display:block}footer span{display:block;margin-top:12px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
-</style></head><body><main>
-<header><a href="index.html">magnetron</a><span>LOCAL DESIGN REVIEW / 07 NOV 2026</span></header>
-<h1>Three ways to tell<br>the Magnetron story.</h1><p>Three original, responsive landing concepts. The same synthetic-data product and monochrome foundation; different composition and emphasis. Open a concept to try its navigation, data-family explorer, and local request flow.</p>
-<section aria-label="Exactly three landing alternatives">
-<article class="option"><div class="preview"><a href="evidence/prototypes/01-desktop.jpg" aria-label="Studio desktop screenshot"><img src="evidence/prototypes/01-desktop.jpg" alt="Studio desktop layout"></a><a href="evidence/prototypes/01-mobile.jpg" aria-label="Studio mobile screenshot"><img src="evidence/prototypes/01-mobile.jpg" alt="Studio mobile layout"></a></div><div class="body"><span class="number">01 / SELECTED · REFINED</span><h2>Studio</h2><p>Selected direction. A calm, centered hero and sample-review example, now refined with local Geist typography, smooth wheel scrolling, and restrained motion.</p><a class="open" href="prototypes/01-studio.html">Open Studio ↗</a><div class="tradeoff">Best balance of product clarity and visual polish. The review example makes the first section longer on mobile.</div></div></article>
-<article class="option"><div class="preview"><a href="evidence/prototypes/02-desktop.jpg" aria-label="Editorial desktop screenshot"><img src="evidence/prototypes/02-desktop.jpg" alt="Editorial desktop layout"></a><a href="evidence/prototypes/02-mobile.jpg" aria-label="Editorial mobile screenshot"><img src="evidence/prototypes/02-mobile.jpg" alt="Editorial mobile layout"></a></div><div class="body"><span class="number">02 / RESEARCH LED</span><h2>Editorial</h2><p>Oversized, asymmetric typography paired with a concrete dataset brief. An open, numbered research narrative explains the care behind the work without exposing internal swarms.</p><a class="open" href="prototypes/02-editorial.html">Open Editorial ↗</a><div class="tradeoff">A more distinctive research identity. The product interface appears less immediately than in Studio.</div></div></article>
-<article class="option"><div class="preview"><a href="evidence/prototypes/03-desktop.jpg" aria-label="Evidence desktop screenshot"><img src="evidence/prototypes/03-desktop.jpg" alt="Evidence desktop layout"></a><a href="evidence/prototypes/03-mobile.jpg" aria-label="Evidence mobile screenshot"><img src="evidence/prototypes/03-mobile.jpg" alt="Evidence mobile layout"></a></div><div class="body"><span class="number">03 / DELIVERY LED</span><h2>Evidence</h2><p>A split hero pairs the promise with an inspectable delivery package. File tabs show the relationship between records, evaluation, provenance, and limitations.</p><a class="open" href="prototypes/03-evidence.html">Open Evidence ↗</a><div class="tradeoff">Most tangible for technical buyers. The file-oriented example needs more reading than the other heroes.</div></div></article>
-</section>
-<p class="recommendation"><strong>Recommendation: Studio.</strong> It follows Dub’s calm hierarchy and makes the customer’s review role clear. Editorial and Evidence offer meaningfully different research-led and technical directions.</p>
-<footer><span>Selected: 01 Studio. Refined local preview; production UI and application-flow gates remain.<br>These are prototypes. No backend, deployment, model call, or qualification is claimed.</span><span><a href="README.md">Run instructions</a> · <a href="DISCOVERY.md">Discovery & rationale</a> · <a href="QA.md">Browser verification</a></span></footer>
-</main></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta
+      name="description"
+      content="Explore Magnetron’s workflow for custom synthetic datasets and evaluation evidence."
+    />
+    <meta name="color-scheme" content="light" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Magnetron — Custom synthetic data and evaluations</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./landing/landing.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <span class="masthead-label">Synthetic data &amp; evaluations</span>
+        <a class="wordmark" href="./" aria-label="Magnetron home">MAGNETRON</a>
+        <a class="workspace-link" href="http://127.0.0.1:5187/"
+          >Open workspace <span aria-hidden="true">↗</span></a
+        >
+      </div>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#examples">Examples</a>
+        <a href="#process">How it works</a>
+        <a href="#families">Data types</a>
+        <a href="#questions">Questions</a>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="campaign">
+        <section class="campaign-lead" aria-labelledby="headline">
+          <p class="overline">Custom datasets</p>
+          <h1 id="headline">Synthetic data.<br />Built for your task.</h1>
+          <p class="lead">
+            Tell us what your model needs to handle. Review representative
+            samples, then see the checks and limitations alongside the dataset.
+          </p>
+          <a class="action action-dark" href="#examples"
+            >Explore a sample <span aria-hidden="true">↘</span></a
+          >
+        </section>
+
+        <article class="campaign-example" aria-labelledby="example-title">
+          <div class="tile-top">
+            <p class="overline">Illustrative dataset</p>
+            <span class="file-type">JSONL</span>
+          </div>
+          <h2 id="example-title">Support policy reasoning</h2>
+          <div class="record-sheet">
+            <div class="record-label">
+              <span>Record 01</span><span>Language &amp; reasoning</span>
+            </div>
+            <dl>
+              <div>
+                <dt>Input</dt>
+                <dd>A return request with a missing purchase date.</dd>
+              </div>
+              <div>
+                <dt>Expected</dt>
+                <dd>Ask for the date before deciding eligibility.</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="campaign-evidence" aria-labelledby="evidence-title">
+          <p class="overline">Illustrative evidence</p>
+          <h2 id="evidence-title">See what was checked.</h2>
+          <div class="evidence-items">
+            <span>Schema</span>
+            <span>Source support</span>
+            <span>Coverage</span>
+          </div>
+          <a href="#examples" class="tile-link"
+            >Inspect the example <span aria-hidden="true">↘</span></a
+          >
+        </article>
+      </div>
+
+      <section
+        class="section examples"
+        id="examples"
+        aria-labelledby="examples-title"
+      >
+        <div class="section-heading">
+          <p class="overline">What you receive</p>
+          <h2 id="examples-title">The dataset and its evidence.</h2>
+          <p>
+            A versioned export pairs each dataset with a record of what was
+            evaluated, the sources it relied on, and the limits of the results.
+          </p>
+        </div>
+        <div class="example-grid">
+          <article class="example-card example-record">
+            <div class="tile-top">
+              <h3>Dataset record</h3>
+              <span class="file-type">Example JSONL</span>
+            </div>
+            <p>Inputs and expected outputs for the task you defined.</p>
+            <pre><code>{<span class="code-key">"input"</span>:"Customer requests a return. Purchase date is missing.",<span class="code-key">"expected"</span>:"Ask for the purchase date.",<span class="code-key">"slice"</span>:"missing-information"}</code></pre>
+          </article>
+          <article class="example-card example-report">
+            <div class="tile-top">
+              <h3>Evaluation evidence</h3>
+              <span class="file-type">Example</span>
+            </div>
+            <p>
+              Inspect the individual checks, including outcomes still awaiting
+              review.
+            </p>
+            <dl class="check-list">
+              <div>
+                <dt>Required fields</dt>
+                <dd>Pass</dd>
+              </div>
+              <div>
+                <dt>Policy source support</dt>
+                <dd>Review required</dd>
+              </div>
+              <div>
+                <dt>Downstream model performance</dt>
+                <dd>Unmeasured</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <section class="process" id="process" aria-labelledby="process-title">
+        <div class="section">
+          <div class="section-heading">
+            <p class="overline">How it works</p>
+            <h2 id="process-title">From a brief to a reviewed dataset.</h2>
+          </div>
+          <ol class="process-steps">
+            <li>
+              <h3>Define the outcome</h3>
+              <p>
+                Describe the task, desired coverage, constraints, and any
+                sources you can share.
+              </p>
+            </li>
+            <li>
+              <h3>Review samples</h3>
+              <p>
+                Magnetron researches generation and evaluation strategies. You
+                inspect representative examples and give feedback.
+              </p>
+            </li>
+            <li>
+              <h3>Approve a direction</h3>
+              <p>
+                Review the revised samples, evaluation criteria, and proposed
+                scope before authorizing a batch.
+              </p>
+            </li>
+            <li>
+              <h3>Receive the evidence</h3>
+              <p>
+                Inspect the versioned dataset, check outcomes, provenance, and
+                remaining limitations.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section
+        class="section families"
+        id="families"
+        aria-labelledby="families-title"
+      >
+        <div class="section-heading">
+          <p class="overline">Data types</p>
+          <h2 id="families-title">One review process across seven families.</h2>
+          <p>
+            The local workspace lets you inspect authored examples and
+            task-specific checks for each family.
+          </p>
+        </div>
+        <div class="family-grid">
+          <article>
+            <h3>Reasoning &amp; interaction</h3>
+            <ul>
+              <li>Language &amp; Reasoning</li>
+              <li>Agents &amp; Computer Use</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Media</h3>
+            <ul>
+              <li>Images</li>
+              <li>Video</li>
+              <li>Audio &amp; Speech</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Structured &amp; spatial</h3>
+            <ul>
+              <li>Tables &amp; Time Series</li>
+              <li>Robotics &amp; 3D</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="section questions"
+        id="questions"
+        aria-labelledby="questions-title"
+      >
+        <h2 id="questions-title">Common questions</h2>
+        <div class="question-list">
+          <details>
+            <summary>Can I start from a dataset I already have?</summary>
+            <p>
+              Yes. Keep a preserved source version, review proposed changes, and
+              compare the resulting checkpoint and its evidence.
+            </p>
+          </details>
+          <details>
+            <summary>What do I review before a batch?</summary>
+            <p>
+              Review representative records, coverage, criteria, and known gaps.
+              Approval of the sample direction and authorization to produce a
+              batch are separate steps.
+            </p>
+          </details>
+          <details>
+            <summary>What’s available in the local workspace?</summary>
+            <p>
+              The workspace runs on authored fixtures. You can inspect project
+              isolation, the creation and improvement flows, and local
+              evaluation evidence.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="section">
+          <div>
+            <p class="overline">Local workspace</p>
+            <h2>Follow a dataset through review.</h2>
+          </div>
+          <a class="action action-dark" href="http://127.0.0.1:5187/"
+            >Open workspace <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="wordmark" href="./" aria-label="Magnetron home">MAGNETRON</a>
+      <span>Custom synthetic data and evaluations</span>
+      <a href="./landing-comparison.html">Earlier landing concepts</a>
+    </footer>
+  </body>
+</html>

@@ -352,10 +352,7 @@ export default function App() {
       </div>
       <div className="workspace">
         <aside className="sidebar">
-          <a
-            className="wordmark"
-            href="http://127.0.0.1:4173/prototypes/01-studio.html"
-          >
+          <a className="wordmark" href="http://127.0.0.1:4173/">
             magnetron
           </a>
           <div className="workspace-switch">

@@ -40,7 +40,7 @@ npm.cmd run dev
 
 Open http://127.0.0.1:5187/. Ports 8000/5173 were already in use, so this app uses 8077/5187 without touching unrelated services. The web app proxies its own `/api` requests to the local service. Do not publicly bind this fixture identity. Live mode fails closed; fixture identity refuses PostgreSQL/remote business databases. Local SQLite state/artifacts live in `.local/` when launched with the working directory above.
 
-For the approved landing and original full-flow reference, keep the design server available in another terminal:
+Run the design server in another terminal for the [current landing](http://127.0.0.1:4173/) and the [original customer-flow reference](http://127.0.0.1:4173/app-flow/).
 
 ```powershell
 python -m http.server 4173 --bind 127.0.0.1 --directory design
