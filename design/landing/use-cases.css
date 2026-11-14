@@ -1,0 +1,190 @@
+.use-cases {
+  --gallery-gutter: clamp(16px, 5vw, 72px);
+  background: #f3f9fc;
+  scroll-margin-top: 24px;
+  padding-block: clamp(42px, 5.5vw, 80px);
+}
+.use-case-gallery {
+  max-width: 1430px;
+  margin-inline: auto;
+}
+.use-case-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 16px;
+  margin-inline: var(--gallery-gutter);
+  margin-bottom: 18px;
+}
+.use-case-header .section-heading {
+  margin: 0;
+}
+.use-case-header h2 {
+  font-size: clamp(32px, 4.25vw, 60px);
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+  font-weight: 690;
+}
+.use-case-controls {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.use-case-controls[hidden] {
+  display: none;
+}
+.use-case-controls button {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid #7f99a6;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ink);
+  font:
+    20px/1 Geist,
+    Arial,
+    sans-serif;
+  cursor: pointer;
+  transition:
+    background-color 160ms,
+    color 160ms;
+}
+.use-case-controls button:not([aria-disabled="true"]):hover {
+  background: var(--ink);
+  color: white;
+}
+.use-case-controls button[aria-disabled="true"] {
+  border-color: var(--line);
+  background: transparent;
+  color: #65808f;
+  cursor: default;
+}
+.use-case-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(268px, 31vw, 400px);
+  gap: 14px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gallery-gutter);
+  scrollbar-width: thin;
+  scrollbar-color: #7897a6 transparent;
+  margin: 0;
+  padding: 10px var(--gallery-gutter) 16px;
+  list-style: none;
+}
+.use-case-track:focus-visible {
+  outline-offset: -2px;
+}
+.use-case-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(18px, 2.35vw, 32px);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 3px solid #81c9de;
+  border-radius: 6px;
+  scroll-snap-align: start;
+  transition:
+    transform 160ms,
+    box-shadow 160ms;
+}
+.use-case-feature {
+  background: #d3f4fd;
+  border-color: #a1d9e8;
+  border-top-color: var(--blue);
+}
+.use-case-card:nth-child(3n) {
+  background: var(--ice);
+}
+.use-case-card .overline {
+  color: var(--blue);
+}
+.use-case-card h3 {
+  margin-block: 12px 10px;
+  font-size: clamp(25px, 2.55vw, 36px);
+  line-height: 1.05;
+  letter-spacing: -0.06em;
+}
+.use-case-card > p:not(.overline) {
+  color: var(--muted);
+  font-size: 14px;
+}
+.use-case-card a {
+  color: var(--blue);
+  font-weight: 650;
+}
+.use-case-sample {
+  margin-block: auto 0;
+  padding-top: 20px;
+  font-size: 12px;
+}
+.use-case-sample > p {
+  padding: 8px 11px;
+  background: var(--dark);
+  color: white;
+  font:
+    11px/1.5 "Geist Mono",
+    monospace;
+  border-radius: 4px 4px 0 0;
+}
+.use-case-sample dl {
+  display: grid;
+  margin: 0;
+  padding-inline: 10px;
+  background: white;
+  border: 1px solid var(--line);
+  border-top: 0;
+  border-radius: 0 0 4px 4px;
+}
+.use-case-sample dl div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 7px;
+  padding-block: 7px;
+  overflow-wrap: anywhere;
+}
+.use-case-sample dl div + div {
+  border-top: 1px solid var(--line);
+}
+.use-case-sample dt {
+  color: var(--muted);
+}
+.use-case-sample dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 650;
+}
+.use-case-card > .use-case-benefit {
+  margin-top: 15px;
+  color: var(--ink);
+  font-weight: 600;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .use-case-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px #14233416;
+  }
+}
+@media (max-width: 630px) {
+  .navigation {
+    justify-content: space-evenly;
+    gap: 4px;
+  }
+  .use-case-header {
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .use-case-controls {
+    margin-inline-start: auto;
+  }
+  .use-case-track {
+    grid-auto-columns: 92%;
+    gap: 10px;
+  }
+}
