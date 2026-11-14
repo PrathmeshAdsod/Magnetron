@@ -26,6 +26,8 @@
   --ice: #e9f8fd;
   --line: #ccdde5;
   --dark: #14283a;
+  --surface-shadow: 0 2px 5px #1632470a, 0 8px 22px #1240590d;
+  --raised-shadow: 0 4px 12px #16324716, 0 12px 26px #12405912;
 }
 * {
   box-sizing: border-box;
@@ -69,6 +71,9 @@ h3 {
 }
 .masthead {
   background: #fff;
+  position: relative;
+  z-index: 1;
+  box-shadow: var(--surface-shadow);
 }
 .masthead-inner {
   min-height: 84px;
@@ -181,6 +186,7 @@ h3 {
 .action-dark {
   background: var(--ink);
   color: white;
+  box-shadow: var(--surface-shadow);
 }
 .action-dark:hover {
   background: #005776;
@@ -223,6 +229,7 @@ h3 {
   margin: 12px 0 20px;
 }
 .record-sheet {
+  box-shadow: var(--surface-shadow);
   background: #fff;
   border: 1px solid #bfd8e2;
 }
@@ -326,6 +333,7 @@ h3 {
   gap: 14px;
 }
 .example-card {
+  box-shadow: var(--surface-shadow);
   min-width: 0;
   padding: clamp(18px, 2.8vw, 34px);
   background: #f5fbfd;
@@ -389,7 +397,9 @@ h3 {
 .process-steps li {
   counter-increment: workflow;
   border-top: 1px solid #93b9c8;
-  padding-top: 14px;
+  padding: 14px 16px 18px;
+  background: #f5fcff;
+  box-shadow: var(--surface-shadow);
 }
 .process-steps li::before {
   content: "0" counter(workflow);
@@ -410,6 +420,7 @@ h3 {
   gap: 14px;
 }
 .family-grid article {
+  box-shadow: var(--surface-shadow);
   padding: 25px;
   background: #f1f9fc;
   border-top: 2px solid #77cde6;
@@ -429,6 +440,10 @@ h3 {
 .questions {
   border-top: 1px solid var(--line);
   gap: 36px;
+}
+.question-list {
+  padding-inline: 14px;
+  box-shadow: var(--surface-shadow);
 }
 .question-list details {
   border-top: 1px solid var(--line);
@@ -450,6 +465,39 @@ h3 {
 }
 .closing {
   background: var(--aqua);
+  box-shadow: inset 0 6px 14px #1240590d;
+}
+
+.landing-cursor {
+  display: none;
+  position: fixed;
+  z-index: 20;
+  top: -9px;
+  left: -9px;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+  border-radius: 50%;
+  border: 1px solid #ffffffcf;
+  background: #080c11;
+  box-shadow:
+    0 0 0 2px #154f6526,
+    0 3px 12px #07394a63;
+  transition: box-shadow 160ms;
+}
+@media (forced-colors: none) {
+  html[data-dot-cursor],
+  html[data-dot-cursor] body * {
+    cursor: none !important;
+  }
+  html[data-dot-cursor] .landing-cursor {
+    display: block;
+  }
+  .landing-cursor[data-action] {
+    box-shadow:
+      0 0 0 3px #1673924d,
+      0 4px 13px #07394a73;
+  }
 }
 .closing .section {
   display: flex;

@@ -15,9 +15,10 @@
     />
     <title>Magnetron — Custom synthetic data and evaluations</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="./landing/landing.css" />
-    <link rel="stylesheet" href="./landing/use-cases.css" />
-    <script src="./landing/use-cases.js" defer></script>
+    <link rel="stylesheet" href="./landing/landing.css?v=2" />
+    <link rel="stylesheet" href="./landing/use-cases.css?v=2" />
+    <script src="./landing/use-cases.js?v=2" defer></script>
+    <script type="module" src="./landing/landing-motion.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -100,11 +101,19 @@
               <p class="overline">Illustrative use cases</p>
               <h2 id="use-cases-title">What could your data do?</h2>
               <p>
-                Train for one repeatable task, test a release, or close a gap in
-                an existing dataset.
+                Explore targeted tasks and the business outcomes they can
+                support.
               </p>
             </div>
             <div class="use-case-controls" hidden>
+              <button
+                type="button"
+                data-use-case-motion
+                aria-controls="use-case-track"
+              >
+                <span class="use-case-motion-icon" aria-hidden="true"></span>
+                <span data-use-case-motion-label>Pause</span>
+              </button>
               <button
                 type="button"
                 aria-label="Previous use case"
@@ -129,184 +138,160 @@
             role="list"
             tabindex="0"
             aria-label="Use case cards"
+            data-lenis-prevent-horizontal
           >
             <li class="use-case-card use-case-feature">
-              <p class="overline">Compact models</p>
-              <h3>Prioritize incoming tasks.</h3>
-              <p>
-                Create labeled requests and edge cases, then fine-tune a compact
-                model such as
-                <a href="https://ai.google.dev/gemma/docs/core/model_card_3"
-                  >Gemma 3 270M</a
-                >
-                in your environment.
+              <p class="overline">IT operations</p>
+              <h3>Prioritize incoming tasks</h3>
+              <p class="use-case-example">
+                Label requests by urgency and impact. Send unclear cases to
+                human review.
               </p>
-              <div class="use-case-sample">
-                <p>Example priority labels</p>
-                <dl>
-                  <div>
-                    <dt>Checkout unavailable</dt>
-                    <dd>Urgent</dd>
-                  </div>
-                  <div>
-                    <dt>Update help article</dt>
-                    <dd>Routine</dd>
-                  </div>
-                  <div>
-                    <dt>Impact unclear</dt>
-                    <dd>Needs review</dd>
-                  </div>
-                </dl>
-              </div>
               <p class="use-case-benefit">
-                Test whether it can handle routine volume at a lower cost per
-                correctly routed request.
+                Route urgent work sooner and test a lower cost per request.
               </p>
             </li>
             <li class="use-case-card">
-              <p class="overline">Release testing</p>
-              <h3>Catch regressions before release.</h3>
-              <p>
-                Build held-out tests for missing information, conflicting
-                instructions, and rare exceptions. Run the same cases when you
-                change the prompt or model.
+              <p class="overline">Retail &amp; ecommerce</p>
+              <h3>Recommend the next product</h3>
+              <p class="use-case-example">
+                Pair shopper intent with available items, useful substitutes,
+                and poor matches.
               </p>
-              <div class="use-case-sample">
-                <p>Example regression test</p>
-                <dl>
-                  <div>
-                    <dt>Input</dt>
-                    <dd>Policy has two versions</dd>
-                  </div>
-                  <div>
-                    <dt>Expected</dt>
-                    <dd>Use the current policy</dd>
-                  </div>
-                  <div>
-                    <dt>Check</dt>
-                    <dd>Citation matches version</dd>
-                  </div>
-                </dl>
-              </div>
               <p class="use-case-benefit">
-                Compare releases on the failures that matter to your users.
+                Make more of the catalog discoverable.
               </p>
             </li>
             <li class="use-case-card">
-              <p class="overline">Continuous improvement</p>
-              <h3>Turn failures into the next dataset.</h3>
-              <p>
-                Use approved failure examples to find gaps, generate targeted
-                cases, and review label changes. Keep each version available for
-                comparison.
+              <p class="overline">Banking operations</p>
+              <h3>Route payment exceptions</h3>
+              <p class="use-case-example">
+                Label duplicate transfers, missing references, and beneficiary
+                mismatches.
               </p>
-              <div class="use-case-sample">
-                <p>Example dataset update</p>
-                <dl>
-                  <div>
-                    <dt>Diagnose</dt>
-                    <dd>Rare cases missing</dd>
-                  </div>
-                  <div>
-                    <dt>Revise</dt>
-                    <dd>Add targeted examples</dd>
-                  </div>
-                  <div>
-                    <dt>Validate</dt>
-                    <dd>Compare checkpoints</dd>
-                  </div>
-                </dl>
-              </div>
               <p class="use-case-benefit">
-                Use each approved version for your next fine-tuning and
-                evaluation round.
+                Reduce manual sorting in payments queues.
               </p>
             </li>
             <li class="use-case-card">
-              <p class="overline">Document intelligence</p>
-              <h3>Extract details you can verify.</h3>
-              <p>
-                Build examples from permitted documents with expected fields,
-                supporting passages, and cases where a value must be left blank.
+              <p class="overline">Logistics</p>
+              <h3>Spot delivery delays</h3>
+              <p class="use-case-example">
+                Create shipment histories with missed scans, route changes, and
+                late arrivals.
               </p>
-              <div class="use-case-sample">
-                <p>Example extraction target</p>
-                <dl>
-                  <div>
-                    <dt>Field</dt>
-                    <dd>Delivery window</dd>
-                  </div>
-                  <div>
-                    <dt>Value</dt>
-                    <dd>Five business days</dd>
-                  </div>
-                  <div>
-                    <dt>Evidence</dt>
-                    <dd>Agreement §4.2</dd>
-                  </div>
-                </dl>
-              </div>
               <p class="use-case-benefit">
-                Check both the answer and where it came from.
+                Give dispatchers more time to intervene.
               </p>
             </li>
             <li class="use-case-card">
-              <p class="overline">Agent evaluation</p>
-              <h3>Test how agents recover.</h3>
-              <p>
-                Define tasks with missing permissions, stale inputs, or
-                ambiguous tool results. Pair each case with the allowed next
-                action and expected outcome.
+              <p class="overline">Manufacturing</p>
+              <h3>Detect visual defects</h3>
+              <p class="use-case-example">
+                Build labeled image sets for scratches, missing parts, and
+                acceptable variation.
               </p>
-              <div class="use-case-sample">
-                <p>Example tool-use test</p>
-                <dl>
-                  <div>
-                    <dt>Action</dt>
-                    <dd>Submit a request</dd>
-                  </div>
-                  <div>
-                    <dt>Tool result</dt>
-                    <dd>Timed out after submit</dd>
-                  </div>
-                  <div>
-                    <dt>Expected</dt>
-                    <dd>Verify before retrying</dd>
-                  </div>
-                </dl>
-              </div>
               <p class="use-case-benefit">
-                Find unsafe retries and handoffs before they reach live
-                workflows.
+                Catch defects earlier in the inspection line.
               </p>
             </li>
             <li class="use-case-card">
-              <p class="overline">Speech evaluation</p>
-              <h3>Test speech in noisy conditions.</h3>
-              <p>
-                Build test sets around background noise, overlapping speakers,
-                and easily confused numbers with reviewed reference transcripts.
+              <p class="overline">Insurance operations</p>
+              <h3>Check claims for missing documents</h3>
+              <p class="use-case-example">
+                Create claims packets with varied attachments and expected
+                completeness labels.
               </p>
-              <div class="use-case-sample">
-                <p>Example speech test</p>
-                <dl>
-                  <div>
-                    <dt>Condition</dt>
-                    <dd>Background chatter</dd>
-                  </div>
-                  <div>
-                    <dt>Critical phrase</dt>
-                    <dd>Order four one eight</dd>
-                  </div>
-                  <div>
-                    <dt>Check</dt>
-                    <dd>Order number matches</dd>
-                  </div>
-                </dl>
-              </div>
               <p class="use-case-benefit">
-                Measure mistakes by condition so averages don’t hide recurring
-                errors.
+                Reduce follow-up for incomplete submissions.
+              </p>
+            </li>
+            <li class="use-case-card">
+              <p class="overline">Healthcare administration</p>
+              <h3>Route appointment requests</h3>
+              <p class="use-case-example">
+                Label administrative messages for scheduling, rescheduling, or
+                staff review.
+              </p>
+              <p class="use-case-benefit">
+                Get requests to the right team faster.
+              </p>
+            </li>
+            <li class="use-case-card">
+              <p class="overline">Energy &amp; utilities</p>
+              <h3>Flag unusual meter readings</h3>
+              <p class="use-case-example">
+                Create time series with missing intervals, spikes, and normal
+                seasonal changes.
+              </p>
+              <p class="use-case-benefit">
+                Help teams focus investigations on unusual readings.
+              </p>
+            </li>
+            <li class="use-case-card">
+              <p class="overline">Legal operations</p>
+              <h3>Extract contract obligations</h3>
+              <p class="use-case-example">
+                Pair clauses with renewal dates, notice periods, and their
+                source passages.
+              </p>
+              <p class="use-case-benefit">
+                Spend less time finding terms in long contracts.
+              </p>
+            </li>
+            <li class="use-case-card">
+              <p class="overline">Hospitality</p>
+              <h3>Forecast room demand</h3>
+              <p class="use-case-example">
+                Build booking scenarios around local events, cancellations, and
+                seasonal peaks.
+              </p>
+              <p class="use-case-benefit">
+                Plan staffing around likely changes in occupancy.
+              </p>
+            </li>
+            <li class="use-case-card">
+              <p class="overline">Media &amp; publishing</p>
+              <h3>Tag a media archive</h3>
+              <p class="use-case-example">
+                Pair images and clips with consistent topic, scene, and subject
+                labels.
+              </p>
+              <p class="use-case-benefit">
+                Make existing assets easier to find and reuse.
+              </p>
+            </li>
+            <li class="use-case-card">
+              <p class="overline">Customer support</p>
+              <h3>Transcribe spoken order details</h3>
+              <p class="use-case-example">
+                Pair noisy call clips with reviewed transcripts and exact order
+                numbers.
+              </p>
+              <p class="use-case-benefit">
+                Reduce rework from misheard details.
+              </p>
+            </li>
+            <li class="use-case-card">
+              <p class="overline">Facilities management</p>
+              <h3>Read equipment labels from photos</h3>
+              <p class="use-case-example">
+                Pair equipment photos with serial number labels across glare,
+                wear, and low light.
+              </p>
+              <p class="use-case-benefit">
+                Reduce manual entry during asset inspections.
+              </p>
+            </li>
+            <li class="use-case-card">
+              <p class="overline">Public services</p>
+              <h3>Route service requests</h3>
+              <p class="use-case-example">
+                Label reports about waste, streetlights, and street repairs by
+                responsible department.
+              </p>
+              <p class="use-case-benefit">
+                Move reports to the teams that can resolve them.
               </p>
             </li>
           </ul>
@@ -450,19 +435,27 @@
           <details>
             <summary>What does it cost to run a task-specific model?</summary>
             <p>
-              Budget for dataset creation and initial fine-tuning up front.
-              Compare ongoing serving and refresh costs against your current
-              cost per successful request. You control your fine-tuned
-              checkpoint and where it runs, subject to the base model’s terms.
-              Magnetron’s current scope is datasets and evaluation evidence for
-              your training and release workflow.
+              For a narrow task such as triage, you can use reviewed examples to
+              fine-tune a compact model such as
+              <a href="https://ai.google.dev/gemma/docs/core/model_card_3"
+                >Gemma 3 270M</a
+              >
+              and test its routing accuracy on held-out cases. Budget for
+              dataset creation and initial fine-tuning up front. Compare ongoing
+              serving and refresh costs against your current cost per successful
+              request. You control your fine-tuned checkpoint and where it runs,
+              subject to the base model’s terms. Magnetron’s current scope is
+              datasets and evaluation evidence for your training and release
+              workflow.
             </p>
           </details>
           <details>
             <summary>Can I start from a dataset I already have?</summary>
             <p>
-              Yes. Keep a preserved source version, review proposed changes, and
-              compare the resulting checkpoint and its evidence.
+              Yes. Keep the original version, use reviewed failures to find
+              coverage gaps, and generate targeted examples or correct labels.
+              Review the new checkpoint and its evidence before using it for
+              your next fine-tuning round.
             </p>
           </details>
           <details>
