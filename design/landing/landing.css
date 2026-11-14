@@ -38,6 +38,9 @@ body {
 html {
   scroll-behavior: smooth;
 }
+main section[id] {
+  scroll-margin-block-start: 24px;
+}
 a {
   color: inherit;
   text-underline-offset: 0.22em;
@@ -177,8 +180,9 @@ h3 {
   font-size: 14px;
   font-weight: 650;
   transition:
-    background-color 0.16s,
-    color 0.16s;
+    background-color 180ms,
+    box-shadow 220ms,
+    transform 220ms cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 .campaign .action {
   margin-top: 30px;
@@ -190,6 +194,15 @@ h3 {
 }
 .action-dark:hover {
   background: #005776;
+  box-shadow: var(--raised-shadow);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .action:hover {
+    transform: translateY(-2px);
+  }
+  .action:active {
+    transform: translateY(0);
+  }
 }
 .action span,
 .tile-link span {
@@ -469,21 +482,26 @@ h3 {
 }
 
 .landing-cursor {
+  --cursor-size: 44px;
   display: none;
   position: fixed;
   z-index: 20;
-  top: -9px;
-  left: -9px;
-  width: 18px;
-  height: 18px;
+  top: calc(var(--cursor-size) / -2);
+  left: calc(var(--cursor-size) / -2);
+  width: var(--cursor-size);
+  height: var(--cursor-size);
   pointer-events: none;
   border-radius: 50%;
-  border: 1px solid #ffffffcf;
-  background: #080c11;
+  border: 2px solid #fff;
+  background: #080d14;
   box-shadow:
-    0 0 0 2px #154f6526,
-    0 3px 12px #07394a63;
-  transition: box-shadow 160ms;
+    0 0 0 1px #182c4566,
+    0 5px 15px #00648948;
+  transition:
+    background-color 140ms,
+    border-color 140ms,
+    box-shadow 160ms,
+    scale 160ms cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 @media (forced-colors: none) {
   html[data-dot-cursor],
@@ -494,9 +512,36 @@ h3 {
     display: block;
   }
   .landing-cursor[data-action] {
+    scale: 1.18;
+    border-color: #111f2e;
+    background: transparent;
     box-shadow:
-      0 0 0 3px #1673924d,
-      0 4px 13px #07394a73;
+      0 0 0 1px #fff,
+      0 4px 16px #00648959;
+  }
+}
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    body::after {
+      content: "";
+      position: fixed;
+      z-index: 10;
+      inset: 0 0 auto;
+      height: 3px;
+      pointer-events: none;
+      background: var(--blue);
+      transform-origin: left;
+      animation: reading-progress linear both;
+      animation-timeline: scroll(root block);
+    }
+    @keyframes reading-progress {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
   }
 }
 .closing .section {

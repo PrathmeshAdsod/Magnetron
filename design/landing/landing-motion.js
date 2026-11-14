@@ -11,6 +11,7 @@ cursor.className = "landing-cursor";
 cursor.setAttribute("aria-hidden", "true");
 document.body.append(cursor);
 
+const nativeCursor = "pre, input, textarea, select, [contenteditable]";
 let scrollEngine;
 
 function configureScroll() {
@@ -20,9 +21,10 @@ function configureScroll() {
 
   scrollEngine = new Lenis({
     autoRaf: true,
-    lerp: 0.12,
-    wheelMultiplier: 0.9,
+    lerp: 0.15,
+    wheelMultiplier: 0.8,
     syncTouch: false,
+    stopInertiaOnNavigate: true,
     virtualScroll: ({ deltaX, deltaY, event }) =>
       !event.shiftKey && Math.abs(deltaY) > Math.abs(deltaX),
   });
@@ -33,8 +35,15 @@ function hideCursor() {
 }
 
 document.addEventListener("pointermove", (event) => {
-  if (event.pointerType !== "mouse" || !cursorPreference.matches) return;
-  cursor.style.transform = `translate3d(${event.clientX}px, ${event.clientY}px, 0)`;
+  if (
+    event.pointerType !== "mouse" ||
+    !cursorPreference.matches ||
+    event.target.closest(nativeCursor)
+  ) {
+    hideCursor();
+    return;
+  }
+  cursor.style.translate = `${event.clientX}px ${event.clientY}px`;
   cursor.toggleAttribute(
     "data-action",
     Boolean(event.target.closest("a, button, summary")),
@@ -44,6 +53,14 @@ document.addEventListener("pointermove", (event) => {
 document.addEventListener("pointerdown", (event) => {
   if (event.pointerType !== "mouse" || event.button === 1) hideCursor();
 });
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Tab") hideCursor();
+});
+document.addEventListener("click", (event) => {
+  // Let the browser own hash navigation and focus, even during wheel easing.
+  if (event.target.closest('a[href^="#"]')) scrollEngine?.reset();
+});
+window.addEventListener("hashchange", () => scrollEngine?.reset());
 root.addEventListener("pointerleave", hideCursor);
 window.addEventListener("blur", hideCursor);
 cursorPreference.addEventListener("change", hideCursor);
