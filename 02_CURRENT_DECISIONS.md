@@ -1,5 +1,9 @@
 # Current decisions — authoritative reconciliation
 
+## Founder clarification on scenario routing (2026-11-22)
+
+Use reusable model qualification outside customer harness jobs to establish which models and combinations serve particular scenario categories and roles. A project harness starts with that evidence and can use a bounded share of its approved budget to resolve project-specific gaps. The resulting recipe pins exact routes, steps, conditions and costs for review before production. [ADR-015](docs/decisions/0015-scenario-recipes-and-model-qualification.md) proposes the architecture. The existing local selector covers individual calls within this design.
+
 ## Primark-inspired appearance (2026-11-14)
 
 The founder directed a blue visual redesign after reviewing the earlier appearance options. The current local landing uses an aqua editorial grid with synthetic-data and evidence examples. The workspace uses the same palette and typography within the approved layouts and workflow. This direction supersedes the earlier monochrome appearance constraint for these surfaces. The original Studio prototype and its design lock remain the record of that earlier approval. See [the redesign record](design/landing/README.md) for sources and local verification.
