@@ -1,0 +1,663 @@
+{
+  "schema_version": "model-candidate-pool-v1",
+  "captured_on": "2026-11-22",
+  "source_url": "https://openrouter.ai/api/v1/models",
+  "source_kind": "public_route_catalog",
+  "pool_target": 20,
+  "selection": "Current releases and cost comparators organized by intended task. Groupings are evaluation hypotheses.",
+  "limitations": "Catalog quotes can be best-available prices, with time or context tier overrides. Canonical slugs, listed dates and capabilities are catalog observations. A weights link does not verify licensing. All entries are disabled and unqualified.",
+  "candidates": [
+    {
+      "id": "openai/gpt-6-luna",
+      "name": "OpenAI: GPT-6 Luna",
+      "canonical_slug_reported": "openai/gpt-6-luna-20260922",
+      "catalog_listed_on_utc": "2026-09-22",
+      "task_group": "routine_extraction_and_labeling",
+      "reported_context_length": 1050000,
+      "reported_input_modalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.0000002",
+            "completion": "0.00000075",
+            "input_cache_read": "0.00000002",
+            "input_cache_write": "0.00000025"
+          }
+        ]
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "anthropic/claude-haiku-5.5",
+      "name": "Anthropic: Claude Haiku 5.5",
+      "canonical_slug_reported": "anthropic/claude-haiku-5.5-20261007",
+      "catalog_listed_on_utc": "2026-10-07",
+      "task_group": "routine_extraction_and_labeling",
+      "reported_context_length": 1000000,
+      "reported_input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "overrides": [
+          {
+            "min_prompt_tokens": 100000,
+            "prompt": "0.0000005",
+            "completion": "0.0000025",
+            "input_cache_read": "0.00000005",
+            "input_cache_write": "0.000000625",
+            "input_cache_write_1h": "0.000001"
+          }
+        ]
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "canonical_slug_reported": "deepseek/deepseek-v4.1-flash-20261017",
+      "catalog_listed_on_utc": "2026-10-17",
+      "task_group": "routine_extraction_and_labeling",
+      "reported_context_length": 1048576,
+      "reported_input_modalities": [
+        "text",
+        "image"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "overrides": [
+          {
+            "utc_days": [
+              "saturday",
+              "sunday"
+            ],
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 0,
+            "utc_end": 100,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 100,
+            "utc_end": 400,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 400,
+            "utc_end": 600,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 600,
+            "utc_end": 1000,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 1000,
+            "utc_end": 0,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          }
+        ]
+      },
+      "weights_repository_reported": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "canonical_slug_reported": "minimax/minimax-m3.1-flash-20261019",
+      "catalog_listed_on_utc": "2026-10-19",
+      "task_group": "routine_extraction_and_labeling",
+      "reported_context_length": 1048576,
+      "reported_input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "overrides": [
+          {
+            "utc_start": 1500,
+            "utc_end": 100,
+            "prompt": "0.000000075",
+            "completion": "0.0000003",
+            "input_cache_read": "0.0000000075"
+          },
+          {
+            "utc_start": 100,
+            "utc_end": 1500,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000015"
+          }
+        ]
+      },
+      "weights_repository_reported": "MiniMaxAI/MiniMax-M3.1-Flash",
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "name": "Thinking Machines: Inkling 2 Mini",
+      "canonical_slug_reported": "thinkingmachines/inkling-2-mini-20261120",
+      "catalog_listed_on_utc": "2026-11-21",
+      "task_group": "routine_extraction_and_labeling",
+      "reported_context_length": 1048576,
+      "reported_input_modalities": [
+        "text",
+        "image"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.000000075",
+        "completion": "0.0000003"
+      },
+      "weights_repository_reported": "thinkingmachines/Inkling-2-Mini",
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "name": "OpenAI: GPT-6.2 Sol",
+      "canonical_slug_reported": "openai/gpt-6.2-sol-20261117",
+      "catalog_listed_on_utc": "2026-11-17",
+      "task_group": "grounded_policy_and_long_context",
+      "reported_context_length": 1050000,
+      "reported_input_modalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000004",
+            "completion": "0.000015",
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.000005"
+          }
+        ]
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.5",
+      "name": "Anthropic: Claude Sonnet 5.5",
+      "canonical_slug_reported": "anthropic/claude-sonnet-5.5-20260928",
+      "catalog_listed_on_utc": "2026-09-28",
+      "task_group": "grounded_policy_and_long_context",
+      "reported_context_length": 1000000,
+      "reported_input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.000002",
+        "completion": "0.00001"
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "name": "Google: Gemini 4 Hydrogen",
+      "canonical_slug_reported": "google/gemini-4-hydrogen-20261112",
+      "catalog_listed_on_utc": "2026-11-12",
+      "task_group": "grounded_policy_and_long_context",
+      "reported_context_length": 1048576,
+      "reported_input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.0000015",
+        "completion": "0.0000075"
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "mistralai/mistral-large-4-0",
+      "name": "Mistral: Mistral Large 4",
+      "canonical_slug_reported": "mistralai/mistral-large-4-0-20261006",
+      "catalog_listed_on_utc": "2026-10-06",
+      "task_group": "grounded_policy_and_long_context",
+      "reported_context_length": 1048576,
+      "reported_input_modalities": [
+        "text",
+        "image"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.0000007",
+        "completion": "0.0000021"
+      },
+      "weights_repository_reported": "mistralai/Mistral-Large-4-1T-A52B",
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "name": "Qwen: Qwen4 Max",
+      "canonical_slug_reported": "qwen/qwen4-max-20261115",
+      "catalog_listed_on_utc": "2026-11-16",
+      "task_group": "grounded_policy_and_long_context",
+      "reported_context_length": 1000000,
+      "reported_input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.000001425",
+        "completion": "0.000004275"
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "name": "OpenAI: GPT-6.2 Astra",
+      "canonical_slug_reported": "openai/gpt-6.2-astra-20261117",
+      "catalog_listed_on_utc": "2026-11-17",
+      "task_group": "hard_reasoning_and_independent_review",
+      "reported_context_length": 1050000,
+      "reported_input_modalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.000008",
+        "completion": "0.00004",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000016",
+            "completion": "0.00006",
+            "input_cache_read": "0.0000008",
+            "input_cache_write": "0.00002"
+          }
+        ]
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "name": "Anthropic: Claude Fable 5.2",
+      "canonical_slug_reported": "anthropic/claude-fable-5.2-20261109",
+      "catalog_listed_on_utc": "2026-11-09",
+      "task_group": "hard_reasoning_and_independent_review",
+      "reported_context_length": 1000000,
+      "reported_input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.000008",
+        "completion": "0.00004"
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "anthropic/claude-opus-5.5",
+      "name": "Anthropic: Claude Opus 5.5",
+      "canonical_slug_reported": "anthropic/claude-opus-5.5-20260921",
+      "catalog_listed_on_utc": "2026-09-22",
+      "task_group": "hard_reasoning_and_independent_review",
+      "reported_context_length": 1000000,
+      "reported_input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.000004",
+        "completion": "0.00002"
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "canonical_slug_reported": "deepseek/deepseek-v4-pro-20260813",
+      "catalog_listed_on_utc": "2026-08-12",
+      "task_group": "hard_reasoning_and_independent_review",
+      "reported_context_length": 1048576,
+      "reported_input_modalities": [
+        "text"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.00000132",
+        "completion": "0.00000396"
+      },
+      "weights_repository_reported": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "canonical_slug_reported": "moonshotai/kimi-k3.1-pro-20261023",
+      "catalog_listed_on_utc": "2026-10-23",
+      "task_group": "hard_reasoning_and_independent_review",
+      "reported_context_length": 1048576,
+      "reported_input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.000000253",
+        "completion": "0.0000088"
+      },
+      "weights_repository_reported": "moonshotai/Kimi-K3.1-Pro",
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "z-ai/glm-5.3",
+      "name": "Z.ai: GLM 5.3",
+      "canonical_slug_reported": "z-ai/glm-5.3-20260816",
+      "catalog_listed_on_utc": "2026-08-18",
+      "task_group": "hard_reasoning_and_independent_review",
+      "reported_context_length": 1048576,
+      "reported_input_modalities": [
+        "text"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.0000000699",
+        "completion": "0.0000014"
+      },
+      "weights_repository_reported": "zai-org/GLM-5.3",
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "name": "Google: Gemini 4 Neon",
+      "canonical_slug_reported": "google/gemini-4-neon-20261118",
+      "catalog_listed_on_utc": "2026-11-18",
+      "task_group": "document_vision_and_media_understanding",
+      "reported_context_length": 1048576,
+      "reported_input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.000003",
+        "completion": "0.000015"
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl",
+      "name": "NVIDIA: Nemotron 3.5 Super VL",
+      "canonical_slug_reported": "nvidia/nemotron-3.5-super-vl-20261015",
+      "catalog_listed_on_utc": "2026-10-15",
+      "task_group": "document_vision_and_media_understanding",
+      "reported_context_length": 1048576,
+      "reported_input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.00000015",
+        "completion": "0.00000047"
+      },
+      "weights_repository_reported": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "qwen/qwen3.8-omni-flash",
+      "name": "Qwen: Qwen3.8 Omni Flash",
+      "canonical_slug_reported": "qwen/qwen3.8-omni-flash-20260918",
+      "catalog_listed_on_utc": "2026-09-21",
+      "task_group": "document_vision_and_media_understanding",
+      "reported_context_length": 1000000,
+      "reported_input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.00000015",
+        "completion": "0.00000047"
+      },
+      "weights_repository_reported": null,
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "canonical_slug_reported": "google/gemma-4-31b-it-20260402",
+      "catalog_listed_on_utc": "2026-04-02",
+      "task_group": "document_vision_and_media_understanding",
+      "reported_context_length": 262144,
+      "reported_input_modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "reported_output_modalities": [
+        "text"
+      ],
+      "catalog_quote_usd_per_token": {
+        "prompt": "0.0000002",
+        "completion": "0.0000004"
+      },
+      "weights_repository_reported": "google/gemma-4-31B-it",
+      "state": "discovered",
+      "enabled": false,
+      "private_data_eligibility": "unknown",
+      "downstream_training_terms": "unknown",
+      "task_qualification": "not_run"
+    }
+  ]
+}

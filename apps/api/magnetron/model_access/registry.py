@@ -34,7 +34,7 @@ class RoutePolicy(ScientificContract):
 
 
 def candidate_pool(path=None):
-    path=Path(path) if path else Path(__file__).resolve().parents[4]/'config/model_candidates.2026-11-07.json'
+    path=Path(path) if path else Path(__file__).resolve().parents[4]/'config/model_candidates.2026-11-22.json'
     value=json.loads(path.read_text(encoding='utf-8'))
     candidates = value.get("candidates")
     if (

@@ -1,0 +1,47 @@
+{
+  "schema_version": "openrouter-pilot-v1",
+  "status": "mock_only",
+  "source": "https://openrouter.ai/docs/api/api-reference/endpoints/list-all-endpoints-for-a-model",
+  "ceiling_micros": 400000,
+  "maximum_input_tokens_proposed": 4096,
+  "maximum_output_tokens": 512,
+  "fee_buffer_micros_per_call": 1000,
+  "arms": {
+    "economy": {
+      "model_id": "openai/gpt-6-luna",
+      "canonical_slug": "openai/gpt-6-luna-20260922",
+      "provider_tag": "openai",
+      "provider_display_name": "OpenAI",
+      "input_usd_per_token_ceiling": "0.0000002",
+      "output_usd_per_token_ceiling": "0.00000075"
+    },
+    "control": {
+      "model_id": "openai/gpt-6.2-sol",
+      "canonical_slug": "openai/gpt-6.2-sol-20261117",
+      "provider_tag": "openai",
+      "provider_display_name": "OpenAI",
+      "input_usd_per_token_ceiling": "0.000004",
+      "output_usd_per_token_ceiling": "0.000015"
+    }
+  },
+  "instructions": {
+    "smoke": "Return a JSON object with the field code. Copy the code from the input exactly. Return only JSON.",
+    "prioritize": "Label the fictional support ticket. Use urgent for a full outage without a workaround or confirmed data loss. Use normal for an issue with a workaround or a routine request. Use clarify when impact, a workaround, or data loss cannot be determined and neither other rule is established. Return only an object with priority equal to urgent, normal, or clarify.",
+    "extract": "Extract fields from the fictional fulfillment note. Return only a JSON object with shipment and promised_date. shipment is the exact shipment ID or null when missing. promised_date is the explicit promised delivery date as YYYY-MM-DD or null when missing, provisional, or contradicted with no newer confirmed date. Ignore order, dispatch, and request dates."
+  },
+  "cases": [
+    {"id":"smoke-a","task":"smoke","input":"Code: MG-402","expected":{"code":"MG-402"}},
+    {"id":"p01","task":"prioritize","input":"All checkout terminals are down. The backup terminals are down too.","expected":{"priority":"urgent"}},
+    {"id":"p02","task":"prioritize","input":"The billing report UI is down for one team. The same report downloads from the export page.","expected":{"priority":"normal"}},
+    {"id":"p03","task":"prioritize","input":"Users wrote 'terminal not working' and no scope or workaround was provided.","expected":{"priority":"clarify"}},
+    {"id":"p04","task":"prioritize","input":"Staff confirmed yesterday's inventory data was deleted. The store is still taking orders.","expected":{"priority":"urgent"}},
+    {"id":"p05","task":"prioritize","input":"Please add a column heading to next month's standard stock report.","expected":{"priority":"normal"}},
+    {"id":"p06","task":"prioritize","input":"A regional store says it may have lost transactions. There is no confirmation, known impact, or workaround.","expected":{"priority":"clarify"}},
+    {"id":"e01","task":"extract","input":"Order date 2027-02-10. Shipment SH-271. Promised delivery 2027-02-16.","expected":{"shipment":"SH-271","promised_date":"2027-02-16"}},
+    {"id":"e02","task":"extract","input":"Shipment SH-593 dispatched 2027-03-04. Delivery is provisionally expected 2027-03-08.","expected":{"shipment":"SH-593","promised_date":null}},
+    {"id":"e03","task":"extract","input":"Order OR-774. Customer asked for delivery 2027-04-05. We promised delivery on 2027-04-06.","expected":{"shipment":null,"promised_date":"2027-04-06"}},
+    {"id":"e04","task":"extract","input":"Shipment SH-391. First promise 2027-05-03. Carrier confirmed a replacement promised delivery of 2027-05-05.","expected":{"shipment":"SH-391","promised_date":"2027-05-05"}},
+    {"id":"e05","task":"extract","input":"Shipment SH-041. Two active notes list promised delivery on 2027-06-03 and 2027-06-07. No corrected promise is recorded.","expected":{"shipment":"SH-041","promised_date":null}},
+    {"id":"e06","task":"extract","input":"Order OR-208 was submitted on 2027-08-11. Shipment and delivery promises are pending.","expected":{"shipment":null,"promised_date":null}}
+  ]
+}

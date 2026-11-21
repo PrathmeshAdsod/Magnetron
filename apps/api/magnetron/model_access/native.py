@@ -16,6 +16,10 @@ class SubmissionNotStarted(Exception):
     """Raised only before handing any request to the HTTP client."""
 
 
+def invocation_binding(route: RoutePolicy, request: ModelRequest) -> str:
+    return digest({"route": route.model_dump(mode="json"), "request": request.model_dump(mode="json")})
+
+
 def native_http_client():
     import httpx
     return httpx.Client(transport=httpx.HTTPTransport(retries=0),trust_env=False,
@@ -71,7 +75,7 @@ class ModelAccessEngine:
         route=RoutePolicy.model_validate(route); request=ModelRequest.model_validate(request)
         amount(maximum_micros, positive=True)
         check_route(route, request, maximum_micros=maximum_micros, now=int(time.time()))
-        binding=digest({'route':route.model_dump(mode='json'),'request':request.model_dump(mode='json')})
+        binding=invocation_binding(route, request)
         reservation=self.money.reserve(actor,request.project_id,grant_id,operation_id=request.operation_id,request_digest=request.fingerprint,
             binding_digest=binding,currency='USD',maximum_micros=maximum_micros)
         if not reservation['new_reservation']:

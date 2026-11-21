@@ -2,6 +2,8 @@
 
 22 November 2026. The text selector and its tests run locally. The provider options below are proposals based on public documentation.
 
+The [OpenRouter pilot](../research/openrouter-pilot-2026-11-22.md) follows this decision with an opt-in local worker, a refreshed shortlist and a capped comparison plan.
+
 ## Decision
 
 The task harness supplies a reviewed order of route IDs and policy digests. The private worker uses [Model Access](../../apps/api/magnetron/model_access/routing.py) to pick the first route in that order whose policy still matches, is enabled and current, and fits the request purpose, data class, context, and spend ceiling. This lets the harness prefer the model or recipe that performed best on that task while the shared code enforces operational limits. With no eligible route, the selector returns no selection and a list of reasons for the routes it considered.

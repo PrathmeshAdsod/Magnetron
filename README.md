@@ -94,7 +94,7 @@ The next increment implements the data-only runtime loader: six pinned authored 
 
 Research & evaluation exposes project-private authored controls, legitimate inputs, targets, actual local PNG/MP4/WAV observations, narrow checks/unknowns, error controls and scoped feedback. Development controls require explicit fixture consent and a current context snapshot. The new `/api/projects/{pid}/dataset-workflows` creation lifecycle spans seven specialized families and produces advanced checkpoints for the semantic improvement workbench. The earlier language fixture bridge remains available for its saved workflows. These paths do not run real model routes or qualify unrestricted advanced cases.
 
-The shared model-access candidate snapshot is at `config/model_candidates.2026-11-07.json`. All twenty entries are disabled discovery records. The private worker's offline text selector checks task-specific route pins before budget reservation. Strict route, money, and receipt tests use HTTP fixtures. [Routing decision and provider options](docs/decisions/0014-private-worker-model-routing.md) · [Adapter controls](docs/decisions/0008-platform-research-controls.md)
+The [twenty-model shortlist](config/model_candidates.2026-11-22.json) groups disabled research candidates by task. The local private worker rehearses pinned route selection, reservation and receipt capture with OpenRouter-shaped HTTP fixtures. [Rehearsal command, experiment and proposed budget](docs/research/openrouter-pilot-2026-11-22.md) · [Routing decision](docs/decisions/0014-private-worker-model-routing.md)
 
 ## Semantic improvement and advanced local tasks
 

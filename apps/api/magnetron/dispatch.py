@@ -73,21 +73,25 @@ class Dispatcher:
         return {"status": "delivered"}
 
 
-def create_worker_app(service, verifier):
+def create_worker_app(service, verifier, *, local_model_pilot=None):
     from fastapi import FastAPI, Header, HTTPException
+    from .model_access.local_pilot import ModelPilotStep
     app = FastAPI(title="Magnetron private execution worker")
     from fastapi.responses import JSONResponse
     @app.exception_handler(DomainError)
     async def domain_error(_request,error):
         return JSONResponse(status_code=error.status,content={"detail":error.message})
 
-    @app.post("/internal/creation-step")
-    def work(body: DispatchEnvelope, authorization: str | None = Header(default=None)):
+    def require_worker(authorization):
         if verifier is None: raise HTTPException(503, "Worker identity is not configured")
         try:
             if not authorization or not authorization.startswith("Bearer "): raise ValueError()
             verifier.verify(authorization[7:])
         except Exception: raise HTTPException(401, "Worker identity rejected") from None
+
+    @app.post("/internal/creation-step")
+    def work(body: DispatchEnvelope, authorization: str | None = Header(default=None)):
+        require_worker(authorization)
         with service.sessions() as session:
             project_scope(session, body.principal_id, body.project_id, owner=True)
             delivery = session.scalar(select(Delivery).where(Delivery.id == body.delivery_id, Delivery.project_id == body.project_id))
@@ -95,4 +99,11 @@ def create_worker_app(service, verifier):
                 raise HTTPException(409, "Worker envelope differs from canonical dispatch")
         try: return service.work(body.principal_id, body.project_id, body.operation_id)
         except DomainError as error: raise HTTPException(error.status, error.message) from None
+
+    if local_model_pilot is not None:
+        @app.post("/internal/model-pilot-step")
+        def model_pilot_step(body: ModelPilotStep, authorization: str | None = Header(default=None)):
+            require_worker(authorization)
+            return local_model_pilot.step(body)
+
     return app
