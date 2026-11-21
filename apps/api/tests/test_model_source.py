@@ -9,6 +9,7 @@ from magnetron.artifacts import digest
 from magnetron.context_contracts import OriginalDocumentInput, PlanInput, SourceReview, FreezeContext
 from magnetron.model_access.registry import RoutePolicy, candidate_pool
 from magnetron.model_access.native import ModelAccessEngine, ModelRequest, NativeChatTransport
+from magnetron.model_access.routing import RoutePin, select_route
 from magnetron.money import MoneyLedger
 from magnetron.platform_models import MoneyGrant
 from magnetron.scope import DomainError
@@ -34,6 +35,54 @@ def test_twenty_candidates_are_real_catalog_snapshots_not_enabled_routes():
     assert pool['source_url']=='https://openrouter.ai/api/v1/models'
 
 
+def test_candidate_pool_rejects_a_twenty_first_entry_even_if_it_repeats_a_model(tmp_path):
+    pool = candidate_pool()
+    pool["candidates"].append(pool["candidates"][0])
+    path = tmp_path / "oversized-catalog.json"
+    path.write_text(json.dumps(pool), encoding="utf-8")
+    with pytest.raises(ValueError, match="catalog"):
+        candidate_pool(path)
+
+
+def pin(policy):
+    return RoutePin(route_id=policy.id, policy_digest=policy.fingerprint)
+
+
+def test_route_order_skips_invalid_entries_and_ignores_unreviewed_registry_entries():
+    now = int(time.time())
+    base = route()
+    stale = base.model_copy(update={"id": "stale"})
+    stale_update = stale.model_copy(update={"price_review": digest("new fixture price review")})
+    routes = [
+        base.model_copy(update={"id": "disabled", "enabled": False}),
+        base.model_copy(update={"id": "expired", "valid_until": now}),
+        base.model_copy(update={"id": "evaluate", "purpose": "evaluation"}),
+        base.model_copy(update={"id": "short", "maximum_output_tokens": 99}),
+        base.model_copy(update={"id": "expensive", "output_usd_per_token": "0.001"}),
+        base,
+    ]
+    cheaper = base.model_copy(update={"id": "cheaper", "maximum_extra_fee_micros": 0})
+    unreviewed = base.model_copy(update={"id": "unreviewed", "maximum_extra_fee_micros": 0})
+    registry = {r.id: r for r in (unreviewed, stale_update, *routes, cheaper)}
+    missing = base.model_copy(update={"id": "missing"})
+    ordered = [pin(r) for r in (missing, stale, *routes, cheaper)]
+    req = request("project1")
+
+    selected = select_route(req, ordered, registry, maximum_micros=1324, now=now)
+    assert selected.route == base
+    assert selected.minimum_reservation_micros == 1324
+    assert selected.skipped == (
+        ("missing", "unknown_route"), ("stale", "policy_changed"), ("disabled", "disabled"),
+        ("expired", "expired"), ("evaluate", "scope_mismatch"), ("short", "request_limits"),
+        ("expensive", "budget"),
+    )
+
+    selected = select_route(req, ordered[:-1], registry, maximum_micros=1323, now=now)
+    assert selected.route is None
+    assert selected.minimum_reservation_micros is None
+    assert selected.skipped[-1] == ("fixture-route", "budget")
+
+
 def test_native_transport_preserves_strict_provider_scope_and_captures_reported_cost(setup):
     app,_,_,pid=setup
     seen=[]
@@ -47,6 +96,11 @@ def test_native_transport_preserves_strict_provider_scope_and_captures_reported_
         transport=NativeChatTransport(client,lambda:'authored-unit-test-token')
         engine=ModelAccessEngine(app.state.sessions,app.state.artifacts,transport)
         policy,req=route(),request(pid)
+        selection = select_route(
+            req, [pin(policy)], {policy.id: policy}, now=int(time.time()), maximum_micros=2000,
+        )
+        policy = selection.route
+        assert policy is not None
         binding=digest({'route':policy.model_dump(mode='json'),'request':req.model_dump(mode='json')})
         grant=MoneyLedger(app.state.sessions).authorize('demoowner',pid,binding_digest=binding,currency='USD',ceiling_micros=10000,expires_at=int(time.time())+600)
         result=engine.invoke('demoowner',policy,req,grant_id=grant,maximum_micros=2000)

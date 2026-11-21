@@ -36,8 +36,16 @@ class RoutePolicy(ScientificContract):
 def candidate_pool(path=None):
     path=Path(path) if path else Path(__file__).resolve().parents[4]/'config/model_candidates.2026-11-07.json'
     value=json.loads(path.read_text(encoding='utf-8'))
-    if value.get('schema_version')!='model-candidate-pool-v1' or value.get('pool_target')!=20 or len({c['id'] for c in value['candidates']})!=20:
-        raise ValueError('Candidate catalog is incomplete or malformed')
-    if any(c.get('enabled') is not False or c.get('state')!='discovered' for c in value['candidates']):
-        raise ValueError('Discovery snapshot cannot enable executable routes')
+    candidates = value.get("candidates")
+    if (
+        value.get("schema_version") != "model-candidate-pool-v1"
+        or value.get("pool_target") != 20
+        or not isinstance(candidates, list)
+        or len(candidates) != 20
+        or len({candidate["id"] for candidate in candidates}) != 20
+    ):
+        raise ValueError("Candidate catalog is incomplete or malformed")
+    if any(candidate.get("enabled") is not False or candidate.get("state") != "discovered"
+           for candidate in candidates):
+        raise ValueError("Discovery snapshot cannot enable executable routes")
     return value

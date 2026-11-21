@@ -6,15 +6,10 @@ not a reconciled invoice. Monetary reservations survive uncertain acceptance.
 from decimal import Decimal, ROUND_CEILING
 import json
 import time
-from typing import Literal
-from pydantic import Field
-from sqlalchemy import select
 from .registry import RoutePolicy
+from .routing import ModelRequest, check_route
 from ..artifacts import digest
-from ..money import MoneyLedger
-from ..platform_models import MoneyAttempt
-from ..scope import DomainError, project_scope
-from ..science_contracts import Identifier, ProjectId, ScientificContract
+from ..money import MoneyLedger, amount
 
 
 class SubmissionNotStarted(Exception):
@@ -25,16 +20,6 @@ def native_http_client():
     import httpx
     return httpx.Client(transport=httpx.HTTPTransport(retries=0),trust_env=False,
         timeout=httpx.Timeout(45,connect=10),follow_redirects=False)
-
-
-class ModelRequest(ScientificContract):
-    operation_id: Identifier
-    project_id: ProjectId
-    purpose: Literal['research','evaluation','generation']
-    data_class: Literal['authored_public']
-    instruction: str = Field(min_length=10,max_length=6000)
-    input: str = Field(min_length=1,max_length=24000)
-    maximum_output_tokens: int = Field(ge=1,le=8192)
 
 
 class NativeChatTransport:
@@ -84,14 +69,8 @@ class ModelAccessEngine:
 
     def invoke(self,actor,route,request,*,grant_id,maximum_micros):
         route=RoutePolicy.model_validate(route); request=ModelRequest.model_validate(request)
-        if not route.enabled or route.valid_until<=int(time.time()) or route.purpose!=request.purpose or route.data_class!=request.data_class:
-            raise DomainError(409,'Route is not currently enabled/eligible for this task and data scope')
-        if len(request.input)+len(request.instruction)>route.maximum_input_chars or request.maximum_output_tokens>route.maximum_output_tokens:
-            raise DomainError(422,'Request exceeds reviewed route/context limits')
-        # Conservative reviewed full-context exposure, not a character/token guess.
-        worst=Decimal(route.maximum_billable_input_tokens)*Decimal(route.input_usd_per_token)+Decimal(request.maximum_output_tokens)*Decimal(route.output_usd_per_token)
-        worst_micros=int((worst*1_000_000).to_integral_value(rounding=ROUND_CEILING))+route.maximum_extra_fee_micros
-        if maximum_micros<worst_micros: raise DomainError(409,'Reservation cannot cover the reviewed worst-case route exposure')
+        amount(maximum_micros, positive=True)
+        check_route(route, request, maximum_micros=maximum_micros, now=int(time.time()))
         binding=digest({'route':route.model_dump(mode='json'),'request':request.model_dump(mode='json')})
         reservation=self.money.reserve(actor,request.project_id,grant_id,operation_id=request.operation_id,request_digest=request.fingerprint,
             binding_digest=binding,currency='USD',maximum_micros=maximum_micros)
